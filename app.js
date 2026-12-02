@@ -473,8 +473,8 @@
 
       let modTotalEst = Math.round(state.projectedNational * weightMap[item.instansi]);
 
-      if (actualTotal && actualTotal > 0 && state.projectedNational >= 217300) {
-        const scaleFactor = state.projectedNational / 217300;
+      if (actualTotal && actualTotal > 0 && state.projectedNational >= 297061) {
+        const scaleFactor = state.projectedNational / 297061;
         const calibratedFromActual = Math.round(actualTotal * Math.pow(scaleFactor, 0.72));
         modTotalEst = Math.max(modTotalEst, calibratedFromActual);
       }
@@ -671,7 +671,7 @@
           <td class="num" style="white-space:nowrap;">${formatRupiah(item.gajiFokus)}</td>
           <td class="num">
             <input type="number" min="0" class="input-actual" data-inst="${escapeHtml(item.instansi)}" value="${actualInputVal}" placeholder="0">
-            ${item.actualTotal ? '<div class="calibrated-note">Terkalibrasi</div>' : ''}
+            ${item.actualTotal ? `<div class="calibrated-note">BKN${item.actualSubmit ? ' · Submit ' + item.actualSubmit.toLocaleString('id-ID') : ''}</div>` : ''}
           </td>
           <td>
             <div class="scenario-stack">

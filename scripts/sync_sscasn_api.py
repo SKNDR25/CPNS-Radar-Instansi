@@ -26,8 +26,25 @@ JABAR_KEYWORDS = [
     "CIKARANG", "NGAMPRAH", "SOREANG", "SINGAPARNA", "PALABUHANRATU"
 ]
 
+# Data pelamar & submit resmi dari rilis BKN (Update 1 Desember 2026)
 OFFICIAL_BKN_APPLICANTS = {
-    "Kementerian Hukum": 40101
+    "Kementerian Kehutanan": 54657,
+    "Kementerian Hukum": 46526,
+    "Kementerian Hak Asasi Manusia": 32669,
+    "Badan Pemeriksa Keuangan": 21658,
+    "Kementerian Koperasi": 21476,
+    "Badan Pengawasan Keuangan dan Pembangunan": 20251,
+    "Mahkamah Agung RI": 19783,
+}
+
+OFFICIAL_BKN_SUBMITS = {
+    "Kementerian Kehutanan": 13281,
+    "Kementerian Hukum": 14292,
+    "Kementerian Hak Asasi Manusia": 9430,
+    "Badan Pemeriksa Keuangan": 4308,
+    "Kementerian Koperasi": 6152,
+    "Badan Pengawasan Keuangan dan Pembangunan": 5623,
+    "Mahkamah Agung RI": 914,
 }
 
 
@@ -133,6 +150,7 @@ def build_summary(rows):
                 "jabarAllJobsMap": {},
                 "jabarS1AllJobsMap": {},
                 "actualApplicants": OFFICIAL_BKN_APPLICANTS.get(inst, None),
+                "actualSubmit": OFFICIAL_BKN_SUBMITS.get(inst, None),
             }
 
         s = inst_map[inst]
@@ -199,6 +217,7 @@ def build_summary(rows):
             "avgItGajiMax": avg_it_gaji_max,
             "avgJurusanPerRow": avg_jurusan,
             "actualApplicants": s["actualApplicants"],
+            "actualSubmit": s["actualSubmit"],
             "itJobs": sorted(s["itJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
             "s1ItJobs": sorted(s["s1ItJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
             "jabarItJobs": sorted(s["jabarItJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
@@ -215,7 +234,8 @@ def build_summary(rows):
         "eventName": "Seleksi CASN Nasional 2026",
         "nationalStats": {
             "totalAccounts": 435000,
-            "currentApplicants": 217300,
+            "currentApplicants": 297061,
+            "currentSubmit": 65389,
             "projectedFinalApplicants": 3000000,
             "totalInstansi": len(instansi_list),
             "totalKuotaApi": sum(x["totalKuota"] for x in instansi_list),
