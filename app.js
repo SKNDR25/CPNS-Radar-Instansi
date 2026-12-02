@@ -1,0 +1,701 @@
+(function () {
+  const STORAGE_KEY_THEME = 'cpns_radar_theme';
+  const STORAGE_KEY_ACTUALS = 'cpns_radar_actual_applicants';
+  const STORAGE_KEY_GATE = 'cpns_radar_unlocked';
+  const PASSWORD_SHA256 = '2b6d76990ddf864139e243d86977f0044b7de6250cd6c4845877ad8748375bde';
+  const PASSWORD_FNV1A = '5d5fb3ed';
+
+  const state = {
+    data: window.LIVE_FORMASI_DATA || null,
+    focusMode: 'it', // 'it' | 'all'
+    projectedNational: 3000000,
+    searchQuery: '',
+    sortBy: 'score',
+    customActuals: {}
+  };
+
+  const el = {
+    btnThemeToggle: document.getElementById('btn-theme-toggle'),
+    btnSyncLive: document.getElementById('btn-sync-live'),
+    pillLastSync: document.getElementById('pill-last-sync'),
+    pillTotalInstansi: document.getElementById('pill-total-instansi'),
+    pillTotalKuota: document.getElementById('pill-total-kuota'),
+    pillItKuota: document.getElementById('pill-it-kuota'),
+    kpiTotalKuota: document.getElementById('kpi-total-kuota'),
+    kpiItKuota: document.getElementById('kpi-it-kuota'),
+    kpiProjNational: document.getElementById('kpi-proj-national'),
+    kpiTopInst: document.getElementById('kpi-top-inst'),
+    kpiTopScore: document.getElementById('kpi-top-score'),
+    segBtns: document.querySelectorAll('.seg-btn'),
+    sliderNationalProj: document.getElementById('slider-national-proj'),
+    lblNationalProj: document.getElementById('lbl-national-proj'),
+    presetChips: document.querySelectorAll('.preset-chip'),
+    inputSearchInstansi: document.getElementById('input-search-instansi'),
+    btnResetActuals: document.getElementById('btn-reset-actuals'),
+    selectSortBy: document.getElementById('select-sort-by'),
+    topRecGrid: document.getElementById('top-rec-grid'),
+    radarTableBody: document.getElementById('radar-table-body'),
+    mobileCardsList: document.getElementById('mobile-cards-list'),
+    modalDetail: document.getElementById('modal-instansi-detail'),
+    modalTitle: document.getElementById('modal-inst-title'),
+    modalSubtitle: document.getElementById('modal-inst-subtitle'),
+    modalBody: document.getElementById('modal-inst-body'),
+    btnCloseModal: document.getElementById('btn-close-modal-detail'),
+    toastContainer: document.getElementById('toast-container'),
+    mainAppContent: document.getElementById('main-app-content'),
+    gateOverlay: document.getElementById('password-gate-overlay'),
+    formGate: document.getElementById('form-password-gate'),
+    inputGatePassword: document.getElementById('input-gate-password'),
+    gateErrorMsg: document.getElementById('gate-error-msg'),
+    btnLockApp: document.getElementById('btn-lock-app')
+  };
+
+  function init() {
+    setupTheme();
+    setupPasswordGate();
+    loadCustomActuals();
+    setupControls();
+    renderAll();
+  }
+
+  async function verifyPassword(raw) {
+    const val = String(raw || '').trim();
+    if (window.crypto && window.crypto.subtle && window.TextEncoder) {
+      const buf = await window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(val));
+      const hex = Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('');
+      return hex === PASSWORD_SHA256;
+    }
+    let h = 0x811c9dc5;
+    for (let i = 0; i < val.length; i++) {
+      h ^= val.charCodeAt(i);
+      h = Math.imul(h, 0x01000193) >>> 0;
+    }
+    return h.toString(16).padStart(8, '0') === PASSWORD_FNV1A;
+  }
+
+  function unlockApp() {
+    if (el.gateOverlay) el.gateOverlay.style.display = 'none';
+    if (el.mainAppContent) el.mainAppContent.style.display = 'block';
+    try {
+      sessionStorage.setItem(STORAGE_KEY_GATE, '1');
+    } catch (e) {}
+  }
+
+  function lockApp() {
+    try {
+      sessionStorage.removeItem(STORAGE_KEY_GATE);
+    } catch (e) {}
+    if (el.mainAppContent) el.mainAppContent.style.display = 'none';
+    if (el.gateOverlay) el.gateOverlay.style.display = 'flex';
+    if (el.inputGatePassword) {
+      el.inputGatePassword.value = '';
+      el.inputGatePassword.focus();
+    }
+  }
+
+  function setupPasswordGate() {
+    try {
+      if (sessionStorage.getItem(STORAGE_KEY_GATE) === '1') {
+        unlockApp();
+      }
+    } catch (e) {}
+
+    if (el.formGate) {
+      el.formGate.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const ok = await verifyPassword(el.inputGatePassword ? el.inputGatePassword.value : '');
+        if (ok) {
+          if (el.gateErrorMsg) el.gateErrorMsg.style.display = 'none';
+          unlockApp();
+          showToast('Akses dibuka. Selamat memantau formasi!');
+        } else {
+          if (el.gateErrorMsg) el.gateErrorMsg.style.display = 'block';
+        }
+      });
+    }
+
+    if (el.btnLockApp) {
+      el.btnLockApp.addEventListener('click', lockApp);
+    }
+  }
+
+  function showToast(msg) {
+    if (!el.toastContainer) return;
+    const toast = document.createElement('div');
+    toast.className = 'app-toast';
+    toast.textContent = msg;
+    el.toastContainer.appendChild(toast);
+    setTimeout(() => {
+      if (toast.parentNode) toast.remove();
+    }, 3800);
+  }
+
+  function setupTheme() {
+    const saved = localStorage.getItem(STORAGE_KEY_THEME) || 'dark';
+    applyTheme(saved);
+    if (el.btnThemeToggle) {
+      el.btnThemeToggle.addEventListener('click', () => {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const next = isDark ? 'light' : 'dark';
+        localStorage.setItem(STORAGE_KEY_THEME, next);
+        applyTheme(next);
+      });
+    }
+  }
+
+  function applyTheme(theme) {
+    if (theme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      if (el.btnThemeToggle) el.btnThemeToggle.innerHTML = '☀️';
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+      if (el.btnThemeToggle) el.btnThemeToggle.innerHTML = '🌙';
+    }
+  }
+
+  function loadCustomActuals() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY_ACTUALS);
+      state.customActuals = raw ? JSON.parse(raw) : {};
+    } catch (e) {
+      state.customActuals = {};
+    }
+  }
+
+  function saveCustomActuals() {
+    try {
+      localStorage.setItem(STORAGE_KEY_ACTUALS, JSON.stringify(state.customActuals));
+    } catch (e) {}
+  }
+
+  function setupControls() {
+    el.segBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        el.segBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.focusMode = btn.dataset.focus;
+        renderAll();
+      });
+    });
+
+    if (el.sliderNationalProj) {
+      el.sliderNationalProj.addEventListener('input', (e) => {
+        state.projectedNational = Number(e.target.value);
+        el.lblNationalProj.textContent = state.projectedNational.toLocaleString('id-ID');
+        el.presetChips.forEach((c) => {
+          c.classList.toggle('active', Number(c.dataset.proj) === state.projectedNational);
+        });
+        renderAll();
+      });
+    }
+
+    el.presetChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const val = Number(chip.dataset.proj);
+        state.projectedNational = val;
+        if (el.sliderNationalProj) el.sliderNationalProj.value = val;
+        el.lblNationalProj.textContent = val.toLocaleString('id-ID');
+        el.presetChips.forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+        renderAll();
+      });
+    });
+
+    if (el.inputSearchInstansi) {
+      el.inputSearchInstansi.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value.trim().toLowerCase();
+        renderAll();
+      });
+    }
+
+    if (el.selectSortBy) {
+      el.selectSortBy.addEventListener('change', (e) => {
+        state.sortBy = e.target.value;
+        renderAll();
+      });
+    }
+
+    if (el.btnResetActuals) {
+      el.btnResetActuals.addEventListener('click', () => {
+        state.customActuals = {};
+        saveCustomActuals();
+        renderAll();
+        showToast('Input pelamar aktual direset ke baseline BKN.');
+      });
+    }
+
+    if (el.btnCloseModal) {
+      el.btnCloseModal.addEventListener('click', () => {
+        el.modalDetail.style.display = 'none';
+      });
+    }
+
+    if (el.modalDetail) {
+      el.modalDetail.addEventListener('click', (e) => {
+        if (e.target === el.modalDetail) el.modalDetail.style.display = 'none';
+      });
+    }
+
+    if (el.btnSyncLive) {
+      el.btnSyncLive.addEventListener('click', tryLiveApiSync);
+    }
+  }
+
+  async function tryLiveApiSync() {
+    if (!state.data) return;
+    const origText = el.btnSyncLive.innerHTML;
+    el.btnSyncLive.innerHTML = '⏳ Syncing...';
+    el.btnSyncLive.disabled = true;
+
+    const isHttp = window.location.protocol.startsWith('http');
+    const endpoints = isHttp ? ['/api/bkn', state.data.sourceApi] : [state.data.sourceApi];
+
+    let success = false;
+    for (const url of endpoints) {
+      if (!url) continue;
+      try {
+        const resp = await fetch(url);
+        if (!resp.ok) continue;
+        const json = await resp.json();
+        if (json && json.error === false && Array.isArray(json.data)) {
+          state.data = rebuildSummaryFromRows(json.data);
+          renderAll();
+          showToast(`Sync API BKN berhasil! (${json.data.length.toLocaleString('id-ID')} formasi)`);
+          success = true;
+          break;
+        }
+      } catch (e) {
+        // try next endpoint
+      }
+    }
+
+    if (!success) {
+      showToast('Mode lokal: jalankan "python scripts/sync_sscasn_api.py" untuk update snapshot.');
+    }
+
+    el.btnSyncLive.innerHTML = origText;
+    el.btnSyncLive.disabled = false;
+  }
+
+  function rebuildSummaryFromRows(rows) {
+    const IT_KEYWORDS = [
+      'TEKNIK INFORMATIKA', 'SISTEM INFORMASI', 'ILMU KOMPUTER',
+      'TEKNOLOGI INFORMASI', 'REKAYASA PERANGKAT LUNAK', 'MANAJEMEN INFORMATIKA', 'INFORMATIKA'
+    ];
+    const map = {};
+    rows.forEach((row) => {
+      const inst = row.instansi || 'Lainnya';
+      const kuota = Number(row.jumlah || 0);
+      const grp = (row.group_pendidikan || '').toUpperCase();
+      const pend = (row.nama_pendidikan || '').toUpperCase();
+      const gmin = Number(row.penghasilan_min || 0);
+      const gmax = Number(row.penghasilan_max || 0);
+      if (!map[inst]) {
+        const existing = (state.data.instansi || []).find((x) => x.instansi === inst);
+        map[inst] = {
+          instansi: inst, totalKuota: 0, totalRows: 0, itKuota: 0, itRows: 0,
+          smaKuota: 0, gajiMinSum: 0, gajiMaxSum: 0, gajiCount: 0,
+          itGajiMaxSum: 0, itGajiCount: 0, avgJurusanSum: 0,
+          itJobsMap: {}, actualApplicants: existing ? existing.actualApplicants : null
+        };
+      }
+      const s = map[inst];
+      s.totalKuota += kuota;
+      s.totalRows += 1;
+      const jurCount = pend ? pend.split('|').filter((x) => x.trim()).length : 1;
+      s.avgJurusanSum += jurCount;
+      if (grp.includes('SMA') || grp.includes('SLTA') || grp.includes('SMK')) s.smaKuota += kuota;
+      if (gmin > 0 && gmax > 0) { s.gajiMinSum += gmin; s.gajiMaxSum += gmax; s.gajiCount += 1; }
+      if (IT_KEYWORDS.some((k) => pend.includes(k))) {
+        s.itKuota += kuota;
+        s.itRows += 1;
+        if (gmax > 0) { s.itGajiMaxSum += gmax; s.itGajiCount += 1; }
+        const key = `${row.jabatan_kode}||${row.nama_jabatan}||${row.jenis_formasi}`;
+        if (!s.itJobsMap[key]) {
+          s.itJobsMap[key] = {
+            kode: row.jabatan_kode || '-', jabatan: row.nama_jabatan || '-',
+            jenisFormasi: row.jenis_formasi || 'UMUM', kuota: 0, lokasiCount: 0,
+            gajiMin: gmin, gajiMax: gmax, pendidikanSample: (row.nama_pendidikan || '').slice(0, 180),
+            jurusanCount: jurCount
+          };
+        }
+        s.itJobsMap[key].kuota += kuota;
+        s.itJobsMap[key].lokasiCount += 1;
+      }
+    });
+    const instansi = Object.values(map).map((s) => ({
+      instansi: s.instansi,
+      totalKuota: s.totalKuota,
+      totalRows: s.totalRows,
+      itKuota: s.itKuota,
+      itRows: s.itRows,
+      smaKuota: s.smaKuota,
+      avgGajiMin: s.gajiCount ? Math.round(s.gajiMinSum / s.gajiCount) : 0,
+      avgGajiMax: s.gajiCount ? Math.round(s.gajiMaxSum / s.gajiCount) : 0,
+      avgItGajiMax: s.itGajiCount ? Math.round(s.itGajiMaxSum / s.itGajiCount) : 0,
+      avgJurusanPerRow: s.totalRows ? Number((s.avgJurusanSum / s.totalRows).toFixed(1)) : 1,
+      actualApplicants: s.actualApplicants,
+      itJobs: Object.values(s.itJobsMap).sort((a, b) => b.kuota - a.kuota).slice(0, 25)
+    }));
+    return {
+      lastSynced: new Date().toLocaleString('id-ID'),
+      sourceApi: state.data.sourceApi,
+      nationalStats: {
+        ...state.data.nationalStats,
+        totalInstansi: instansi.length,
+        totalKuotaApi: instansi.reduce((a, b) => a + b.totalKuota, 0),
+        totalItKuotaApi: instansi.reduce((a, b) => a + b.itKuota, 0),
+        totalRowsApi: rows.length
+      },
+      instansi
+    };
+  }
+
+  function computeInstansiModels() {
+    if (!state.data || !state.data.instansi) return [];
+    const list = state.data.instansi;
+
+    const rawWeights = list.map((item) => {
+      const kuota = Math.max(1, item.totalKuota);
+      const smaFactor = 1 + Math.min(1.8, (item.smaKuota / kuota) * 1.6);
+      const salaryMill = (item.avgGajiMax || 8000000) / 1000000;
+      const salaryFactor = 0.7 + Math.min(1.6, salaryMill / 10);
+      const jurusanFactor = 0.8 + Math.min(1.2, (item.avgJurusanPerRow || 5) / 15);
+      const baseWeight = Math.pow(kuota, 0.72) * smaFactor * salaryFactor * jurusanFactor;
+      return { instansi: item.instansi, weight: baseWeight };
+    });
+
+    const totalWeight = rawWeights.reduce((acc, x) => acc + x.weight, 0) || 1;
+    const weightMap = {};
+    rawWeights.forEach((x) => { weightMap[x.instansi] = x.weight / totalWeight; });
+
+    const computed = list.map((item) => {
+      const kuotaFokus = state.focusMode === 'it' ? item.itKuota : item.totalKuota;
+      const gajiFokus = state.focusMode === 'it' ? (item.avgItGajiMax || item.avgGajiMax) : item.avgGajiMax;
+
+      const customVal = state.customActuals[item.instansi];
+      const actualTotal = customVal !== undefined && customVal !== '' ? Number(customVal) : item.actualApplicants;
+
+      let modTotalEst = Math.round(state.projectedNational * weightMap[item.instansi]);
+
+      if (actualTotal && actualTotal > 0 && state.projectedNational >= 217300) {
+        const scaleFactor = state.projectedNational / 217300;
+        const calibratedFromActual = Math.round(actualTotal * Math.pow(scaleFactor, 0.72));
+        modTotalEst = Math.max(modTotalEst, calibratedFromActual);
+      }
+
+      let modFokusEst = modTotalEst;
+      if (state.focusMode === 'it') {
+        if (item.itKuota <= 0) {
+          modFokusEst = 0;
+        } else {
+          const itShare = item.itKuota / Math.max(1, item.totalKuota);
+          const itDemandMultiplier = item.smaKuota > item.itKuota ? 0.52 : 0.82;
+          modFokusEst = Math.max(kuotaFokus, Math.round(modTotalEst * itShare * itDemandMultiplier));
+        }
+      }
+
+      const optEst = Math.max(1, Math.round(modFokusEst * 0.65));
+      const modEst = Math.max(1, modFokusEst);
+      const pesEst = Math.max(1, Math.round(modFokusEst * 1.45));
+
+      const safeKuota = Math.max(1, kuotaFokus);
+      const ratioOpt = kuotaFokus > 0 ? optEst / safeKuota : 9999;
+      const ratioMod = kuotaFokus > 0 ? modEst / safeKuota : 9999;
+      const ratioPes = kuotaFokus > 0 ? pesEst / safeKuota : 9999;
+
+      const tiketSkb = kuotaFokus * 3;
+      const skbProbOpt = kuotaFokus > 0 ? Math.min(100, (tiketSkb / optEst) * 100) : 0;
+      const skbProbMod = kuotaFokus > 0 ? Math.min(100, (tiketSkb / modEst) * 100) : 0;
+      const skbProbPes = kuotaFokus > 0 ? Math.min(100, (tiketSkb / pesEst) * 100) : 0;
+
+      let score = 0;
+      if (kuotaFokus > 0) {
+        const ratioScore = Math.max(0, Math.min(100, 100 - Math.log10(Math.max(1, ratioMod)) * 42));
+        const kuotaScore = Math.min(100, Math.log10(kuotaFokus + 1) * 26);
+        const salaryScore = Math.min(100, ((gajiFokus || 7000000) / 18000000) * 100);
+        score = Math.round(ratioScore * 0.50 + kuotaScore * 0.30 + salaryScore * 0.20);
+      }
+
+      return {
+        ...item,
+        kuotaFokus,
+        gajiFokus,
+        actualTotal,
+        optEst,
+        modEst,
+        pesEst,
+        ratioOpt,
+        ratioMod,
+        ratioPes,
+        skbProbOpt,
+        skbProbMod,
+        skbProbPes,
+        score
+      };
+    });
+
+    let filtered = computed.filter((x) => {
+      if (state.focusMode === 'it' && x.kuotaFokus <= 0) return false;
+      if (state.searchQuery && !x.instansi.toLowerCase().includes(state.searchQuery)) return false;
+      return true;
+    });
+
+    filtered.sort((a, b) => {
+      if (state.sortBy === 'ratio') return a.ratioMod - b.ratioMod;
+      if (state.sortBy === 'kuota') return b.kuotaFokus - a.kuotaFokus;
+      if (state.sortBy === 'gaji') return b.gajiFokus - a.gajiFokus;
+      return b.score - a.score;
+    });
+
+    return filtered;
+  }
+
+  function formatRupiah(num) {
+    if (!num) return '-';
+    return 'Rp ' + (num / 1000000).toFixed(1) + ' jt';
+  }
+
+  function renderAll() {
+    if (!state.data) return;
+
+    const ns = state.data.nationalStats || {};
+    if (el.pillLastSync) el.pillLastSync.textContent = `🕒 Sync: ${state.data.lastSynced}`;
+    if (el.pillTotalInstansi) el.pillTotalInstansi.textContent = `🏛️ ${ns.totalInstansi || 0} Instansi`;
+    if (el.pillTotalKuota) el.pillTotalKuota.textContent = `📌 ${(ns.totalKuotaApi || 0).toLocaleString('id-ID')} Kuota`;
+    if (el.pillItKuota) el.pillItKuota.textContent = `💻 ${(ns.totalItKuotaApi || 0).toLocaleString('id-ID')} IT`;
+
+    if (el.kpiTotalKuota) el.kpiTotalKuota.textContent = (ns.totalKuotaApi || 0).toLocaleString('id-ID');
+    if (el.kpiItKuota) el.kpiItKuota.textContent = (ns.totalItKuotaApi || 0).toLocaleString('id-ID');
+    if (el.kpiProjNational) el.kpiProjNational.textContent = state.projectedNational.toLocaleString('id-ID');
+
+    const models = computeInstansiModels();
+    if (models.length > 0 && el.kpiTopInst && el.kpiTopScore) {
+      el.kpiTopInst.textContent = models[0].instansi;
+      el.kpiTopScore.textContent = `Skor ${models[0].score}/100 • Rasio 1:${models[0].ratioMod.toFixed(1)}`;
+    }
+
+    renderTopCards(models.slice(0, 5));
+    renderTable(models);
+    renderMobileCards(models);
+  }
+
+  function renderTopCards(topList) {
+    if (!el.topRecGrid) return;
+    if (topList.length === 0) {
+      el.topRecGrid.innerHTML = '<p style="color:var(--text-muted);">Tidak ada instansi yang cocok dengan filter.</p>';
+      return;
+    }
+
+    el.topRecGrid.innerHTML = topList.map((item, idx) => {
+      const rank = idx + 1;
+      const isTop1 = rank === 1;
+      return `
+        <div class="rec-card ${isTop1 ? 'rank-1' : ''}" data-inst="${escapeHtml(item.instansi)}">
+          <div class="rec-rank-badge">${isTop1 ? '🥇' : '🏅'} Peringkat #${rank} • Skor ${item.score}/100</div>
+          <div class="rec-inst-name">${escapeHtml(item.instansi)}</div>
+          <div class="score-bar-track"><div class="score-bar-fill" style="width:${item.score}%;"></div></div>
+          <div class="rec-metrics">
+            <div>
+              <div style="color:var(--text-muted); font-size:0.7rem;">Kuota Fokus</div>
+              <div class="rec-metric-val">${item.kuotaFokus.toLocaleString('id-ID')} kursi</div>
+            </div>
+            <div>
+              <div style="color:var(--text-muted); font-size:0.7rem;">Rasio Moderat</div>
+              <div class="rec-metric-val">1 : ${item.ratioMod.toFixed(1)}</div>
+            </div>
+            <div>
+              <div style="color:var(--text-muted); font-size:0.7rem;">Peluang SKB</div>
+              <div style="font-weight:700; color:var(--success);">${item.skbProbMod.toFixed(1)}%</div>
+            </div>
+            <div>
+              <div style="color:var(--text-muted); font-size:0.7rem;">Avg Gaji Max</div>
+              <div style="font-weight:700;">${formatRupiah(item.gajiFokus)}</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    el.topRecGrid.querySelectorAll('.rec-card').forEach((card) => {
+      card.addEventListener('click', () => openDetailModal(card.dataset.inst));
+    });
+  }
+
+  function renderTable(models) {
+    if (!el.radarTableBody) return;
+    if (models.length === 0) {
+      el.radarTableBody.innerHTML = '<tr><td colspan="9" style="text-align:center; padding:24px; color:var(--text-muted);">Data tidak ditemukan.</td></tr>';
+      return;
+    }
+
+    el.radarTableBody.innerHTML = models.map((item, idx) => {
+      const rank = idx + 1;
+      const scoreClass = item.score >= 72 ? 'score-high' : item.score >= 55 ? 'score-mid' : 'score-low';
+      const actualInputVal = item.actualTotal !== null && item.actualTotal !== undefined ? item.actualTotal : '';
+
+      return `
+        <tr>
+          <td style="font-weight:800; color:var(--text-muted);">#${rank}</td>
+          <td>
+            <div style="font-weight:700; color:var(--text-main);">${escapeHtml(item.instansi)}</div>
+            <div style="font-size:0.72rem; color:var(--text-muted);">
+              Total: ${item.totalKuota.toLocaleString('id-ID')} • SMA: ${item.smaKuota.toLocaleString('id-ID')}
+            </div>
+          </td>
+          <td>
+            <div style="font-weight:800; font-size:0.94rem; color:var(--primary);">${item.kuotaFokus.toLocaleString('id-ID')}</div>
+            <div style="font-size:0.71rem; color:var(--text-muted);">Tiket SKB: ${(item.kuotaFokus * 3).toLocaleString('id-ID')}</div>
+          </td>
+          <td style="font-weight:700; white-space:nowrap;">${formatRupiah(item.gajiFokus)}</td>
+          <td>
+            <input type="number" min="0" class="input-actual" data-inst="${escapeHtml(item.instansi)}" value="${actualInputVal}" placeholder="Isi angka...">
+            ${item.actualTotal ? '<div style="font-size:0.68rem; color:var(--success); font-weight:700; margin-top:2px;">✓ Terkalibrasi</div>' : ''}
+          </td>
+          <td>
+            <div class="scenario-stack">
+              <span class="sc-opt">🟢 Opt: ~${item.optEst.toLocaleString('id-ID')} (1 : ${item.ratioOpt.toFixed(1)})</span>
+              <span class="sc-mod">🔵 Mod: ~${item.modEst.toLocaleString('id-ID')} (1 : ${item.ratioMod.toFixed(1)})</span>
+              <span class="sc-pes">🔴 Pes: ~${item.pesEst.toLocaleString('id-ID')} (1 : ${item.ratioPes.toFixed(1)})</span>
+            </div>
+          </td>
+          <td>
+            <div class="scenario-stack">
+              <span class="sc-opt">${item.skbProbOpt.toFixed(1)}%</span>
+              <span class="sc-mod">${item.skbProbMod.toFixed(1)}%</span>
+              <span class="sc-pes">${item.skbProbPes.toFixed(1)}%</span>
+            </div>
+          </td>
+          <td><span class="score-pill ${scoreClass}">${item.score}</span></td>
+          <td>
+            <button type="button" class="btn-detail-sm btn-open-detail" data-inst="${escapeHtml(item.instansi)}">🔍 Jabatan</button>
+          </td>
+        </tr>
+      `;
+    }).join('');
+
+    bindActualAndDetailListeners(el.radarTableBody);
+  }
+
+  function renderMobileCards(models) {
+    if (!el.mobileCardsList) return;
+    if (models.length === 0) {
+      el.mobileCardsList.innerHTML = '<p style="text-align:center; padding:16px; color:var(--text-muted);">Data tidak ditemukan.</p>';
+      return;
+    }
+
+    el.mobileCardsList.innerHTML = models.map((item, idx) => {
+      const rank = idx + 1;
+      const scoreClass = item.score >= 72 ? 'score-high' : item.score >= 55 ? 'score-mid' : 'score-low';
+      const actualInputVal = item.actualTotal !== null && item.actualTotal !== undefined ? item.actualTotal : '';
+
+      return `
+        <div class="mob-inst-card">
+          <div style="display:flex; justify-content:space-between; align-items:start; gap:8px; margin-bottom:8px;">
+            <div>
+              <span style="font-size:0.74rem; font-weight:800; color:var(--primary);">#${rank}</span>
+              <div style="font-weight:800; font-size:0.95rem; line-height:1.3;">${escapeHtml(item.instansi)}</div>
+            </div>
+            <span class="score-pill ${scoreClass}">${item.score}</span>
+          </div>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; font-size:0.76rem; margin-bottom:10px;">
+            <div>Kuota Fokus: <strong>${item.kuotaFokus.toLocaleString('id-ID')}</strong></div>
+            <div>Gaji Max: <strong>${formatRupiah(item.gajiFokus)}</strong></div>
+          </div>
+
+          <div class="scenario-stack" style="background:rgba(59,130,246,0.06); padding:8px 10px; border-radius:8px; margin-bottom:10px;">
+            <span class="sc-opt">🟢 Opt: 1 : ${item.ratioOpt.toFixed(1)} (SKB ${item.skbProbOpt.toFixed(0)}%)</span>
+            <span class="sc-mod">🔵 Mod: 1 : ${item.ratioMod.toFixed(1)} (SKB ${item.skbProbMod.toFixed(0)}%)</span>
+            <span class="sc-pes">🔴 Pes: 1 : ${item.ratioPes.toFixed(1)} (SKB ${item.skbProbPes.toFixed(0)}%)</span>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <div style="display:flex; align-items:center; gap:6px; font-size:0.75rem;">
+              <span>Aktual:</span>
+              <input type="number" min="0" class="input-actual" style="width:88px;" data-inst="${escapeHtml(item.instansi)}" value="${actualInputVal}" placeholder="Angka...">
+            </div>
+            <button type="button" class="btn-detail-sm btn-open-detail" data-inst="${escapeHtml(item.instansi)}">🔍 Jabatan IT</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    bindActualAndDetailListeners(el.mobileCardsList);
+  }
+
+  function bindActualAndDetailListeners(container) {
+    container.querySelectorAll('.input-actual').forEach((inp) => {
+      inp.addEventListener('change', (e) => {
+        const inst = e.target.dataset.inst;
+        const val = e.target.value.trim();
+        if (val === '') {
+          delete state.customActuals[inst];
+        } else {
+          state.customActuals[inst] = Number(val);
+        }
+        saveCustomActuals();
+        renderAll();
+        showToast(`Data aktual ${inst} diperbarui.`);
+      });
+    });
+
+    container.querySelectorAll('.btn-open-detail').forEach((btn) => {
+      btn.addEventListener('click', () => openDetailModal(btn.dataset.inst));
+    });
+  }
+
+  function openDetailModal(instName) {
+    if (!state.data) return;
+    const item = state.data.instansi.find((x) => x.instansi === instName);
+    if (!item) return;
+
+    el.modalTitle.textContent = item.instansi;
+    el.modalSubtitle.textContent = `Total Kuota: ${item.totalKuota.toLocaleString('id-ID')} | Kuota IT: ${item.itKuota.toLocaleString('id-ID')} | Rata-rata Gaji Max: ${formatRupiah(item.avgGajiMax)}`;
+
+    const jobs = item.itJobs || [];
+    if (jobs.length === 0) {
+      el.modalBody.innerHTML = '<p style="color:var(--text-muted); padding:16px 0;">Tidak ada formasi spesifik jurusan IT pada data API instansi ini.</p>';
+    } else {
+      el.modalBody.innerHTML = `
+        <table class="radar-table" style="font-size:0.8rem; display:table;">
+          <thead>
+            <tr>
+              <th>Nama Jabatan</th>
+              <th>Jenis</th>
+              <th>Kuota</th>
+              <th>Lokasi</th>
+              <th>Gaji (API)</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${jobs.map((j) => `
+              <tr>
+                <td>
+                  <div style="font-weight:700;">${escapeHtml(j.jabatan)}</div>
+                  <div style="font-size:0.7rem; color:var(--text-muted);">Kode: ${escapeHtml(j.kode)} • ${j.jurusanCount} prodi</div>
+                </td>
+                <td>${escapeHtml(j.jenisFormasi)}</td>
+                <td style="font-weight:800; color:var(--primary);">${j.kuota.toLocaleString('id-ID')}</td>
+                <td>${j.lokasiCount} unit</td>
+                <td style="white-space:nowrap;">${formatRupiah(j.gajiMin)} – ${formatRupiah(j.gajiMax)}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `;
+    }
+
+    el.modalDetail.style.display = 'flex';
+  }
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  document.addEventListener('DOMContentLoaded', init);
+})();

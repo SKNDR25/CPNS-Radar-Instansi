@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1e3a8a">
+  <title>Radar Peluang CPNS 2026 • Pemantau 22 Instansi</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="badge-logo">📡 RADAR CPNS</div>
+      <div class="title-group">
+        <h1>Pemantau Peluang 22 Instansi 2026</h1>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="topbar-tools">
+        <button id="btn-sync-live" class="btn-tool" title="Tarik ulang data formasi langsung dari API BKN">🔄 Sync API</button>
+        <button id="btn-lock-app" class="btn-tool btn-icon-tool" title="Kunci Akses Aplikasi">🔒</button>
+        <button id="btn-theme-toggle" class="btn-tool btn-icon-tool" title="Ganti Tema">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="radar-container" id="main-app-content" style="display: none;">
+    <!-- Hero Banner -->
+    <section class="radar-hero">
+      <div>
+        <h2>Radar Analisis Peluang & Proyeksi Pelamar CPNS 2026</h2>
+        <p>
+          Mengambil data formasi resmi dari API SSCASN BKN (<code>api-rekrutmen.bkn.go.id</code>) dan menghitung
+          simulasi <strong>3 Skenario Kemungkinan</strong> serta <strong>Ranking Rekomendasi Instansi</strong>
+          berdasarkan kuota, gaji, sebaran formasi SMA/Umum, dan data pelamar aktual.
+        </p>
+        <div class="radar-meta-pills">
+          <span class="meta-pill" id="pill-last-sync">Sync: Memuat...</span>
+          <span class="meta-pill" id="pill-total-instansi">Instansi: -</span>
+          <span class="meta-pill" id="pill-total-kuota">Kuota Tayang: -</span>
+          <span class="meta-pill" id="pill-it-kuota">Formasi IT: -</span>
+        </div>
+      </div>
+      <div style="text-align: right;">
+        <div style="font-size: 0.72rem; color: #93c5fd; font-weight: 700; text-transform: uppercase;">Batas Akhir Pendaftaran</div>
+        <div style="font-size: 1.2rem; font-weight: 800;">21 Desember 2026</div>
+        <div style="font-size: 0.76rem; color: #cbd5e1; margin-top: 2px;">Update Nasional BKN: 217.300 Pelamar</div>
+      </div>
+    </section>
+
+    <!-- KPI Summary Strip -->
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Kuota Tayang API</div>
+        <div class="kpi-value" id="kpi-total-kuota">-</div>
+        <div class="kpi-sub">Dari 22 Instansi Pusat</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Formasi Khusus IT</div>
+        <div class="kpi-value" id="kpi-it-kuota" style="color: var(--primary);">-</div>
+        <div class="kpi-sub">S-1 Informatika / SI / TI</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Asumsi Pelamar Nasional</div>
+        <div class="kpi-value" id="kpi-proj-national">3.000.000</div>
+        <div class="kpi-sub">Proyeksi s/d 21 Des 2026</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Rekomendasi #1 Saat Ini</div>
+        <div class="kpi-value" id="kpi-top-inst" style="font-size: 1rem; color: var(--success);">-</div>
+        <div class="kpi-sub" id="kpi-top-score">Skor Peluang: -</div>
+      </div>
+    </section>
+
+    <!-- Controls & Scenario Config -->
+    <section class="radar-controls-card">
+      <div class="control-group">
+        <label>1. Filter Fokus Analisis</label>
+        <div class="segmented-btns">
+          <button type="button" class="seg-btn active" data-focus="it">💻 Khusus S-1 IT</button>
+          <button type="button" class="seg-btn" data-focus="all">🏛️ Semua Formasi</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label>2. Asumsi Total Pelamar Nasional: <span id="lbl-national-proj" style="color: var(--primary);">3.000.000</span></label>
+        <input type="range" id="slider-national-proj" min="217300" max="4500000" step="50000" value="3000000" style="width: 100%; cursor: pointer;">
+        <div class="preset-row">
+          <button type="button" class="preset-chip" data-proj="217300">217rb (Awal)</button>
+          <button type="button" class="preset-chip" data-proj="1500000">1,5 Jt</button>
+          <button type="button" class="preset-chip active" data-proj="3000000">3 Jt (BKN)</button>
+          <button type="button" class="preset-chip" data-proj="4000000">4 Jt (Ketat)</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label>3. Cari Instansi & Reset Input</label>
+        <div style="display: flex; gap: 8px;">
+          <input type="text" id="input-search-instansi" class="form-control" placeholder="Cari kementerian / lembaga...">
+          <button type="button" id="btn-reset-actuals" class="btn-detail-sm" title="Reset input pelamar aktual">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top 5 Recommendation Cards -->
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 6px;">
+      <h3 style="font-size: 1.02rem; font-weight: 800;">🏆 Top 5 Rekomendasi Instansi Peluang Terbesar</h3>
+      <span style="font-size: 0.76rem; color: var(--text-muted);">Tap / klik kartu untuk rincian jabatan IT</span>
+    </div>
+    <section class="top-rec-grid" id="top-rec-grid"></section>
+
+    <!-- Full Ranking Table (Desktop) & Cards (Mobile) -->
+    <section class="table-card">
+      <div class="table-header-bar">
+        <div>
+          <h3 style="font-size: 0.98rem; font-weight: 800;">📊 Ranking & Simulasi Kemungkinan Semua Instansi</h3>
+          <p style="font-size: 0.76rem; color: var(--text-muted); margin-top: 2px;">
+            Isi kolom <strong>Pelamar Aktual</strong> bila ada rilis BKN/SSCASN terbaru agar proyeksi otomatis terkalibrasi.
+          </p>
+        </div>
+        <div>
+          <select id="select-sort-by" class="form-control" style="width: auto; font-size: 0.8rem;">
+            <option value="score">Urutkan: Skor Peluang Tertinggi</option>
+            <option value="ratio">Urutkan: Rasio Paling Longgar (1:X)</option>
+            <option value="kuota">Urutkan: Kuota Terbanyak</option>
+            <option value="gaji">Urutkan: Rata-rata Gaji Tertinggi</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table class="radar-table">
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Instansi</th>
+              <th>Kuota Fokus</th>
+              <th>Gaji Max</th>
+              <th>Pelamar Aktual</th>
+              <th>Simulasi 3 Kemungkinan (Est. Pelamar & Rasio)</th>
+              <th>Peluang SKB</th>
+              <th>Skor</th>
+              <th>Detail</th>
+            </tr>
+          </thead>
+          <tbody id="radar-table-body"></tbody>
+        </table>
+      </div>
+
+      <!-- Mobile Card View -->
+      <div class="mobile-cards-list" id="mobile-cards-list"></div>
+    </section>
+
+    <!-- Methodology Explanation -->
+    <section class="formula-box">
+      <strong>📐 Metodologi Perhitungan Peluang & Proyeksi:</strong><br>
+      • <strong>Sumber Formasi:</strong> API SSCASN BKN (<code>/portal/api/spf</code>). Saat di-hosting di Vercel, tombol <strong>🔄 Sync API</strong> memanggil proxy serverless <code>/api/bkn</code> agar bebas blokir CORS.<br>
+      • <strong>3 Skenario Kemungkinan:</strong> <strong>Optimis</strong> (0,65×), <strong>Moderat</strong> (1,0×), dan <strong>Pesimis</strong> (1,45×) berdasarkan bobot kuota, magnet formasi SMA, rata-rata gaji, dan kalibrasi data aktual BKN (Kemenkum 40.101 pelamar).<br>
+      • <strong>Skor Peluang (0–100):</strong> 50% Kelonggaran Rasio + 30% Besar Kuota/Tiket SKB + 20% Gaji.
+    </section>
+  </main>
+
+  <!-- Modal Detail Jabatan IT -->
+  <div id="modal-instansi-detail" class="modal-overlay" style="display: none;">
+    <div class="modal-content" style="max-width: 820px; width: 96%; max-height: 86vh; overflow-y: auto;">
+      <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 14px; border-bottom: 1px solid var(--border); padding-bottom: 10px; gap: 10px;">
+        <div>
+          <h3 id="modal-inst-title" style="font-size: 1.1rem; font-weight: 800;">Detail Formasi IT</h3>
+          <p id="modal-inst-subtitle" style="font-size: 0.8rem; color: var(--text-muted); margin-top: 2px;"></p>
+        </div>
+        <button type="button" id="btn-close-modal-detail" class="btn-detail-sm">✕ Tutup</button>
+      </div>
+      <div id="modal-inst-body"></div>
+    </div>
+  </div>
+
+  <!-- Password Gate Overlay -->
+  <div id="password-gate-overlay" class="gate-overlay">
+    <div class="gate-card">
+      <div class="gate-icon">🔐</div>
+      <h2>Akses Terbatas • Radar CPNS 2026</h2>
+      <p>Masukkan password untuk membuka dashboard pemantau peluang &amp; proyeksi 22 instansi.</p>
+      <form id="form-password-gate" style="margin-top: 16px;">
+        <input type="password" id="input-gate-password" class="form-control" placeholder="Masukkan Password..." autocomplete="current-password" required style="text-align: center; font-size: 1rem; padding: 11px 14px; letter-spacing: 1px;">
+        <div id="gate-error-msg" style="color: var(--danger); font-size: 0.8rem; font-weight: 700; margin-top: 8px; display: none;">
+          Password salah. Silakan coba lagi.
+        </div>
+        <button type="submit" class="btn-gate-submit">🔓 Buka Dashboard</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="data_formasi_live.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
