@@ -37,6 +37,11 @@ def is_jabar_location(loc):
     return any(k in u_clean for k in JABAR_KEYWORDS)
 
 
+def is_s1_education(grp, pend):
+    combined = f"{grp} {pend}".upper()
+    return any(k in combined for k in ("S-1", "S1", "D-IV", "DIPLOMA IV", "SARJANA"))
+
+
 def fetch_spf_data():
     ctx = ssl.create_default_context()
     ctx.check_hostname = False
@@ -99,6 +104,8 @@ def build_summary(rows):
         gmax = int(row.get("penghasilan_max") or 0)
         lokasi = row.get("lokasi_formasi") or "-"
         jabar = is_jabar_location(lokasi)
+        s1 = is_s1_education(grp, pend)
+        is_it = any(k in pend for k in IT_KEYWORDS)
 
         if inst not in inst_map:
             inst_map[inst] = {
@@ -106,10 +113,12 @@ def build_summary(rows):
                 "totalKuota": 0,
                 "totalRows": 0,
                 "itKuota": 0,
-                "itRows": 0,
+                "s1Kuota": 0,
+                "s1ItKuota": 0,
                 "jabarKuota": 0,
                 "jabarItKuota": 0,
-                "jabarRows": 0,
+                "jabarS1Kuota": 0,
+                "jabarS1ItKuota": 0,
                 "smaKuota": 0,
                 "gajiMinSum": 0,
                 "gajiMaxSum": 0,
@@ -118,8 +127,11 @@ def build_summary(rows):
                 "itGajiCount": 0,
                 "avgJurusanPerRowSum": 0,
                 "itJobsMap": {},
+                "s1ItJobsMap": {},
                 "jabarItJobsMap": {},
+                "jabarS1ItJobsMap": {},
                 "jabarAllJobsMap": {},
+                "jabarS1AllJobsMap": {},
                 "actualApplicants": OFFICIAL_BKN_APPLICANTS.get(inst, None),
             }
 
@@ -137,22 +149,31 @@ def build_summary(rows):
             s["gajiMaxSum"] += gmax
             s["gajiCount"] += 1
 
-        is_it = any(k in pend for k in IT_KEYWORDS)
+        if s1:
+            s["s1Kuota"] += kuota
+
         if is_it:
             s["itKuota"] += kuota
-            s["itRows"] += 1
             if gmax > 0:
                 s["itGajiMaxSum"] += gmax
                 s["itGajiCount"] += 1
             upsert_job(s["itJobsMap"], row, kuota, jurusan_count, lokasi)
+            if s1:
+                s["s1ItKuota"] += kuota
+                upsert_job(s["s1ItJobsMap"], row, kuota, jurusan_count, lokasi)
 
         if jabar:
             s["jabarKuota"] += kuota
-            s["jabarRows"] += 1
             upsert_job(s["jabarAllJobsMap"], row, kuota, jurusan_count, lokasi)
+            if s1:
+                s["jabarS1Kuota"] += kuota
+                upsert_job(s["jabarS1AllJobsMap"], row, kuota, jurusan_count, lokasi)
             if is_it:
                 s["jabarItKuota"] += kuota
                 upsert_job(s["jabarItJobsMap"], row, kuota, jurusan_count, lokasi)
+                if s1:
+                    s["jabarS1ItKuota"] += kuota
+                    upsert_job(s["jabarS1ItJobsMap"], row, kuota, jurusan_count, lokasi)
 
     instansi_list = []
     for inst, s in inst_map.items():
@@ -166,10 +187,12 @@ def build_summary(rows):
             "totalKuota": s["totalKuota"],
             "totalRows": s["totalRows"],
             "itKuota": s["itKuota"],
-            "itRows": s["itRows"],
+            "s1Kuota": s["s1Kuota"],
+            "s1ItKuota": s["s1ItKuota"],
             "jabarKuota": s["jabarKuota"],
             "jabarItKuota": s["jabarItKuota"],
-            "jabarRows": s["jabarRows"],
+            "jabarS1Kuota": s["jabarS1Kuota"],
+            "jabarS1ItKuota": s["jabarS1ItKuota"],
             "smaKuota": s["smaKuota"],
             "avgGajiMin": avg_gaji_min,
             "avgGajiMax": avg_gaji_max,
@@ -177,8 +200,11 @@ def build_summary(rows):
             "avgJurusanPerRow": avg_jurusan,
             "actualApplicants": s["actualApplicants"],
             "itJobs": sorted(s["itJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
+            "s1ItJobs": sorted(s["s1ItJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
             "jabarItJobs": sorted(s["jabarItJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
+            "jabarS1ItJobs": sorted(s["jabarS1ItJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
             "jabarAllJobs": sorted(s["jabarAllJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
+            "jabarS1AllJobs": sorted(s["jabarS1AllJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
         })
 
     instansi_list.sort(key=lambda x: x["totalKuota"], reverse=True)
@@ -194,8 +220,12 @@ def build_summary(rows):
             "totalInstansi": len(instansi_list),
             "totalKuotaApi": sum(x["totalKuota"] for x in instansi_list),
             "totalItKuotaApi": sum(x["itKuota"] for x in instansi_list),
+            "totalS1KuotaApi": sum(x["s1Kuota"] for x in instansi_list),
+            "totalS1ItKuotaApi": sum(x["s1ItKuota"] for x in instansi_list),
             "totalJabarKuotaApi": sum(x["jabarKuota"] for x in instansi_list),
             "totalJabarItKuotaApi": sum(x["jabarItKuota"] for x in instansi_list),
+            "totalJabarS1KuotaApi": sum(x["jabarS1Kuota"] for x in instansi_list),
+            "totalJabarS1ItKuotaApi": sum(x["jabarS1ItKuota"] for x in instansi_list),
             "totalRowsApi": len(rows),
         },
         "instansi": instansi_list,
@@ -219,14 +249,9 @@ def main():
         json.dump(summary, f, ensure_ascii=False)
         f.write(";\n")
 
+    ns = summary["nationalStats"]
     print(f"Saved {json_path} and {js_path}")
-    print(
-        f"Instansi: {summary['nationalStats']['totalInstansi']}, "
-        f"Total Kuota: {summary['nationalStats']['totalKuotaApi']}, "
-        f"IT Kuota: {summary['nationalStats']['totalItKuotaApi']}, "
-        f"Jabar Kuota: {summary['nationalStats']['totalJabarKuotaApi']}, "
-        f"Jabar IT: {summary['nationalStats']['totalJabarItKuotaApi']}"
-    )
+    print(f"S1 IT Nas: {ns['totalS1ItKuotaApi']}, Jabar S1 IT: {ns['totalJabarS1ItKuotaApi']}")
 
 
 if __name__ == "__main__":

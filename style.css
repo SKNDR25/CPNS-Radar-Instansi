@@ -284,8 +284,8 @@ body {
   border-radius: 12px;
   padding: 16px 20px;
   display: grid;
-  grid-template-columns: 220px 220px 1fr 240px;
-  gap: 16px;
+  grid-template-columns: repeat(2, minmax(190px, 220px)) 200px 1fr 220px;
+  gap: 14px;
   align-items: end;
   box-shadow: var(--shadow-sm);
 }
@@ -308,13 +308,14 @@ body {
 }
 
 .seg-btn,
-.loc-btn {
+.loc-btn,
+.edu-btn {
   flex: 1;
   height: 32px;
-  padding: 0 10px;
+  padding: 0 8px;
   border: none;
   border-radius: 6px;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 500;
   cursor: pointer;
   background: transparent;
@@ -323,14 +324,16 @@ body {
 }
 
 .seg-btn.active,
-.loc-btn.active {
+.loc-btn.active,
+.edu-btn.active {
   background: var(--surface);
   color: var(--text-primary);
   box-shadow: var(--shadow-sm);
 }
 
 [data-theme="dark"] .seg-btn.active,
-[data-theme="dark"] .loc-btn.active {
+[data-theme="dark"] .loc-btn.active,
+[data-theme="dark"] .edu-btn.active {
   background: var(--surface-raised);
   border: 1px solid var(--border-strong);
 }
