@@ -5,9 +5,12 @@
   const PASSWORD_SHA256 = '2b6d76990ddf864139e243d86977f0044b7de6250cd6c4845877ad8748375bde';
   const PASSWORD_FNV1A = '5d5fb3ed';
 
+  const SUN_SVG = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>';
+  const MOON_SVG = '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>';
+
   const state = {
     data: window.LIVE_FORMASI_DATA || null,
-    focusMode: 'it', // 'it' | 'all'
+    focusMode: 'it',
     projectedNational: 3000000,
     searchQuery: '',
     sortBy: 'score',
@@ -16,12 +19,12 @@
 
   const el = {
     btnThemeToggle: document.getElementById('btn-theme-toggle'),
+    iconTheme: document.getElementById('icon-theme'),
     btnSyncLive: document.getElementById('btn-sync-live'),
-    pillLastSync: document.getElementById('pill-last-sync'),
+    topbarSyncLabel: document.getElementById('topbar-sync-label'),
     pillTotalInstansi: document.getElementById('pill-total-instansi'),
-    pillTotalKuota: document.getElementById('pill-total-kuota'),
-    pillItKuota: document.getElementById('pill-it-kuota'),
     kpiTotalKuota: document.getElementById('kpi-total-kuota'),
+    kpiTotalRows: document.getElementById('kpi-total-rows'),
     kpiItKuota: document.getElementById('kpi-it-kuota'),
     kpiProjNational: document.getElementById('kpi-proj-national'),
     kpiTopInst: document.getElementById('kpi-top-inst'),
@@ -33,7 +36,8 @@
     inputSearchInstansi: document.getElementById('input-search-instansi'),
     btnResetActuals: document.getElementById('btn-reset-actuals'),
     selectSortBy: document.getElementById('select-sort-by'),
-    topRecGrid: document.getElementById('top-rec-grid'),
+    topChartList: document.getElementById('top-chart-list'),
+    topRankedList: document.getElementById('top-ranked-list'),
     radarTableBody: document.getElementById('radar-table-body'),
     mobileCardsList: document.getElementById('mobile-cards-list'),
     modalDetail: document.getElementById('modal-instansi-detail'),
@@ -75,7 +79,7 @@
 
   function unlockApp() {
     if (el.gateOverlay) el.gateOverlay.style.display = 'none';
-    if (el.mainAppContent) el.mainAppContent.style.display = 'block';
+    if (el.mainAppContent) el.mainAppContent.style.display = 'flex';
     try {
       sessionStorage.setItem(STORAGE_KEY_GATE, '1');
     } catch (e) {}
@@ -107,7 +111,7 @@
         if (ok) {
           if (el.gateErrorMsg) el.gateErrorMsg.style.display = 'none';
           unlockApp();
-          showToast('Akses dibuka. Selamat memantau formasi!');
+          showToast('Sesi dibuka');
         } else {
           if (el.gateErrorMsg) el.gateErrorMsg.style.display = 'block';
         }
@@ -127,7 +131,7 @@
     el.toastContainer.appendChild(toast);
     setTimeout(() => {
       if (toast.parentNode) toast.remove();
-    }, 3800);
+    }, 3600);
   }
 
   function setupTheme() {
@@ -146,10 +150,10 @@
   function applyTheme(theme) {
     if (theme === 'dark') {
       document.documentElement.setAttribute('data-theme', 'dark');
-      if (el.btnThemeToggle) el.btnThemeToggle.innerHTML = '☀️';
+      if (el.iconTheme) el.iconTheme.innerHTML = SUN_SVG;
     } else {
       document.documentElement.removeAttribute('data-theme');
-      if (el.btnThemeToggle) el.btnThemeToggle.innerHTML = '🌙';
+      if (el.iconTheme) el.iconTheme.innerHTML = MOON_SVG;
     }
   }
 
@@ -220,7 +224,7 @@
         state.customActuals = {};
         saveCustomActuals();
         renderAll();
-        showToast('Input pelamar aktual direset ke baseline BKN.');
+        showToast('Input pelamar aktual dikembalikan ke baseline BKN');
       });
     }
 
@@ -243,8 +247,8 @@
 
   async function tryLiveApiSync() {
     if (!state.data) return;
-    const origText = el.btnSyncLive.innerHTML;
-    el.btnSyncLive.innerHTML = '⏳ Syncing...';
+    const origHtml = el.btnSyncLive.innerHTML;
+    el.btnSyncLive.textContent = 'Menyinkronkan...';
     el.btnSyncLive.disabled = true;
 
     const isHttp = window.location.protocol.startsWith('http');
@@ -260,20 +264,18 @@
         if (json && json.error === false && Array.isArray(json.data)) {
           state.data = rebuildSummaryFromRows(json.data);
           renderAll();
-          showToast(`Sync API BKN berhasil! (${json.data.length.toLocaleString('id-ID')} formasi)`);
+          showToast(`Sync API selesai (${json.data.length.toLocaleString('id-ID')} baris formasi)`);
           success = true;
           break;
         }
-      } catch (e) {
-        // try next endpoint
-      }
+      } catch (e) {}
     }
 
     if (!success) {
-      showToast('Mode lokal: jalankan "python scripts/sync_sscasn_api.py" untuk update snapshot.');
+      showToast('Mode lokal: jalankan scripts/sync_sscasn_api.py untuk pembaruan offline');
     }
 
-    el.btnSyncLive.innerHTML = origText;
+    el.btnSyncLive.innerHTML = origHtml;
     el.btnSyncLive.disabled = false;
   }
 
@@ -460,72 +462,82 @@
     if (!state.data) return;
 
     const ns = state.data.nationalStats || {};
-    if (el.pillLastSync) el.pillLastSync.textContent = `🕒 Sync: ${state.data.lastSynced}`;
-    if (el.pillTotalInstansi) el.pillTotalInstansi.textContent = `🏛️ ${ns.totalInstansi || 0} Instansi`;
-    if (el.pillTotalKuota) el.pillTotalKuota.textContent = `📌 ${(ns.totalKuotaApi || 0).toLocaleString('id-ID')} Kuota`;
-    if (el.pillItKuota) el.pillItKuota.textContent = `💻 ${(ns.totalItKuotaApi || 0).toLocaleString('id-ID')} IT`;
+    if (el.topbarSyncLabel) el.topbarSyncLabel.textContent = `Sync API: ${state.data.lastSynced}`;
+    if (el.pillTotalInstansi) el.pillTotalInstansi.textContent = `${ns.totalInstansi || 0} instansi tayang`;
 
     if (el.kpiTotalKuota) el.kpiTotalKuota.textContent = (ns.totalKuotaApi || 0).toLocaleString('id-ID');
+    if (el.kpiTotalRows) el.kpiTotalRows.textContent = `${(ns.totalRowsApi || 0).toLocaleString('id-ID')} baris formasi`;
     if (el.kpiItKuota) el.kpiItKuota.textContent = (ns.totalItKuotaApi || 0).toLocaleString('id-ID');
     if (el.kpiProjNational) el.kpiProjNational.textContent = state.projectedNational.toLocaleString('id-ID');
 
     const models = computeInstansiModels();
     if (models.length > 0 && el.kpiTopInst && el.kpiTopScore) {
       el.kpiTopInst.textContent = models[0].instansi;
-      el.kpiTopScore.textContent = `Skor ${models[0].score}/100 • Rasio 1:${models[0].ratioMod.toFixed(1)}`;
+      el.kpiTopScore.textContent = `Skor ${models[0].score}/100 · Rasio 1:${models[0].ratioMod.toFixed(1)}`;
+    } else if (el.kpiTopInst && el.kpiTopScore) {
+      el.kpiTopInst.textContent = '-';
+      el.kpiTopScore.textContent = 'Tidak ada data';
     }
 
-    renderTopCards(models.slice(0, 5));
+    renderTopInsights(models.slice(0, 5));
     renderTable(models);
     renderMobileCards(models);
   }
 
-  function renderTopCards(topList) {
-    if (!el.topRecGrid) return;
-    if (topList.length === 0) {
-      el.topRecGrid.innerHTML = '<p style="color:var(--text-muted);">Tidak ada instansi yang cocok dengan filter.</p>';
-      return;
-    }
-
-    el.topRecGrid.innerHTML = topList.map((item, idx) => {
-      const rank = idx + 1;
-      const isTop1 = rank === 1;
-      return `
-        <div class="rec-card ${isTop1 ? 'rank-1' : ''}" data-inst="${escapeHtml(item.instansi)}">
-          <div class="rec-rank-badge">${isTop1 ? '🥇' : '🏅'} Peringkat #${rank} • Skor ${item.score}/100</div>
-          <div class="rec-inst-name">${escapeHtml(item.instansi)}</div>
-          <div class="score-bar-track"><div class="score-bar-fill" style="width:${item.score}%;"></div></div>
-          <div class="rec-metrics">
-            <div>
-              <div style="color:var(--text-muted); font-size:0.7rem;">Kuota Fokus</div>
-              <div class="rec-metric-val">${item.kuotaFokus.toLocaleString('id-ID')} kursi</div>
+  function renderTopInsights(topList) {
+    if (el.topChartList) {
+      if (topList.length === 0) {
+        el.topChartList.innerHTML = '<p style="color:var(--text-muted); font-size:13px;">Tidak ada instansi yang cocok</p>';
+      } else {
+        el.topChartList.innerHTML = topList.map((item, idx) => `
+          <div class="chart-row ${idx === 0 ? 'is-top' : ''}" data-inst="${escapeHtml(item.instansi)}">
+            <div class="chart-row-meta">
+              <span class="chart-row-name">${idx + 1}. ${escapeHtml(item.instansi)}</span>
+              <span class="chart-row-val">${item.score}/100</span>
             </div>
-            <div>
-              <div style="color:var(--text-muted); font-size:0.7rem;">Rasio Moderat</div>
-              <div class="rec-metric-val">1 : ${item.ratioMod.toFixed(1)}</div>
-            </div>
-            <div>
-              <div style="color:var(--text-muted); font-size:0.7rem;">Peluang SKB</div>
-              <div style="font-weight:700; color:var(--success);">${item.skbProbMod.toFixed(1)}%</div>
-            </div>
-            <div>
-              <div style="color:var(--text-muted); font-size:0.7rem;">Avg Gaji Max</div>
-              <div style="font-weight:700;">${formatRupiah(item.gajiFokus)}</div>
+            <div class="chart-track">
+              <div class="chart-fill" style="width:${item.score}%;"></div>
             </div>
           </div>
-        </div>
-      `;
-    }).join('');
+        `).join('');
 
-    el.topRecGrid.querySelectorAll('.rec-card').forEach((card) => {
-      card.addEventListener('click', () => openDetailModal(card.dataset.inst));
-    });
+        el.topChartList.querySelectorAll('.chart-row').forEach((row) => {
+          row.addEventListener('click', () => openDetailModal(row.dataset.inst));
+        });
+      }
+    }
+
+    if (el.topRankedList) {
+      if (topList.length === 0) {
+        el.topRankedList.innerHTML = '<p style="color:var(--text-muted); font-size:13px;">Tidak ada data</p>';
+      } else {
+        el.topRankedList.innerHTML = topList.map((item, idx) => `
+          <div class="ranked-item" data-inst="${escapeHtml(item.instansi)}">
+            <div class="ranked-left">
+              <span class="rank-num">#${idx + 1}</span>
+              <div style="min-width:0;">
+                <div class="ranked-name">${escapeHtml(item.instansi)}</div>
+                <div class="ranked-sub">${item.kuotaFokus.toLocaleString('id-ID')} kursi · ${formatRupiah(item.gajiFokus)}</div>
+              </div>
+            </div>
+            <div class="ranked-right">
+              <div style="font-size:13px; font-weight:500; color:var(--text-primary);">1 : ${item.ratioMod.toFixed(1)}</div>
+              <div style="font-size:12px; color:var(--sem-good);">SKB ${item.skbProbMod.toFixed(0)}%</div>
+            </div>
+          </div>
+        `).join('');
+
+        el.topRankedList.querySelectorAll('.ranked-item').forEach((row) => {
+          row.addEventListener('click', () => openDetailModal(row.dataset.inst));
+        });
+      }
+    }
   }
 
   function renderTable(models) {
     if (!el.radarTableBody) return;
     if (models.length === 0) {
-      el.radarTableBody.innerHTML = '<tr><td colspan="9" style="text-align:center; padding:24px; color:var(--text-muted);">Data tidak ditemukan.</td></tr>';
+      el.radarTableBody.innerHTML = '<tr><td colspan="9" style="text-align:center; padding:24px; color:var(--text-muted);">Data tidak ditemukan</td></tr>';
       return;
     }
 
@@ -536,39 +548,37 @@
 
       return `
         <tr>
-          <td style="font-weight:800; color:var(--text-muted);">#${rank}</td>
+          <td class="tabular" style="color:var(--text-muted);">${rank}</td>
           <td>
-            <div style="font-weight:700; color:var(--text-main);">${escapeHtml(item.instansi)}</div>
-            <div style="font-size:0.72rem; color:var(--text-muted);">
-              Total: ${item.totalKuota.toLocaleString('id-ID')} • SMA: ${item.smaKuota.toLocaleString('id-ID')}
-            </div>
+            <div class="inst-title">${escapeHtml(item.instansi)}</div>
+            <div class="inst-meta">Total ${item.totalKuota.toLocaleString('id-ID')} · SMA ${item.smaKuota.toLocaleString('id-ID')}</div>
           </td>
-          <td>
-            <div style="font-weight:800; font-size:0.94rem; color:var(--primary);">${item.kuotaFokus.toLocaleString('id-ID')}</div>
-            <div style="font-size:0.71rem; color:var(--text-muted);">Tiket SKB: ${(item.kuotaFokus * 3).toLocaleString('id-ID')}</div>
+          <td class="num">
+            <div style="font-weight:500; color:var(--text-primary);">${item.kuotaFokus.toLocaleString('id-ID')}</div>
+            <div style="font-size:11px; color:var(--text-muted);">SKB ${(item.kuotaFokus * 3).toLocaleString('id-ID')}</div>
           </td>
-          <td style="font-weight:700; white-space:nowrap;">${formatRupiah(item.gajiFokus)}</td>
-          <td>
-            <input type="number" min="0" class="input-actual" data-inst="${escapeHtml(item.instansi)}" value="${actualInputVal}" placeholder="Isi angka...">
-            ${item.actualTotal ? '<div style="font-size:0.68rem; color:var(--success); font-weight:700; margin-top:2px;">✓ Terkalibrasi</div>' : ''}
-          </td>
-          <td>
-            <div class="scenario-stack">
-              <span class="sc-opt">🟢 Opt: ~${item.optEst.toLocaleString('id-ID')} (1 : ${item.ratioOpt.toFixed(1)})</span>
-              <span class="sc-mod">🔵 Mod: ~${item.modEst.toLocaleString('id-ID')} (1 : ${item.ratioMod.toFixed(1)})</span>
-              <span class="sc-pes">🔴 Pes: ~${item.pesEst.toLocaleString('id-ID')} (1 : ${item.ratioPes.toFixed(1)})</span>
-            </div>
+          <td class="num" style="white-space:nowrap;">${formatRupiah(item.gajiFokus)}</td>
+          <td class="num">
+            <input type="number" min="0" class="input-actual" data-inst="${escapeHtml(item.instansi)}" value="${actualInputVal}" placeholder="0">
+            ${item.actualTotal ? '<div class="calibrated-note">Terkalibrasi</div>' : ''}
           </td>
           <td>
             <div class="scenario-stack">
-              <span class="sc-opt">${item.skbProbOpt.toFixed(1)}%</span>
-              <span class="sc-mod">${item.skbProbMod.toFixed(1)}%</span>
-              <span class="sc-pes">${item.skbProbPes.toFixed(1)}%</span>
+              <span class="sc-row"><span class="dot dot-good"></span>Opt ${item.optEst.toLocaleString('id-ID')} (1:${item.ratioOpt.toFixed(1)})</span>
+              <span class="sc-row"><span class="dot dot-mod"></span>Mod ${item.modEst.toLocaleString('id-ID')} (1:${item.ratioMod.toFixed(1)})</span>
+              <span class="sc-row"><span class="dot dot-bad"></span>Pes ${item.pesEst.toLocaleString('id-ID')} (1:${item.ratioPes.toFixed(1)})</span>
             </div>
           </td>
-          <td><span class="score-pill ${scoreClass}">${item.score}</span></td>
-          <td>
-            <button type="button" class="btn-detail-sm btn-open-detail" data-inst="${escapeHtml(item.instansi)}">🔍 Jabatan</button>
+          <td class="num">
+            <div class="scenario-stack" style="align-items:flex-end;">
+              <span style="color:var(--sem-good);">${item.skbProbOpt.toFixed(0)}%</span>
+              <span style="color:var(--accent);">${item.skbProbMod.toFixed(0)}%</span>
+              <span style="color:var(--sem-bad);">${item.skbProbPes.toFixed(0)}%</span>
+            </div>
+          </td>
+          <td class="num"><span class="score-pill ${scoreClass}">${item.score}</span></td>
+          <td class="num">
+            <button type="button" class="btn-detail-sm btn-open-detail" data-inst="${escapeHtml(item.instansi)}">Detail</button>
           </td>
         </tr>
       `;
@@ -580,7 +590,7 @@
   function renderMobileCards(models) {
     if (!el.mobileCardsList) return;
     if (models.length === 0) {
-      el.mobileCardsList.innerHTML = '<p style="text-align:center; padding:16px; color:var(--text-muted);">Data tidak ditemukan.</p>';
+      el.mobileCardsList.innerHTML = '<p style="text-align:center; padding:16px; color:var(--text-muted);">Data tidak ditemukan</p>';
       return;
     }
 
@@ -593,29 +603,29 @@
         <div class="mob-inst-card">
           <div style="display:flex; justify-content:space-between; align-items:start; gap:8px; margin-bottom:8px;">
             <div>
-              <span style="font-size:0.74rem; font-weight:800; color:var(--primary);">#${rank}</span>
-              <div style="font-weight:800; font-size:0.95rem; line-height:1.3;">${escapeHtml(item.instansi)}</div>
+              <span class="tabular" style="font-size:12px; color:var(--text-muted);">#${rank}</span>
+              <div style="font-weight:600; font-size:14px; line-height:1.35;">${escapeHtml(item.instansi)}</div>
             </div>
             <span class="score-pill ${scoreClass}">${item.score}</span>
           </div>
 
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; font-size:0.76rem; margin-bottom:10px;">
-            <div>Kuota Fokus: <strong>${item.kuotaFokus.toLocaleString('id-ID')}</strong></div>
-            <div>Gaji Max: <strong>${formatRupiah(item.gajiFokus)}</strong></div>
+          <div class="tabular" style="display:grid; grid-template-columns:1fr 1fr; gap:8px; font-size:12px; color:var(--text-secondary); margin-bottom:10px;">
+            <div>Kuota: <strong style="color:var(--text-primary); font-weight:500;">${item.kuotaFokus.toLocaleString('id-ID')}</strong></div>
+            <div>Gaji max: <strong style="color:var(--text-primary); font-weight:500;">${formatRupiah(item.gajiFokus)}</strong></div>
           </div>
 
-          <div class="scenario-stack" style="background:rgba(59,130,246,0.06); padding:8px 10px; border-radius:8px; margin-bottom:10px;">
-            <span class="sc-opt">🟢 Opt: 1 : ${item.ratioOpt.toFixed(1)} (SKB ${item.skbProbOpt.toFixed(0)}%)</span>
-            <span class="sc-mod">🔵 Mod: 1 : ${item.ratioMod.toFixed(1)} (SKB ${item.skbProbMod.toFixed(0)}%)</span>
-            <span class="sc-pes">🔴 Pes: 1 : ${item.ratioPes.toFixed(1)} (SKB ${item.skbProbPes.toFixed(0)}%)</span>
+          <div class="scenario-stack" style="background:var(--surface); border:1px solid var(--border); padding:8px 10px; border-radius:8px; margin-bottom:10px;">
+            <span class="sc-row"><span class="dot dot-good"></span>Opt: 1:${item.ratioOpt.toFixed(1)} (SKB ${item.skbProbOpt.toFixed(0)}%)</span>
+            <span class="sc-row"><span class="dot dot-mod"></span>Mod: 1:${item.ratioMod.toFixed(1)} (SKB ${item.skbProbMod.toFixed(0)}%)</span>
+            <span class="sc-row"><span class="dot dot-bad"></span>Pes: 1:${item.ratioPes.toFixed(1)} (SKB ${item.skbProbPes.toFixed(0)}%)</span>
           </div>
 
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
-            <div style="display:flex; align-items:center; gap:6px; font-size:0.75rem;">
-              <span>Aktual:</span>
-              <input type="number" min="0" class="input-actual" style="width:88px;" data-inst="${escapeHtml(item.instansi)}" value="${actualInputVal}" placeholder="Angka...">
+            <div style="display:flex; align-items:center; gap:6px; font-size:12px; color:var(--text-muted);">
+              <span>Aktual</span>
+              <input type="number" min="0" class="input-actual" style="width:84px;" data-inst="${escapeHtml(item.instansi)}" value="${actualInputVal}" placeholder="0">
             </div>
-            <button type="button" class="btn-detail-sm btn-open-detail" data-inst="${escapeHtml(item.instansi)}">🔍 Jabatan IT</button>
+            <button type="button" class="btn-detail-sm btn-open-detail" data-inst="${escapeHtml(item.instansi)}">Detail jabatan</button>
           </div>
         </div>
       `;
@@ -636,7 +646,7 @@
         }
         saveCustomActuals();
         renderAll();
-        showToast(`Data aktual ${inst} diperbarui.`);
+        showToast(`Data aktual ${inst} diperbarui`);
       });
     });
 
@@ -651,34 +661,34 @@
     if (!item) return;
 
     el.modalTitle.textContent = item.instansi;
-    el.modalSubtitle.textContent = `Total Kuota: ${item.totalKuota.toLocaleString('id-ID')} | Kuota IT: ${item.itKuota.toLocaleString('id-ID')} | Rata-rata Gaji Max: ${formatRupiah(item.avgGajiMax)}`;
+    el.modalSubtitle.textContent = `Total kuota ${item.totalKuota.toLocaleString('id-ID')} · Kuota IT ${item.itKuota.toLocaleString('id-ID')} · Gaji max rata-rata ${formatRupiah(item.avgGajiMax)}`;
 
     const jobs = item.itJobs || [];
     if (jobs.length === 0) {
-      el.modalBody.innerHTML = '<p style="color:var(--text-muted); padding:16px 0;">Tidak ada formasi spesifik jurusan IT pada data API instansi ini.</p>';
+      el.modalBody.innerHTML = '<p style="color:var(--text-muted); padding:16px 0; font-size:13px;">Tidak ada formasi spesifik jurusan IT pada data API instansi ini</p>';
     } else {
       el.modalBody.innerHTML = `
-        <table class="radar-table" style="font-size:0.8rem; display:table;">
+        <table class="radar-table" style="font-size:12px; display:table;">
           <thead>
             <tr>
-              <th>Nama Jabatan</th>
+              <th>Nama jabatan</th>
               <th>Jenis</th>
-              <th>Kuota</th>
-              <th>Lokasi</th>
-              <th>Gaji (API)</th>
+              <th class="num">Kuota</th>
+              <th class="num">Lokasi</th>
+              <th class="num">Gaji (API)</th>
             </tr>
           </thead>
           <tbody>
             ${jobs.map((j) => `
               <tr>
                 <td>
-                  <div style="font-weight:700;">${escapeHtml(j.jabatan)}</div>
-                  <div style="font-size:0.7rem; color:var(--text-muted);">Kode: ${escapeHtml(j.kode)} • ${j.jurusanCount} prodi</div>
+                  <div style="font-weight:500; color:var(--text-primary);">${escapeHtml(j.jabatan)}</div>
+                  <div style="font-size:11px; color:var(--text-muted);">Kode ${escapeHtml(j.kode)} · ${j.jurusanCount} prodi</div>
                 </td>
                 <td>${escapeHtml(j.jenisFormasi)}</td>
-                <td style="font-weight:800; color:var(--primary);">${j.kuota.toLocaleString('id-ID')}</td>
-                <td>${j.lokasiCount} unit</td>
-                <td style="white-space:nowrap;">${formatRupiah(j.gajiMin)} – ${formatRupiah(j.gajiMax)}</td>
+                <td class="num" style="font-weight:500; color:var(--accent);">${j.kuota.toLocaleString('id-ID')}</td>
+                <td class="num">${j.lokasiCount} unit</td>
+                <td class="num" style="white-space:nowrap;">${formatRupiah(j.gajiMin)} – ${formatRupiah(j.gajiMax)}</td>
               </tr>
             `).join('')}
           </tbody>
