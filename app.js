@@ -11,6 +11,7 @@
   const state = {
     data: window.LIVE_FORMASI_DATA || null,
     focusMode: 'it',
+    locationFilter: 'all', // 'all' | 'jabar'
     projectedNational: 3000000,
     searchQuery: '',
     sortBy: 'score',
@@ -30,6 +31,7 @@
     kpiTopInst: document.getElementById('kpi-top-inst'),
     kpiTopScore: document.getElementById('kpi-top-score'),
     segBtns: document.querySelectorAll('.seg-btn'),
+    locBtns: document.querySelectorAll('.loc-btn'),
     sliderNationalProj: document.getElementById('slider-national-proj'),
     lblNationalProj: document.getElementById('lbl-national-proj'),
     presetChips: document.querySelectorAll('.preset-chip'),
@@ -182,6 +184,15 @@
       });
     });
 
+    el.locBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        el.locBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.locationFilter = btn.dataset.loc;
+        renderAll();
+      });
+    });
+
     if (el.sliderNationalProj) {
       el.sliderNationalProj.addEventListener('input', (e) => {
         state.projectedNational = Number(e.target.value);
@@ -284,6 +295,31 @@
       'TEKNIK INFORMATIKA', 'SISTEM INFORMASI', 'ILMU KOMPUTER',
       'TEKNOLOGI INFORMASI', 'REKAYASA PERANGKAT LUNAK', 'MANAJEMEN INFORMATIKA', 'INFORMATIKA'
     ];
+    const JABAR_KEYWORDS = [
+      'JAWA BARAT', 'JABAR', 'BANDUNG', 'BOGOR', 'BEKASI', 'DEPOK', 'CIMAHI',
+      'CIREBON', 'TASIKMALAYA', 'GARUT', 'SUKABUMI', 'KARAWANG', 'SUBANG',
+      'PURWAKARTA', 'SUMEDANG', 'INDRAMAYU', 'MAJALENGKA', 'KUNINGAN',
+      'CIAMIS', 'BANJAR', 'PANGANDARAN', 'CIANJUR', 'CIKAMPEK', 'CIBINONG',
+      'CIKARANG', 'NGAMPRAH', 'SOREANG', 'SINGAPARNA', 'PALABUHANRATU'
+    ];
+    const isJabarLoc = (loc) => {
+      const u = String(loc || '').toUpperCase().replace(/BANJARNEGARA|BANJARMASIN|BANJARBARU/g, '');
+      return JABAR_KEYWORDS.some((k) => u.includes(k));
+    };
+    const upsertJob = (jobsMap, row, kuota, jurCount, lokasi) => {
+      const key = `${row.jabatan_kode}||${row.nama_jabatan}||${row.jenis_formasi}`;
+      if (!jobsMap[key]) {
+        jobsMap[key] = {
+          kode: row.jabatan_kode || '-', jabatan: row.nama_jabatan || '-',
+          jenisFormasi: row.jenis_formasi || 'UMUM', kuota: 0, lokasiCount: 0,
+          gajiMin: Number(row.penghasilan_min || 0), gajiMax: Number(row.penghasilan_max || 0),
+          jurusanCount: jurCount, lokasiSample: String(lokasi || '-').slice(0, 140)
+        };
+      }
+      jobsMap[key].kuota += kuota;
+      jobsMap[key].lokasiCount += 1;
+    };
+
     const map = {};
     rows.forEach((row) => {
       const inst = row.instansi || 'Lainnya';
@@ -292,13 +328,17 @@
       const pend = (row.nama_pendidikan || '').toUpperCase();
       const gmin = Number(row.penghasilan_min || 0);
       const gmax = Number(row.penghasilan_max || 0);
+      const lokasi = row.lokasi_formasi || '-';
+      const jabar = isJabarLoc(lokasi);
       if (!map[inst]) {
         const existing = (state.data.instansi || []).find((x) => x.instansi === inst);
         map[inst] = {
           instansi: inst, totalKuota: 0, totalRows: 0, itKuota: 0, itRows: 0,
+          jabarKuota: 0, jabarItKuota: 0, jabarRows: 0,
           smaKuota: 0, gajiMinSum: 0, gajiMaxSum: 0, gajiCount: 0,
           itGajiMaxSum: 0, itGajiCount: 0, avgJurusanSum: 0,
-          itJobsMap: {}, actualApplicants: existing ? existing.actualApplicants : null
+          itJobsMap: {}, jabarItJobsMap: {}, jabarAllJobsMap: {},
+          actualApplicants: existing ? existing.actualApplicants : null
         };
       }
       const s = map[inst];
@@ -308,21 +348,21 @@
       s.avgJurusanSum += jurCount;
       if (grp.includes('SMA') || grp.includes('SLTA') || grp.includes('SMK')) s.smaKuota += kuota;
       if (gmin > 0 && gmax > 0) { s.gajiMinSum += gmin; s.gajiMaxSum += gmax; s.gajiCount += 1; }
-      if (IT_KEYWORDS.some((k) => pend.includes(k))) {
+      const isIt = IT_KEYWORDS.some((k) => pend.includes(k));
+      if (isIt) {
         s.itKuota += kuota;
         s.itRows += 1;
         if (gmax > 0) { s.itGajiMaxSum += gmax; s.itGajiCount += 1; }
-        const key = `${row.jabatan_kode}||${row.nama_jabatan}||${row.jenis_formasi}`;
-        if (!s.itJobsMap[key]) {
-          s.itJobsMap[key] = {
-            kode: row.jabatan_kode || '-', jabatan: row.nama_jabatan || '-',
-            jenisFormasi: row.jenis_formasi || 'UMUM', kuota: 0, lokasiCount: 0,
-            gajiMin: gmin, gajiMax: gmax, pendidikanSample: (row.nama_pendidikan || '').slice(0, 180),
-            jurusanCount: jurCount
-          };
+        upsertJob(s.itJobsMap, row, kuota, jurCount, lokasi);
+      }
+      if (jabar) {
+        s.jabarKuota += kuota;
+        s.jabarRows += 1;
+        upsertJob(s.jabarAllJobsMap, row, kuota, jurCount, lokasi);
+        if (isIt) {
+          s.jabarItKuota += kuota;
+          upsertJob(s.jabarItJobsMap, row, kuota, jurCount, lokasi);
         }
-        s.itJobsMap[key].kuota += kuota;
-        s.itJobsMap[key].lokasiCount += 1;
       }
     });
     const instansi = Object.values(map).map((s) => ({
@@ -331,13 +371,18 @@
       totalRows: s.totalRows,
       itKuota: s.itKuota,
       itRows: s.itRows,
+      jabarKuota: s.jabarKuota,
+      jabarItKuota: s.jabarItKuota,
+      jabarRows: s.jabarRows,
       smaKuota: s.smaKuota,
       avgGajiMin: s.gajiCount ? Math.round(s.gajiMinSum / s.gajiCount) : 0,
       avgGajiMax: s.gajiCount ? Math.round(s.gajiMaxSum / s.gajiCount) : 0,
       avgItGajiMax: s.itGajiCount ? Math.round(s.itGajiMaxSum / s.itGajiCount) : 0,
       avgJurusanPerRow: s.totalRows ? Number((s.avgJurusanSum / s.totalRows).toFixed(1)) : 1,
       actualApplicants: s.actualApplicants,
-      itJobs: Object.values(s.itJobsMap).sort((a, b) => b.kuota - a.kuota).slice(0, 25)
+      itJobs: Object.values(s.itJobsMap).sort((a, b) => b.kuota - a.kuota).slice(0, 25),
+      jabarItJobs: Object.values(s.jabarItJobsMap).sort((a, b) => b.kuota - a.kuota).slice(0, 25),
+      jabarAllJobs: Object.values(s.jabarAllJobsMap).sort((a, b) => b.kuota - a.kuota).slice(0, 25)
     }));
     return {
       lastSynced: new Date().toLocaleString('id-ID'),
@@ -347,6 +392,8 @@
         totalInstansi: instansi.length,
         totalKuotaApi: instansi.reduce((a, b) => a + b.totalKuota, 0),
         totalItKuotaApi: instansi.reduce((a, b) => a + b.itKuota, 0),
+        totalJabarKuotaApi: instansi.reduce((a, b) => a + b.jabarKuota, 0),
+        totalJabarItKuotaApi: instansi.reduce((a, b) => a + b.jabarItKuota, 0),
         totalRowsApi: rows.length
       },
       instansi
@@ -372,7 +419,10 @@
     rawWeights.forEach((x) => { weightMap[x.instansi] = x.weight / totalWeight; });
 
     const computed = list.map((item) => {
-      const kuotaFokus = state.focusMode === 'it' ? item.itKuota : item.totalKuota;
+      const isJabar = state.locationFilter === 'jabar';
+      const kuotaFokus = isJabar
+        ? (state.focusMode === 'it' ? (item.jabarItKuota || 0) : (item.jabarKuota || 0))
+        : (state.focusMode === 'it' ? item.itKuota : item.totalKuota);
       const gajiFokus = state.focusMode === 'it' ? (item.avgItGajiMax || item.avgGajiMax) : item.avgGajiMax;
 
       const customVal = state.customActuals[item.instansi];
@@ -387,14 +437,15 @@
       }
 
       let modFokusEst = modTotalEst;
-      if (state.focusMode === 'it') {
-        if (item.itKuota <= 0) {
-          modFokusEst = 0;
-        } else {
-          const itShare = item.itKuota / Math.max(1, item.totalKuota);
-          const itDemandMultiplier = item.smaKuota > item.itKuota ? 0.52 : 0.82;
-          modFokusEst = Math.max(kuotaFokus, Math.round(modTotalEst * itShare * itDemandMultiplier));
-        }
+      if (kuotaFokus <= 0) {
+        modFokusEst = 0;
+      } else if (state.focusMode === 'it' || isJabar) {
+        const share = kuotaFokus / Math.max(1, item.totalKuota);
+        // Jawa Barat & jurusan IT memiliki kepadatan peminat tersendiri
+        const demandMult = isJabar
+          ? (state.focusMode === 'it' ? 1.15 : 1.25)
+          : (item.smaKuota > item.itKuota ? 0.52 : 0.82);
+        modFokusEst = Math.max(kuotaFokus, Math.round(modTotalEst * share * demandMult));
       }
 
       const optEst = Math.max(1, Math.round(modFokusEst * 0.65));
@@ -438,7 +489,7 @@
     });
 
     let filtered = computed.filter((x) => {
-      if (state.focusMode === 'it' && x.kuotaFokus <= 0) return false;
+      if (x.kuotaFokus <= 0) return false;
       if (state.searchQuery && !x.instansi.toLowerCase().includes(state.searchQuery)) return false;
       return true;
     });
@@ -465,9 +516,20 @@
     if (el.topbarSyncLabel) el.topbarSyncLabel.textContent = `Sync API: ${state.data.lastSynced}`;
     if (el.pillTotalInstansi) el.pillTotalInstansi.textContent = `${ns.totalInstansi || 0} instansi tayang`;
 
-    if (el.kpiTotalKuota) el.kpiTotalKuota.textContent = (ns.totalKuotaApi || 0).toLocaleString('id-ID');
-    if (el.kpiTotalRows) el.kpiTotalRows.textContent = `${(ns.totalRowsApi || 0).toLocaleString('id-ID')} baris formasi`;
-    if (el.kpiItKuota) el.kpiItKuota.textContent = (ns.totalItKuotaApi || 0).toLocaleString('id-ID');
+    const isJabar = state.locationFilter === 'jabar';
+    if (el.kpiTotalKuota) {
+      const val = isJabar ? (ns.totalJabarKuotaApi || 0) : (ns.totalKuotaApi || 0);
+      el.kpiTotalKuota.textContent = val.toLocaleString('id-ID');
+    }
+    if (el.kpiTotalRows) {
+      el.kpiTotalRows.textContent = isJabar
+        ? 'Penempatan wilayah Jawa Barat'
+        : `${(ns.totalRowsApi || 0).toLocaleString('id-ID')} baris formasi`;
+    }
+    if (el.kpiItKuota) {
+      const itVal = isJabar ? (ns.totalJabarItKuotaApi || 0) : (ns.totalItKuotaApi || 0);
+      el.kpiItKuota.textContent = itVal.toLocaleString('id-ID');
+    }
     if (el.kpiProjNational) el.kpiProjNational.textContent = state.projectedNational.toLocaleString('id-ID');
 
     const models = computeInstansiModels();
@@ -660,12 +722,17 @@
     const item = state.data.instansi.find((x) => x.instansi === instName);
     if (!item) return;
 
+    const isJabar = state.locationFilter === 'jabar';
     el.modalTitle.textContent = item.instansi;
-    el.modalSubtitle.textContent = `Total kuota ${item.totalKuota.toLocaleString('id-ID')} · Kuota IT ${item.itKuota.toLocaleString('id-ID')} · Gaji max rata-rata ${formatRupiah(item.avgGajiMax)}`;
+    el.modalSubtitle.textContent = isJabar
+      ? `Lokasi Jawa Barat: ${item.jabarKuota.toLocaleString('id-ID')} kuota total · ${item.jabarItKuota.toLocaleString('id-ID')} kuota IT`
+      : `Total kuota ${item.totalKuota.toLocaleString('id-ID')} · Kuota IT ${item.itKuota.toLocaleString('id-ID')} · Gaji max rata-rata ${formatRupiah(item.avgGajiMax)}`;
 
-    const jobs = item.itJobs || [];
+    const jobs = isJabar
+      ? (state.focusMode === 'it' ? (item.jabarItJobs || []) : (item.jabarAllJobs || []))
+      : (item.itJobs || []);
     if (jobs.length === 0) {
-      el.modalBody.innerHTML = '<p style="color:var(--text-muted); padding:16px 0; font-size:13px;">Tidak ada formasi spesifik jurusan IT pada data API instansi ini</p>';
+      el.modalBody.innerHTML = '<p style="color:var(--text-muted); padding:16px 0; font-size:13px;">Tidak ada formasi yang cocok pada filter ini</p>';
     } else {
       el.modalBody.innerHTML = `
         <table class="radar-table" style="font-size:12px; display:table;">
@@ -674,7 +741,7 @@
               <th>Nama jabatan</th>
               <th>Jenis</th>
               <th class="num">Kuota</th>
-              <th class="num">Lokasi</th>
+              <th class="num">Unit</th>
               <th class="num">Gaji (API)</th>
             </tr>
           </thead>
@@ -683,7 +750,7 @@
               <tr>
                 <td>
                   <div style="font-weight:500; color:var(--text-primary);">${escapeHtml(j.jabatan)}</div>
-                  <div style="font-size:11px; color:var(--text-muted);">Kode ${escapeHtml(j.kode)} · ${j.jurusanCount} prodi</div>
+                  <div style="font-size:11px; color:var(--text-muted);">Kode ${escapeHtml(j.kode)} · ${j.jurusanCount} prodi${j.lokasiSample ? ' · ' + escapeHtml(j.lokasiSample) : ''}</div>
                 </td>
                 <td>${escapeHtml(j.jenisFormasi)}</td>
                 <td class="num" style="font-weight:500; color:var(--accent);">${j.kuota.toLocaleString('id-ID')}</td>

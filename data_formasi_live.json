@@ -1,5 +1,5 @@
 {
-  "lastSynced": "02 December 2026, 08:20 WIB",
+  "lastSynced": "02 December 2026, 08:46 WIB",
   "sourceApi": "https://api-rekrutmen.bkn.go.id/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
   "eventName": "Seleksi CASN Nasional 2026",
   "nationalStats": {
@@ -9,6 +9,8 @@
     "totalInstansi": 22,
     "totalKuotaApi": 132498,
     "totalItKuotaApi": 32431,
+    "totalJabarKuotaApi": 2976,
+    "totalJabarItKuotaApi": 203,
     "totalRowsApi": 21429
   },
   "instansi": [
@@ -18,6 +20,9 @@
       "totalRows": 3782,
       "itKuota": 21681,
       "itRows": 838,
+      "jabarKuota": 214,
+      "jabarItKuota": 26,
+      "jabarRows": 60,
       "smaKuota": 26671,
       "avgGajiMin": 2491462,
       "avgGajiMax": 6921867,
@@ -33,8 +38,8 @@
           "lokasiCount": 277,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV BIOLOGI | D-IV PERIKANAN | D-IV PERTANIAN | D-IV PETERNAKAN | D-IV KEHUTANAN | D-IV PENGELOLAAN HUTAN | D-IV SISTEM INFORMASI GEOGRAFIS | S-1 GEOGRAFI DAN ILMU LINGKUNGAN | S-",
-          "jurusanCount": 52
+          "jurusanCount": 52,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Taman Nasional Karimunjawa | Seksi Pengelolaan"
         },
         {
           "kode": "JF0008014",
@@ -44,8 +49,8 @@
           "lokasiCount": 135,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "S-1 KEBIJAKAN PEMERINTAHAN | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 SISTEM INFORMASI | S-1 ILMU INFORMATIKA | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 MANAJEMEN | S",
-          "jurusanCount": 16
+          "jurusanCount": 16,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Taman Nasional Berbak dan Sembilang | Subbagia"
         },
         {
           "kode": "JF0014704",
@@ -55,8 +60,8 @@
           "lokasiCount": 81,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV ADMINISTRASI NEGARA | D-IV ANIMASI | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV ARSITEKTUR BANGUNAN GEDUNG | D-IV KOMUNIKASI MASSA | ",
-          "jurusanCount": 350
+          "jurusanCount": 350,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Penegakan Hukum Kehutanan | Balai Penegakan Hukum Kehutanan Wilayah Sumatera | Subbagian Tata Us"
         },
         {
           "kode": "JF0008904",
@@ -66,8 +71,8 @@
           "lokasiCount": 68,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "S-1 AGRONOMI DAN HORTIKULTURA | S-1 PENGELOLAAN SUMBER DAYA PERAIRAN | S-1 KEBIJAKAN PUBLIK | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 AGROEKOTEKNOLOGI | S-1 SISTEM INFORMASI | S-1",
-          "jurusanCount": 77
+          "jurusanCount": 77,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Taman Nasional Betung Kerihun dan Danau "
         },
         {
           "kode": "JF0012005",
@@ -77,8 +82,8 @@
           "lokasiCount": 61,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV BIOLOGI | D-IV PERIKANAN | D-IV PERTANIAN | D-IV PETERNAKAN | D-IV KEHUTANAN | D-IV PENGELOLAAN HUTAN | D-IV SISTEM INFORMASI GEOGRAFIS | S-1 GEOGRAFI DAN ILMU LINGKUNGAN | S-",
-          "jurusanCount": 52
+          "jurusanCount": 52,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Taman Nasional Lorentz | Seksi Pengelolaan Tam"
         },
         {
           "kode": "JF0014709",
@@ -88,8 +93,8 @@
           "lokasiCount": 37,
           "gajiMin": 2485900,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III ILMU INFORMASI PERPUSTAKAAN DAN KEARSIPAN | D-III TEKNISI PERPUSTAKAAN | D-III BAHASA JERMAN | D-III PENYULUHAN PERTANIAN | D-III PERIKLANAN | D-III PENERBITAN | D-III MANAJE",
-          "jurusanCount": 77
+          "jurusanCount": 77,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan | Balai Pengelolaan Daerah Aliran Sungai"
         },
         {
           "kode": "JF0015903",
@@ -99,8 +104,8 @@
           "lokasiCount": 29,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV DESAIN GRAFIS | D-IV HUBUNGAN MASYARAKAT | D-IV DESAIN KOMUNIKASI VISUAL | D-IV MANAJEMEN PRODUKSI SIARAN | D-IV KOMUNIKASI MASSA | D-IV MANAJEMEN PRODUKSI BERITA | D-IV NAUTI",
-          "jurusanCount": 101
+          "jurusanCount": 101,
+          "lokasiSample": "Kementerian Kehutanan | Inspektorat Jenderal | Sekretariat Inspektorat Jenderal | Bagian Umum dan Kepatuhan Internal"
         },
         {
           "kode": "JF0008017",
@@ -110,8 +115,8 @@
           "lokasiCount": 27,
           "gajiMin": 2485900,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III TEKNOLOGI KOMPUTER | D-III KESEKRETARIATAN | D-III MANAJEMEN | D-III ADMINISTRASI PERKANTORAN | D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III MANAJEMEN SUMBER DA",
-          "jurusanCount": 15
+          "jurusanCount": 15,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Taman Nasional Aketajawe Lolobata | Subbagian "
         },
         {
           "kode": "JF0010707",
@@ -121,8 +126,8 @@
           "lokasiCount": 4,
           "gajiMin": 2485900,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III TEKNIK SIPIL | D-III TEKNOLOGI SIPIL | D-III ADMINISTRASI PAJAK | D-III AKUNTANSI | D-III MANAJEMEN | D-III MANAJEMEN PEMASARAN | D-III MANAJEMEN KEUANGAN | D-III STATISTIKA ",
-          "jurusanCount": 19
+          "jurusanCount": 19,
+          "lokasiSample": "Kementerian Kehutanan | Inspektorat Jenderal | Inspektorat III"
         },
         {
           "kode": "JF0042001",
@@ -132,8 +137,8 @@
           "lokasiCount": 21,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "S-1 AGRONOMI DAN HORTIKULTURA | S-1 PENGELOLAAN SUMBER DAYA PERAIRAN | S-1 KEBIJAKAN PUBLIK | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 AGROEKOTEKNOLOGI | S-1 SISTEM INFORMASI | S-1",
-          "jurusanCount": 77
+          "jurusanCount": 77,
+          "lokasiSample": "Kementerian Kehutanan | Badan Penyuluhan dan Pengembangan Sumber Daya Manusia | Sekretariat Badan Penyuluhan dan Pengembangan Sumber Daya Ma"
         },
         {
           "kode": "JF0008014",
@@ -143,8 +148,8 @@
           "lokasiCount": 22,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "S-1 KEBIJAKAN PEMERINTAHAN | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 SISTEM INFORMASI | S-1 ILMU INFORMATIKA | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 MANAJEMEN | S",
-          "jurusanCount": 16
+          "jurusanCount": 16,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan | Balai Pengelolaan Daerah Aliran Sungai"
         },
         {
           "kode": "JF0010507",
@@ -154,8 +159,8 @@
           "lokasiCount": 19,
           "gajiMin": 2485900,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III REKAYASA PERANGKAT LUNAK APLIKASI | D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III PERANCANGAN PERMAINAN | D-III TEKNOLOGI PERMAINAN | D-III SISTEM INFORMASI GEOG",
-          "jurusanCount": 8
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Kehutanan | Badan Penyuluhan dan Pengembangan Sumber Daya Manusia | Balai Penyuluhan dan Pengembangan Sumber Daya Manusia Wilaya"
         },
         {
           "kode": "JF0010704",
@@ -165,8 +170,8 @@
           "lokasiCount": 4,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV MANAJEMEN | D-IV ADMINISTRASI PUBLIK | D-IV MANAJEMEN KEUANGAN SEKTOR PUBLIK | D-IV AKUNTANSI | D-IV ADMINISTRASI BISNIS | D-IV KEBIJAKAN DAN MANAJEMEN PAJAK | D-IV ADMINISTRA",
-          "jurusanCount": 27
+          "jurusanCount": 27,
+          "lokasiSample": "Kementerian Kehutanan | Inspektorat Jenderal | Inspektorat Investigasi"
         },
         {
           "kode": "JF0010504",
@@ -176,8 +181,8 @@
           "lokasiCount": 10,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV SISTEM INFORMASI INDUSTRI OTOMOTIF | D-IV TEKNOLOGI PERMAINAN | D-IV TEKNOLOGI REKAYASA MULTIMEDIA | D-IV KEAMANAN SISTEM INFORMASI | D-IV SISTEM INFORMASI KOTA CERDAS | D-IV ",
-          "jurusanCount": 28
+          "jurusanCount": 28,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Penegakan Hukum Kehutanan | Sekretariat Direktorat Jenderal Penegakan Hukum Kehutanan | Subbagia"
         },
         {
           "kode": "JF0010904",
@@ -187,8 +192,8 @@
           "lokasiCount": 8,
           "gajiMin": 2903600,
           "gajiMax": 8500000,
-          "pendidikanSample": "S-2 EKONOMI | S-2 PERENCANAAN WILAYAH | S-2 PERTANIAN | S-2 PETERNAKAN | S-2 ILMU INFORMATIKA | S-2 AKUNTANSI | S-2 ADMINISTRASI PUBLIK | S-2 KEHUTANAN | S-2 GEOGRAFI | S-2 ANTROPO",
-          "jurusanCount": 12
+          "jurusanCount": 12,
+          "lokasiSample": "Kementerian Kehutanan | Badan Penyuluhan dan Pengembangan Sumber Daya Manusia | Balai Penyuluhan dan Pengembangan Sumber Daya Manusia Wilaya"
         },
         {
           "kode": "JF0008014",
@@ -198,8 +203,8 @@
           "lokasiCount": 9,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "S-1 KEBIJAKAN PEMERINTAHAN | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 SISTEM INFORMASI | S-1 ILMU INFORMATIKA | S-1 ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 MANAJEMEN | S",
-          "jurusanCount": 16
+          "jurusanCount": 16,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan | Direktorat Rehabilitasi Mangrove | Sub"
         },
         {
           "kode": "JF0008017",
@@ -209,8 +214,8 @@
           "lokasiCount": 5,
           "gajiMin": 2485900,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III TEKNOLOGI KOMPUTER | D-III KESEKRETARIATAN | D-III MANAJEMEN | D-III ADMINISTRASI PERKANTORAN | D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III MANAJEMEN SUMBER DA",
-          "jurusanCount": 15
+          "jurusanCount": 15,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Taman Nasional Wakatobi | Subbagian Tata Usaha"
         },
         {
           "kode": "JF0008017",
@@ -220,8 +225,8 @@
           "lokasiCount": 5,
           "gajiMin": 2485900,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III TEKNOLOGI KOMPUTER | D-III KESEKRETARIATAN | D-III MANAJEMEN | D-III ADMINISTRASI PERKANTORAN | D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III MANAJEMEN SUMBER DA",
-          "jurusanCount": 15
+          "jurusanCount": 15,
+          "lokasiSample": "Kementerian Kehutanan | Inspektorat Jenderal | Inspektorat Investigasi | Subbagian Tata Usaha"
         },
         {
           "kode": "JF0010504",
@@ -231,8 +236,8 @@
           "lokasiCount": 4,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV SISTEM INFORMASI INDUSTRI OTOMOTIF | D-IV TEKNOLOGI PERMAINAN | D-IV TEKNOLOGI REKAYASA MULTIMEDIA | D-IV KEAMANAN SISTEM INFORMASI | D-IV SISTEM INFORMASI KOTA CERDAS | D-IV ",
-          "jurusanCount": 28
+          "jurusanCount": 28,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Penegakan Hukum Kehutanan | Sekretariat Direktorat Jenderal Penegakan Hukum Kehutanan | Subbagia"
         },
         {
           "kode": "JF0008904",
@@ -242,8 +247,8 @@
           "lokasiCount": 3,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "S-1 AGRONOMI DAN HORTIKULTURA | S-1 PENGELOLAAN SUMBER DAYA PERAIRAN | S-1 KEBIJAKAN PUBLIK | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 AGROEKOTEKNOLOGI | S-1 SISTEM INFORMASI | S-1",
-          "jurusanCount": 77
+          "jurusanCount": 77,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Penegakan Hukum Kehutanan | Sekretariat Direktorat Jenderal Penegakan Hukum Kehutanan | Subbagia"
         },
         {
           "kode": "JF0014704",
@@ -253,8 +258,8 @@
           "lokasiCount": 3,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV ADMINISTRASI NEGARA | D-IV ANIMASI | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV ARSITEKTUR BANGUNAN GEDUNG | D-IV KOMUNIKASI MASSA | ",
-          "jurusanCount": 350
+          "jurusanCount": 350,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Pengelolaan Daerah Aliran Sungai dan Rehabilitasi Hutan | Balai Pengelolaan Daerah Aliran Sungai"
         },
         {
           "kode": "JF0014704",
@@ -264,8 +269,8 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV ADMINISTRASI NEGARA | D-IV ANIMASI | D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV ARSITEKTUR BANGUNAN GEDUNG | D-IV KOMUNIKASI MASSA | ",
-          "jurusanCount": 350
+          "jurusanCount": 350,
+          "lokasiSample": "Kementerian Kehutanan | Sekretariat Jenderal | Biro Hukum | Subbagian Tata Usaha"
         },
         {
           "kode": "JF0008904",
@@ -275,8 +280,8 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "S-1 AGRONOMI DAN HORTIKULTURA | S-1 PENGELOLAAN SUMBER DAYA PERAIRAN | S-1 KEBIJAKAN PUBLIK | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 AGROEKOTEKNOLOGI | S-1 SISTEM INFORMASI | S-1",
-          "jurusanCount": 77
+          "jurusanCount": 77,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Papua Barat "
         },
         {
           "kode": "JF0015903",
@@ -286,8 +291,8 @@
           "lokasiCount": 1,
           "gajiMin": 2785700,
           "gajiMax": 8000000,
-          "pendidikanSample": "D-IV DESAIN GRAFIS | D-IV HUBUNGAN MASYARAKAT | D-IV DESAIN KOMUNIKASI VISUAL | D-IV MANAJEMEN PRODUKSI SIARAN | D-IV KOMUNIKASI MASSA | D-IV MANAJEMEN PRODUKSI BERITA | D-IV NAUTI",
-          "jurusanCount": 101
+          "jurusanCount": 101,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Taman Nasional Wasur | Subbagian Tata Usaha"
         },
         {
           "kode": "JF0014709",
@@ -297,8 +302,210 @@
           "lokasiCount": 1,
           "gajiMin": 2485900,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III ILMU INFORMASI PERPUSTAKAAN DAN KEARSIPAN | D-III TEKNISI PERPUSTAKAAN | D-III BAHASA JERMAN | D-III PENYULUHAN PERTANIAN | D-III PERIKLANAN | D-III PENERBITAN | D-III MANAJE",
-          "jurusanCount": 77
+          "jurusanCount": 77,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Perhutanan Sosial | Direktorat Pengembangan Usaha Perhutanan Sosial | Subbagian Tata Usaha"
+        }
+      ],
+      "jabarItJobs": [
+        {
+          "kode": "JF0012005",
+          "jabatan": "Polisi Kehutanan Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 21,
+          "lokasiCount": 6,
+          "gajiMin": 2785700,
+          "gajiMax": 8000000,
+          "jurusanCount": 52,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0014704",
+          "jabatan": "Arsiparis Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 3,
+          "lokasiCount": 2,
+          "gajiMin": 2785700,
+          "gajiMax": 8000000,
+          "jurusanCount": 350,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Perhutanan Sosial | Balai Perhutanan Sosial Bogor | Subbagian Tata Usaha"
+        },
+        {
+          "kode": "JF0008014",
+          "jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 8000000,
+          "jurusanCount": 16,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        }
+      ],
+      "jabarAllJobs": [
+        {
+          "kode": "JF0087384",
+          "jabatan": "Manggala Agni Pemula",
+          "jenisFormasi": "UMUM",
+          "kuota": 46,
+          "lokasiCount": 5,
+          "gajiMin": 2184000,
+          "gajiMax": 6000000,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0007904",
+          "jabatan": "Medik Veteriner Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 32,
+          "lokasiCount": 6,
+          "gajiMin": 2903600,
+          "gajiMax": 8500000,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JP4291209",
+          "jabatan": "PELATIH DAN PERAWAT SATWA LIAR",
+          "jenisFormasi": "UMUM",
+          "kuota": 28,
+          "lokasiCount": 2,
+          "gajiMin": 2184000,
+          "gajiMax": 6000000,
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0012004",
+          "jabatan": "Polisi Kehutanan Pemula",
+          "jenisFormasi": "UMUM",
+          "kuota": 21,
+          "lokasiCount": 6,
+          "gajiMin": 2184000,
+          "gajiMax": 6000000,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0012005",
+          "jabatan": "Polisi Kehutanan Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 21,
+          "lokasiCount": 6,
+          "gajiMin": 2785700,
+          "gajiMax": 8000000,
+          "jurusanCount": 52,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0012003",
+          "jabatan": "Polisi Kehutanan Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 18,
+          "lokasiCount": 6,
+          "gajiMin": 2485900,
+          "gajiMax": 6500000,
+          "jurusanCount": 13,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0011809",
+          "jabatan": "Penyuluh Kehutanan Pemula",
+          "jenisFormasi": "UMUM",
+          "kuota": 10,
+          "lokasiCount": 6,
+          "gajiMin": 2184000,
+          "gajiMax": 6000000,
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Perhutanan Sosial | Balai Perhutanan Sosial Bogor | Seksi Wilayah II"
+        },
+        {
+          "kode": "JF0011803",
+          "jabatan": "Penyuluh Kehutanan Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 8,
+          "lokasiCount": 5,
+          "gajiMin": 2785700,
+          "gajiMax": 8000000,
+          "jurusanCount": 68,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0010403",
+          "jabatan": "Pengendali Ekosistem Hutan Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 8,
+          "lokasiCount": 3,
+          "gajiMin": 2785700,
+          "gajiMax": 8500000,
+          "jurusanCount": 56,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0010408",
+          "jabatan": "Pengendali Ekosistem Hutan Pemula",
+          "jenisFormasi": "UMUM",
+          "kuota": 8,
+          "lokasiCount": 5,
+          "gajiMin": 2184000,
+          "gajiMax": 6000000,
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0011807",
+          "jabatan": "Penyuluh Kehutanan Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 6,
+          "lokasiCount": 5,
+          "gajiMin": 2485900,
+          "gajiMax": 6500000,
+          "jurusanCount": 41,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0014704",
+          "jabatan": "Arsiparis Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 3,
+          "lokasiCount": 2,
+          "gajiMin": 2785700,
+          "gajiMax": 8000000,
+          "jurusanCount": 350,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Perhutanan Sosial | Balai Perhutanan Sosial Bogor | Subbagian Tata Usaha"
+        },
+        {
+          "kode": "JF0087385",
+          "jabatan": "Manggala Agni Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 6500000,
+          "jurusanCount": 18,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0008014",
+          "jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 8000000,
+          "jurusanCount": 16,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
+        },
+        {
+          "kode": "JF0010407",
+          "jabatan": "Pengendali Ekosistem Hutan Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 6500000,
+          "jurusanCount": 25,
+          "lokasiSample": "Kementerian Kehutanan | Direktorat Jenderal Konservasi Sumber Daya Alam dan Ekosistem | Balai Besar Konservasi Sumber Daya Alam Jawa Barat |"
         }
       ]
     },
@@ -308,6 +515,9 @@
       "totalRows": 9922,
       "itKuota": 5,
       "itRows": 2,
+      "jabarKuota": 1355,
+      "jabarItKuota": 0,
+      "jabarRows": 1253,
       "smaKuota": 0,
       "avgGajiMin": 6236300,
       "avgGajiMax": 12714000,
@@ -323,8 +533,8 @@
           "lokasiCount": 1,
           "gajiMin": 6236300,
           "gajiMax": 12714000,
-          "pendidikanSample": "D-IV REKAM MEDIK | D-IV MANAJEMEN INFORMASI KESEHATAN | D-IV REKAM MEDIS DAN INFORMASI KESEHATAN | D-IV REKAM MEDIS | D-IV PEREKAM DAN INFORMASI KESEHATAN | D-IV MANAJEMEN INFORMAT",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Sekretariat Direktorat Jenderal Kesehatan Lanjutan | RUMAH SAKIT UMUM PUSAT"
         },
         {
           "kode": "JF0009208",
@@ -334,8 +544,264 @@
           "lokasiCount": 1,
           "gajiMin": 6236300,
           "gajiMax": 12714000,
-          "pendidikanSample": "D-III PEREKAM DAN INFORMASI KESEHATAN | D-III PEREKAM MEDIK DAN INFORMASI KESEHATAN | D-III PEREKAM MEDIS DAN INFORMATIKA KESEHATAN | D-III REKAM MEDIS DAN INFORMASI KESEHATAN | D-",
-          "jurusanCount": 11
+          "jurusanCount": 11,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Sekretariat Direktorat Jenderal Kesehatan Lanjutan | RUMAH SAKIT UMUM PUSAT"
+        }
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": [
+        {
+          "kode": "JF0009408",
+          "jabatan": "Radiografer Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 511,
+          "lokasiCount": 511,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Primer dan Komunitas | Sekretariat Direktorat Jenderal Kesehatan Primer dan Komunitas "
+        },
+        {
+          "kode": "JF0000808-36",
+          "jabatan": "Dokter Gigi Ahli Pertama - Dokter Gigi (Umum)",
+          "jenisFormasi": "UMUM",
+          "kuota": 390,
+          "lokasiCount": 390,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Primer dan Komunitas | Sekretariat Direktorat Jenderal Kesehatan Primer dan Komunitas "
+        },
+        {
+          "kode": "JF0000508-1",
+          "jabatan": "Dokter Ahli Pertama - Dokter (Umum)",
+          "jenisFormasi": "UMUM",
+          "kuota": 243,
+          "lokasiCount": 166,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Primer dan Komunitas | Sekretariat Direktorat Jenderal Kesehatan Primer dan Komunitas "
+        },
+        {
+          "kode": "JF0000508-15",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Jantung dan Pembuluh Darah",
+          "jenisFormasi": "UMUM",
+          "kuota": 26,
+          "lokasiCount": 24,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Paru dr. H.A. Rotinsulu Bandung | RS UMUM DAERAH BANTAR GEBANG"
+        },
+        {
+          "kode": "JF0000508-16",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Obstetri dan Ginekologi",
+          "jenisFormasi": "UMUM",
+          "kuota": 24,
+          "lokasiCount": 20,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Umum Pusat Dr. Hasan Sadikin Bandung | RS UMUM DAERAH CIDERES"
+        },
+        {
+          "kode": "JF0000508-30",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Penyakit Dalam",
+          "jenisFormasi": "UMUM",
+          "kuota": 23,
+          "lokasiCount": 20,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Jiwa Dr. H. Marzoeki Mahdi Bogor | RS UMUM DAERAH RH. SATIBI"
+        },
+        {
+          "kode": "JF0000508-4",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Anestesiologi dan Terapi Intensif",
+          "jenisFormasi": "UMUM",
+          "kuota": 23,
+          "lokasiCount": 21,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Paru dr. Goenawan Partowidigdo Cisarua Bogor | DIREKTORAT MEDIK"
+        },
+        {
+          "kode": "JF0000508-5",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Bedah (Umum)",
+          "jenisFormasi": "UMUM",
+          "kuota": 22,
+          "lokasiCount": 17,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Mata Cicendo Bandung | RS UMUM DAERAH BEDAS TEGALLUAR"
+        },
+        {
+          "kode": "JF0000508-35",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Urologi",
+          "jenisFormasi": "UMUM",
+          "kuota": 18,
+          "lokasiCount": 18,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Mata Cicendo Bandung | RS UMUM DAERAH MAJALAYA"
+        },
+        {
+          "kode": "JF0000508-2",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Anak",
+          "jenisFormasi": "UMUM",
+          "kuota": 17,
+          "lokasiCount": 15,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Paru dr. H.A. Rotinsulu Bandung | RS UMUM DAERAH TELUK PUCUNG"
+        },
+        {
+          "kode": "JF0000508-31",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Radiologi",
+          "jenisFormasi": "UMUM",
+          "kuota": 15,
+          "lokasiCount": 15,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Paru dr. H.A. Rotinsulu Bandung | RS UMUM DAERAH JATISAMPURNA"
+        },
+        {
+          "kode": "JF0000508-33",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Saraf/Neurologi",
+          "jenisFormasi": "UMUM",
+          "kuota": 10,
+          "lokasiCount": 10,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Jiwa Dr. H. Marzoeki Mahdi Bogor | RS UMUM DAERAH ANUGERAH SEHA"
+        },
+        {
+          "kode": "JF0000508-29",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Patologi Klinik",
+          "jenisFormasi": "UMUM",
+          "kuota": 10,
+          "lokasiCount": 10,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Mata Cicendo Bandung | RS UMUM DAERAH BEDAS TEGALLUAR"
+        },
+        {
+          "kode": "JF0000508-28",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Patologi Anatomi",
+          "jenisFormasi": "UMUM",
+          "kuota": 6,
+          "lokasiCount": 6,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Paru dr. H.A. Rotinsulu Bandung | RS UMUM DAERAH BANJAR"
+        },
+        {
+          "kode": "JF0000508-24",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Mata",
+          "jenisFormasi": "UMUM",
+          "kuota": 6,
+          "lokasiCount": 1,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Mata Cicendo Bandung | DIREKTORAT MEDIK DAN KEPERAWATAN | KSM O"
+        },
+        {
+          "kode": "JF0000508-8",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Orthopaedi dan Traumatologi",
+          "jenisFormasi": "UMUM",
+          "kuota": 3,
+          "lokasiCount": 1,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Umum Pusat Dr. Hasan Sadikin Bandung | DIREKTORAT MEDIK DAN KEP"
+        },
+        {
+          "kode": "JF0000508-27",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Pulmonologi dan Kedokteran Respirasi (Paru)",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 2,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Jiwa Dr. H. Marzoeki Mahdi Bogor | DIREKTORAT MEDIK DAN KEPERAW"
+        },
+        {
+          "kode": "JF0000508-874",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Bedah Anak",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Umum Pusat Dr. Hasan Sadikin Bandung | DIREKTORAT MEDIK DAN KEP"
+        },
+        {
+          "kode": "JF0000508-10",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Bedah Plastik Rekonstruksi dan Estetis",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Umum Pusat Dr. Hasan Sadikin Bandung | DIREKTORAT MEDIK DAN KEP"
+        },
+        {
+          "kode": "JF0000508-12",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Bedah Toraks Kardiovaskular",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Umum Pusat Dr. Hasan Sadikin Bandung | DIREKTORAT MEDIK DAN KEP"
+        },
+        {
+          "kode": "JF0000808-37",
+          "jabatan": "Dokter Gigi Ahli Pertama - Dokter Gigi Spesialis Bedah Mulut dan Maksilofasial",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Umum Pusat Dr. Hasan Sadikin Bandung | DIREKTORAT MEDIK DAN KEP"
+        },
+        {
+          "kode": "JF0000508-11",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Bedah Saraf",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Paru dr. Goenawan Partowidigdo Cisarua Bogor | DIREKTORAT MEDIK"
+        },
+        {
+          "kode": "JF0000508-23",
+          "jabatan": "Dokter Ahli Pertama - Dokter Spesialis Dermatologi dan Venereologi",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6236300,
+          "gajiMax": 12714000,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kesehatan | Direktorat Jenderal Kesehatan Lanjutan | Rumah Sakit Umum Pusat Dr. Hasan Sadikin Bandung | DIREKTORAT MEDIK DAN KEP"
         }
       ]
     },
@@ -345,6 +811,9 @@
       "totalRows": 206,
       "itKuota": 1630,
       "itRows": 60,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 3627,
       "avgGajiMin": 5737395,
       "avgGajiMax": 7171743,
@@ -360,8 +829,8 @@
           "lokasiCount": 27,
           "gajiMin": 5242880,
           "gajiMax": 6553600,
-          "pendidikanSample": "D-III ILMU KEPEGAWAIAN | D-III MANAJEMEN | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "UPT Imigrasi dan Pemasyarakatan 11"
         },
         {
           "kode": "JF0025000",
@@ -371,8 +840,8 @@
           "lokasiCount": 5,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 EKONOMI | S-1 SASTRA BAHASA ASING | S-1 HUKUM | S-1 SOSIAL POLITIK | S-1 ILMU KOMPUTER | S-1 ILMU KOMUNIKASI",
-          "jurusanCount": 9
+          "jurusanCount": 9,
+          "lokasiSample": "Kantor Wilayah Imigrasi dan Pemasyarakatan 1"
         },
         {
           "kode": "JP4103067",
@@ -382,8 +851,8 @@
           "lokasiCount": 3,
           "gajiMin": 5242880,
           "gajiMax": 6553600,
-          "pendidikanSample": "D-III ILMU EKONOMI | D-III AKUNTANSI | D-III MANAJEMEN | D-III ADMINISTRASI PUBLIK | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "UPT Imigrasi dan Pemasyarakatan 3"
         },
         {
           "kode": "JF0008017",
@@ -393,8 +862,8 @@
           "lokasiCount": 3,
           "gajiMin": 5242880,
           "gajiMax": 6553600,
-          "pendidikanSample": "D-III ADMINISTRASI PEMERINTAHAN | D-III ILMU KEPEGAWAIAN | D-III MANAJEMEN | D-III TEKNIK INFORMATIKA | D-III TEKNIK KOMPUTER",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kantor Wilayah Imigrasi dan Pemasyarakatan 5"
         },
         {
           "kode": "JP4291044",
@@ -404,8 +873,8 @@
           "lokasiCount": 3,
           "gajiMin": 5567320,
           "gajiMax": 6959150,
-          "pendidikanSample": "S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 ILMU EKONOMI | S-1 MANAJEMEN | S-1 ADMINISTRASI PUBLIK",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "UPT Imigrasi dan Pemasyarakatan 1"
         },
         {
           "kode": "JF0010507",
@@ -415,8 +884,8 @@
           "lokasiCount": 2,
           "gajiMin": 5242880,
           "gajiMax": 6553600,
-          "pendidikanSample": "D-III TEKNOLOGI INFORMASI",
-          "jurusanCount": 1
+          "jurusanCount": 1,
+          "lokasiSample": "UPT Imigrasi dan Pemasyarakatan 1"
         },
         {
           "kode": "JF0008014",
@@ -426,8 +895,8 @@
           "lokasiCount": 8,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "S-1 KEBIJAKAN PUBLIK | S-1 MANAJEMEN | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 INFORMATIKA | S-1 ILMU PEMERINTAHAN",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kantor Wilayah Imigrasi dan Pemasyarakatan 3"
         },
         {
           "kode": "JF0025000",
@@ -437,8 +906,8 @@
           "lokasiCount": 1,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 EKONOMI | S-1 SASTRA BAHASA ASING | S-1 HUKUM | S-1 SOSIAL POLITIK | S-1 ILMU KOMPUTER | S",
-          "jurusanCount": 10
+          "jurusanCount": 10,
+          "lokasiSample": "Kantor Wilayah Imigrasi dan Pemasyarakatan 2"
         },
         {
           "kode": "JF0008014",
@@ -448,8 +917,8 @@
           "lokasiCount": 2,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "D-IV MANAJEMEN | D-IV KEBIJAKAN PUBLIK | D-IV ILMU PEMERINTAHAN | D-IV ILMU ADMINISTRASI PUBLIK | D-IV ILMU ADMINISTRASI NEGARA | S-1 KEBIJAKAN PUBLIK | S-1 MANAJEMEN | S-1 ILMU AD",
-          "jurusanCount": 11
+          "jurusanCount": 11,
+          "lokasiSample": "Unit Pusat 1"
         },
         {
           "kode": "JF0010504",
@@ -459,8 +928,8 @@
           "lokasiCount": 1,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "D-IV TEKNOLOGI INFORMASI | S-1 TEKNOLOGI INFORMASI",
-          "jurusanCount": 2
+          "jurusanCount": 2,
+          "lokasiSample": "Unit Pusat 1"
         },
         {
           "kode": "JF0009209",
@@ -470,8 +939,8 @@
           "lokasiCount": 1,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "D-IV REKAM MEDIK | D-IV MANAJEMEN INFORMASI KESEHATAN | D-IV REKAM MEDIS DAN INFORMASI KESEHATAN | D-IV REKAM MEDIS | D-IV PEREKAM DAN INFORMASI KESEHATAN | D-IV MANAJEMEN INFORMAT",
-          "jurusanCount": 10
+          "jurusanCount": 10,
+          "lokasiSample": "UPT Imigrasi dan Pemasyarakatan 4"
         },
         {
           "kode": "JF0025000",
@@ -481,8 +950,8 @@
           "lokasiCount": 1,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 TEKNIK KOMPUTER | S-1 EKONOMI | S-1 SASTRA BAHASA ASING | S-1 HUKUM | S-1 SOSIAL POLITIK | S-1 ILMU KOMPUTER | S",
-          "jurusanCount": 10
+          "jurusanCount": 10,
+          "lokasiSample": "UPT Imigrasi dan Pemasyarakatan 3"
         },
         {
           "kode": "JF0022131",
@@ -492,8 +961,8 @@
           "lokasiCount": 1,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "D-IV TEKNIK INFORMATIKA | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK ELEKTRO",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Unit Pusat 1"
         },
         {
           "kode": "JF0022131",
@@ -503,8 +972,8 @@
           "lokasiCount": 1,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "D-IV TEKNIK INFORMATIKA | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK ELEKTRO",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Unit Pusat 1"
         },
         {
           "kode": "JF0071194",
@@ -514,10 +983,12 @@
           "lokasiCount": 1,
           "gajiMin": 6110680,
           "gajiMax": 7638350,
-          "pendidikanSample": "S-1 TEKNIK INFORMATIKA | S-1 ILMU EKONOMI | S-1 ILMU SOSIAL | S-1 TEKNIK SIPIL | S-1 ILMU HUKUM",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Unit Pusat 1"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Badan Pusat Statistik",
@@ -525,6 +996,9 @@
       "totalRows": 135,
       "itKuota": 283,
       "itRows": 71,
+      "jabarKuota": 735,
+      "jabarItKuota": 14,
+      "jabarRows": 4,
       "smaKuota": 0,
       "avgGajiMin": 6791100,
       "avgGajiMax": 9412508,
@@ -540,8 +1014,8 @@
           "lokasiCount": 35,
           "gajiMin": 6791100,
           "gajiMax": 9414528,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV STATISTIKA | D-IV TEKNIK GEODESI | D-IV MATEMATIKA | D-IV DESAIN KOMUNIKASI VISUAL | D-IV TEKNIK ELEKTRO | D-IV MANAJEMEN INFORMATI",
-          "jurusanCount": 38
+          "jurusanCount": 38,
+          "lokasiSample": "Provinsi Kalimantan Tengah"
         },
         {
           "kode": "JF0010504",
@@ -551,8 +1025,8 @@
           "lokasiCount": 34,
           "gajiMin": 6791100,
           "gajiMax": 9414528,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV STATISTIKA | D-IV TEKNIK GEODESI | D-IV MATEMATIKA | D-IV TEKNIK SIPIL | D-IV DESAIN KOMUNIKASI VISUAL | D-IV TEKNIK ELEKTRO | D-IV",
-          "jurusanCount": 40
+          "jurusanCount": 40,
+          "lokasiSample": "Provinsi Sumatera Selatan"
         },
         {
           "kode": "JF0010504",
@@ -562,8 +1036,78 @@
           "lokasiCount": 2,
           "gajiMin": 6791100,
           "gajiMax": 9414528,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV STATISTIKA | D-IV TEKNIK GEODESI | D-IV MATEMATIKA | D-IV DESAIN KOMUNIKASI VISUAL | D-IV TEKNIK ELEKTRO | D-IV MANAJEMEN INFORMATI",
-          "jurusanCount": 38
+          "jurusanCount": 38,
+          "lokasiSample": "Provinsi Papua"
+        }
+      ],
+      "jabarItJobs": [
+        {
+          "kode": "JF0010504",
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 13,
+          "lokasiCount": 1,
+          "gajiMin": 6791100,
+          "gajiMax": 9414528,
+          "jurusanCount": 40,
+          "lokasiSample": "Provinsi Jawa Barat"
+        },
+        {
+          "kode": "JF0010504",
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "jenisFormasi": "PENYANDANG DISABILITAS",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6791100,
+          "gajiMax": 9414528,
+          "jurusanCount": 40,
+          "lokasiSample": "Provinsi Jawa Barat"
+        }
+      ],
+      "jabarAllJobs": [
+        {
+          "kode": "JF0014903",
+          "jabatan": "Statistisi Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 707,
+          "lokasiCount": 1,
+          "gajiMin": 6791100,
+          "gajiMax": 9414528,
+          "jurusanCount": 26,
+          "lokasiSample": "Provinsi Jawa Barat"
+        },
+        {
+          "kode": "JF0014903",
+          "jabatan": "Statistisi Ahli Pertama",
+          "jenisFormasi": "PENYANDANG DISABILITAS",
+          "kuota": 14,
+          "lokasiCount": 1,
+          "gajiMin": 6791100,
+          "gajiMax": 9414528,
+          "jurusanCount": 26,
+          "lokasiSample": "Provinsi Jawa Barat"
+        },
+        {
+          "kode": "JF0010504",
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 13,
+          "lokasiCount": 1,
+          "gajiMin": 6791100,
+          "gajiMax": 9414528,
+          "jurusanCount": 40,
+          "lokasiSample": "Provinsi Jawa Barat"
+        },
+        {
+          "kode": "JF0010504",
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "jenisFormasi": "PENYANDANG DISABILITAS",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6791100,
+          "gajiMax": 9414528,
+          "jurusanCount": 40,
+          "lokasiSample": "Provinsi Jawa Barat"
         }
       ]
     },
@@ -573,6 +1117,9 @@
       "totalRows": 2319,
       "itKuota": 497,
       "itRows": 147,
+      "jabarKuota": 367,
+      "jabarItKuota": 26,
+      "jabarRows": 179,
       "smaKuota": 0,
       "avgGajiMin": 7982800,
       "avgGajiMax": 9005600,
@@ -588,8 +1135,8 @@
           "lokasiCount": 129,
           "gajiMin": 7982800,
           "gajiMax": 9005600,
-          "pendidikanSample": "S-2 MANAJEMEN SISTEM INFORMASI | S-2 MANAJEMEN SUMBER DAYA MANUSIA | S-2 PENDIDIKAN TEKNOLOGI INFORMASI | S-2 REKAYASA PERANGKAT LUNAK | S-2 SISTEM INFORMASI | S-2 SISTEM INFORMASI",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Agama | IAIN Langsa | Fakultas Ekonomi dan Bisnis Islam | Jurusan Manajemen Keuangan Syariah Fakultas Ekonomi dan Bisnis Islam"
         },
         {
           "kode": "JF0000905",
@@ -599,8 +1146,8 @@
           "lokasiCount": 12,
           "gajiMin": 7982800,
           "gajiMax": 9005600,
-          "pendidikanSample": "S-3 ILMU KOMPUTER | S-3 SISTEM INFORMASI | S-3 KOMPUTER | S-3 INFORMATIKA",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Agama | UIN Abdul Muthalib Sangadji Ambon | Fakultas Komunikasi, Data Sains, dan Informatika | Jurusan Fakultas Komunikasi, Data"
         },
         {
           "kode": "JF0000908",
@@ -610,8 +1157,78 @@
           "lokasiCount": 6,
           "gajiMin": 7982800,
           "gajiMax": 9005600,
-          "pendidikanSample": "S-2 SISTEM INFORMASI",
-          "jurusanCount": 1
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Agama | UIN Madura | Fakultas Ushuluddin dan Dakwah | Program Studi Komunikasi dan Penyiaran Islam Fakultas Ushuluddin dan Dakwa"
+        }
+      ],
+      "jabarItJobs": [
+        {
+          "kode": "JF0000908",
+          "jabatan": "Dosen Asisten Ahli",
+          "jenisFormasi": "UMUM",
+          "kuota": 21,
+          "lokasiCount": 10,
+          "gajiMin": 7982800,
+          "gajiMax": 9005600,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Agama | UIN Siber Syekh Nurjati Cirebon | Fakultas Ekonomi dan Bisnis Islam | Jurusan Ekonomi Syariah Fakultas Ekonomi dan Bisni"
+        },
+        {
+          "kode": "JF0000905",
+          "jabatan": "Dosen Lektor",
+          "jenisFormasi": "UMUM",
+          "kuota": 3,
+          "lokasiCount": 1,
+          "gajiMin": 7982800,
+          "gajiMax": 9005600,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Agama | UIN Siber Syekh Nurjati Cirebon | Pascasarjana"
+        },
+        {
+          "kode": "JF0000908",
+          "jabatan": "Dosen Asisten Ahli",
+          "jenisFormasi": "PENYANDANG DISABILITAS",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 7982800,
+          "gajiMax": 9005600,
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Agama | UIN Sunan Gunung Djati Bandung | Fakultas Tarbiyah dan Keguruan | Jurusan Matematika dan Ilmu Pengetahuan Alam Fakultas "
+        }
+      ],
+      "jabarAllJobs": [
+        {
+          "kode": "JF0000908",
+          "jabatan": "Dosen Asisten Ahli",
+          "jenisFormasi": "UMUM",
+          "kuota": 322,
+          "lokasiCount": 154,
+          "gajiMin": 7982800,
+          "gajiMax": 9005600,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Agama | UIN Sunan Gunung Djati Bandung | Fakultas Adab dan Humaniora | Jurusan Ilmu Perpustakaan dan Informasi Islam Fakultas Ad"
+        },
+        {
+          "kode": "JF0000905",
+          "jabatan": "Dosen Lektor",
+          "jenisFormasi": "UMUM",
+          "kuota": 35,
+          "lokasiCount": 20,
+          "gajiMin": 7982800,
+          "gajiMax": 9005600,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Agama | UIN Siber Syekh Nurjati Cirebon | Pascasarjana"
+        },
+        {
+          "kode": "JF0000908",
+          "jabatan": "Dosen Asisten Ahli",
+          "jenisFormasi": "PENYANDANG DISABILITAS",
+          "kuota": 10,
+          "lokasiCount": 5,
+          "gajiMin": 7982800,
+          "gajiMax": 9005600,
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Agama | UIN Siber Syekh Nurjati Cirebon | Fakultas Ilmu Tarbiyah dan Keguruan | Jurusan Tadris IPA Biologi Fakultas Ilmu Tarbiya"
         }
       ]
     },
@@ -621,6 +1238,9 @@
       "totalRows": 22,
       "itKuota": 716,
       "itRows": 2,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 906,
       "avgGajiMin": 7181750,
       "avgGajiMax": 8121841,
@@ -636,8 +1256,8 @@
           "lokasiCount": 1,
           "gajiMin": 7661700,
           "gajiMax": 8295700,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 KOMPUTER | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMASI | S-1 INFORMATIKA",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "PSTI - MAHKAMAH AGUNG RI"
         },
         {
           "kode": "JP4291350",
@@ -647,10 +1267,12 @@
           "lokasiCount": 1,
           "gajiMin": 7661700,
           "gajiMax": 8295700,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 KOMPUTER | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMASI | S-1 INFORMATIKA",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "PSTI - MAHKAMAH AGUNG RI"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Kementerian Pendidikan Dasar dan Menengah",
@@ -658,6 +1280,9 @@
       "totalRows": 1229,
       "itKuota": 697,
       "itRows": 286,
+      "jabarKuota": 19,
+      "jabarItKuota": 3,
+      "jabarRows": 13,
       "smaKuota": 0,
       "avgGajiMin": 5806331,
       "avgGajiMax": 7564311,
@@ -673,8 +1298,8 @@
           "lokasiCount": 121,
           "gajiMin": 5437600,
           "gajiMax": 6644400,
-          "pendidikanSample": "D-III MANAJEMEN | D-III KOMPUTER | D-III SISTEM INFORMASI",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi B"
         },
         {
           "kode": "JP4291044",
@@ -684,8 +1309,8 @@
           "lokasiCount": 19,
           "gajiMin": 6329510,
           "gajiMax": 7700650,
-          "pendidikanSample": "S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTER",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Kebijakan Pendidikan Dasar dan Menengah | Pusat Asesmen Pendidikan | Bidang Pengembangan d"
         },
         {
           "kode": "JP4291207",
@@ -695,8 +1320,8 @@
           "lokasiCount": 6,
           "gajiMin": 5437600,
           "gajiMax": 6644400,
-          "pendidikanSample": "D-III MANAJEMEN PRODUKSI FILM VIDEO | D-III BROADCASTING | D-III DESAIN KOMUNIKASI VISUAL | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Menengah dan Pendidikan Khusus | Balai Besar Pengembangan Penjami"
         },
         {
           "kode": "JP4291350",
@@ -706,8 +1331,8 @@
           "lokasiCount": 28,
           "gajiMin": 6329510,
           "gajiMax": 7700650,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 INFORMATIKA | S-1 TELEKOMUNIKASI DAN INFORMATIKA",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi S"
         },
         {
           "kode": "JP4103067",
@@ -717,8 +1342,8 @@
           "lokasiCount": 31,
           "gajiMin": 5437600,
           "gajiMax": 6644400,
-          "pendidikanSample": "D-III AKUNTANSI | D-III STATISTIKA | D-III SISTEM INFORMASI",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Kantor Guru dan Tenaga Kependidikan Provinsi "
         },
         {
           "kode": "JF0010704",
@@ -728,8 +1353,8 @@
           "lokasiCount": 3,
           "gajiMin": 6329510,
           "gajiMax": 8734850,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 AKUNTANSI | S-1 EKONOMI MANAJEMEN | S-1 TEKNIK SIPIL | S-1 HUKUM | S-1 ILMU HUKUM",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Inspektorat Jenderal | Inspektorat III"
         },
         {
           "kode": "JF0001001",
@@ -739,8 +1364,8 @@
           "lokasiCount": 12,
           "gajiMin": 6329510,
           "gajiMax": 8734850,
-          "pendidikanSample": "S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 TEKNOLOGI PENDIDIKAN | S-1 DESAIN KOMUNIKASI VISUAL | S-1 PENDIDIKAN GURU SEKOLAH DASAR",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Besar Guru dan Tenaga Kependidikan Prov"
         },
         {
           "kode": "JF0010904",
@@ -750,8 +1375,8 @@
           "lokasiCount": 5,
           "gajiMin": 6423830,
           "gajiMax": 8852750,
-          "pendidikanSample": "S-2 AUDIO VISUAL | S-2 ELEKTRONIKA | S-2 TEKNIK KOMPUTER DAN INFORMATIKA | S-2 TEKNIK KOMPUTER DAN JARINGAN | S-2 TEKNIK MEKATRONIKA | S-2 TEKNIK REKAYASA PERANGKAT LUNAK | S-2 OTO",
-          "jurusanCount": 19
+          "jurusanCount": 19,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Menengah dan Pendidikan Khusus | Balai Besar Pengembangan Penjami"
         },
         {
           "kode": "JF0008904",
@@ -761,8 +1386,8 @@
           "lokasiCount": 12,
           "gajiMin": 6329510,
           "gajiMax": 8734850,
-          "pendidikanSample": "D-IV TEKNIK INFORMATIKA | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK SIPIL | S-1 TEKNIK",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
         },
         {
           "kode": "JF0019701",
@@ -772,8 +1397,8 @@
           "lokasiCount": 3,
           "gajiMin": 5061450,
           "gajiMax": 6824400,
-          "pendidikanSample": "D-III INFORMATIKA | D-III MULTIMEDIA",
-          "jurusanCount": 2
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Besar Guru dan Tenaga Kependidikan Prov"
         },
         {
           "kode": "JF0019704",
@@ -783,8 +1408,8 @@
           "lokasiCount": 1,
           "gajiMin": 6329510,
           "gajiMax": 8734850,
-          "pendidikanSample": "D-IV SISTEM INFORMATIKA | D-IV TEKNIK SIPIL | S-1 TEKNIK TENAGA LISTRIK | S-1 TEKNIK MESIN INDUSTRI | S-1 REKAYASA PERANGKAT LUNAK | S-1 TEKNIK MESIN PRODUKSI | S-1 TEKNIK ELEKTRON",
-          "jurusanCount": 16
+          "jurusanCount": 16,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Menengah dan Pendidikan Khusus | Balai Besar Pengembangan Penjami"
         },
         {
           "kode": "JF0008014",
@@ -794,8 +1419,8 @@
           "lokasiCount": 7,
           "gajiMin": 6329510,
           "gajiMax": 8734850,
-          "pendidikanSample": "S-1 TEKNOLOGI INFORMATIKA | S-1 KEBIJAKAN PUBLIK | S-1 ADMINISTRASI NEGARA | S-1 MANAJEMEN | S-1 PSIKOLOGI | S-1 MANAJEMEN INFORMATIKA | S-1 ADMINISTRASI PUBLIK",
-          "jurusanCount": 7
+          "jurusanCount": 7,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
         },
         {
           "kode": "JF0008017",
@@ -805,8 +1430,8 @@
           "lokasiCount": 6,
           "gajiMin": 5061450,
           "gajiMax": 6824400,
-          "pendidikanSample": "D-III ADMINISTRASI PERKANTORAN | D-III MANAJEMEN SUMBER DAYA MANUSIA | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Kebijakan Pendidikan Dasar dan Menengah | Pusat Asesmen Pendidikan | Subbagian Tata Usaha,"
         },
         {
           "kode": "JF0015907",
@@ -816,8 +1441,8 @@
           "lokasiCount": 6,
           "gajiMin": 5061450,
           "gajiMax": 6824400,
-          "pendidikanSample": "D-III KOMUNIKASI MASSA | D-III DESAIN KOMUNIKASI VISUAL | D-III SISTEM INFORMASI | D-III DESAIN DAN MEDIA | D-III JURNALISTIK",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Pengembangan dan Pembinaan Bahasa | Balai Bahasa Provinsi Sumatera Barat | Subbagian Umum"
         },
         {
           "kode": "JP4291044",
@@ -827,8 +1452,8 @@
           "lokasiCount": 5,
           "gajiMin": 6329510,
           "gajiMax": 7700650,
-          "pendidikanSample": "S-1 AKUNTANSI | S-1 ILMU KOMPUTER | S-1 STATISTIKA | S-1 ILMU HUKUM",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Guru dan Tenaga Kependidikan Provinsi N"
         },
         {
           "kode": "JF0014709",
@@ -838,8 +1463,8 @@
           "lokasiCount": 5,
           "gajiMin": 5061450,
           "gajiMax": 6824400,
-          "pendidikanSample": "D-III PERPUSTAKAAN DAN KEARSIPAN | D-III TEKNOLOGI KOMPUTER | D-III SEKRETARIS | D-III ADMINISTRASI BISNIS | D-III KEARSIPAN | D-III DESAIN GRAFIS | D-III TEKNIK INFORMATIKA | D-II",
-          "jurusanCount": 8
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Kebijakan Pendidikan Dasar dan Menengah | Pusat Asesmen Pendidikan | Subbagian Tata Usaha,"
         },
         {
           "kode": "JP4291267",
@@ -849,8 +1474,8 @@
           "lokasiCount": 1,
           "gajiMin": 6329510,
           "gajiMax": 7700650,
-          "pendidikanSample": "D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 TEKNOLOGI INFORMASI",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Kebijakan Pendidikan Dasar dan Menengah | Pusat Perbukuan"
         },
         {
           "kode": "JF0010507",
@@ -860,8 +1485,8 @@
           "lokasiCount": 2,
           "gajiMin": 5061450,
           "gajiMax": 6824400,
-          "pendidikanSample": "D-III TEKNOLOGI INFORMASI | D-III TEKNIK INFORMATIKA | D-III TEKNIK KOMPUTER",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Sekretariat Jenderal | Pusat Pelatihan Sumber Daya Manusia | Bagian Tata Usaha"
         },
         {
           "kode": "JF0087118",
@@ -871,8 +1496,8 @@
           "lokasiCount": 3,
           "gajiMin": 5061450,
           "gajiMax": 6824400,
-          "pendidikanSample": "D-III MANAJEMEN ASET | D-III AKUNTANSI | D-III MANAJEMEN INFORMATIKA",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
         },
         {
           "kode": "JF0014704",
@@ -882,8 +1507,8 @@
           "lokasiCount": 2,
           "gajiMin": 6329510,
           "gajiMax": 8734850,
-          "pendidikanSample": "D-IV SISTEM INFORMASI | S-1 SISTEM INFORMASI | S-1 MANAJEMEN KEARSIPAN | S-1 ILMU INFORMASI DAN PERPUSTAKAAN | S-1 KEARSIPAN | S-1 DOKUMENTASI DAN KEARSIPAN | S-1 SISTEM KEARSIPAN ",
-          "jurusanCount": 8
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
         },
         {
           "kode": "JP4291350",
@@ -893,8 +1518,8 @@
           "lokasiCount": 2,
           "gajiMin": 6329510,
           "gajiMax": 7700650,
-          "pendidikanSample": "D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Sekretariat Jenderal | Pusat Data dan Teknologi Informasi | Bidang Tata Kelola Sistem Pemerintah"
         },
         {
           "kode": "JF0015903",
@@ -904,8 +1529,8 @@
           "lokasiCount": 2,
           "gajiMin": 6329510,
           "gajiMax": 8734850,
-          "pendidikanSample": "S-1 TEKNIK INFORMATIKA",
-          "jurusanCount": 1
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Pengembangan dan Pembinaan Bahasa | Balai Bahasa Provinsi Sumatera Utara | Subbagian Umum"
         },
         {
           "kode": "JF0010504",
@@ -915,8 +1540,8 @@
           "lokasiCount": 1,
           "gajiMin": 6329510,
           "gajiMax": 8734850,
-          "pendidikanSample": "S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER",
-          "jurusanCount": 2
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
         },
         {
           "kode": "JP4291267",
@@ -926,8 +1551,8 @@
           "lokasiCount": 1,
           "gajiMin": 6329510,
           "gajiMax": 7700650,
-          "pendidikanSample": "D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 TEKNOLOGI INFORMASI",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Kebijakan Pendidikan Dasar dan Menengah | Pusat Perbukuan"
         },
         {
           "kode": "JF0014903",
@@ -937,8 +1562,155 @@
           "lokasiCount": 1,
           "gajiMin": 6329510,
           "gajiMax": 8734850,
-          "pendidikanSample": "S-1 MATEMATIKA | S-1 TEKNIK INFORMATIKA | S-1 STATISTIKA",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
+        }
+      ],
+      "jabarItJobs": [
+        {
+          "kode": "JF0001001",
+          "jabatan": "Pengembang Teknologi Pembelajaran Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 6329510,
+          "gajiMax": 8734850,
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Besar Guru dan Tenaga Kependidikan Prov"
+        },
+        {
+          "kode": "JP4103067",
+          "jabatan": "PENGOLAH DATA DAN INFORMASI",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5437600,
+          "gajiMax": 6644400,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Pengembangan dan Pembinaan Bahasa | Balai Bahasa Provinsi Jawa Barat | Subbagian Umum"
+        }
+      ],
+      "jabarAllJobs": [
+        {
+          "kode": "JF0010904",
+          "jabatan": "Widyaiswara Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 4,
+          "lokasiCount": 1,
+          "gajiMin": 6423830,
+          "gajiMax": 8852750,
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Besar Guru dan Tenaga Kependidikan Prov"
+        },
+        {
+          "kode": "JP4291044",
+          "jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+          "jenisFormasi": "UMUM",
+          "kuota": 3,
+          "lokasiCount": 2,
+          "gajiMin": 6329510,
+          "gajiMax": 7700650,
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Pengembangan dan Pembinaan Bahasa | Balai Bahasa Provinsi Jawa Barat"
+        },
+        {
+          "kode": "JF0014709",
+          "jabatan": "Arsiparis Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 2,
+          "gajiMin": 5061450,
+          "gajiMax": 6824400,
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
+        },
+        {
+          "kode": "JF0001001",
+          "jabatan": "Pengembang Teknologi Pembelajaran Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 6329510,
+          "gajiMax": 8734850,
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Besar Guru dan Tenaga Kependidikan Prov"
+        },
+        {
+          "kode": "JP4291394",
+          "jabatan": "PEREVITALISASI BAHASA DAN SASTRA",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 6329510,
+          "gajiMax": 7700650,
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Pengembangan dan Pembinaan Bahasa | Balai Bahasa Provinsi Jawa Barat"
+        },
+        {
+          "kode": "JF0087148",
+          "jabatan": "Pranata Keuangan APBN Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5923960,
+          "gajiMax": 8055650,
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
+        },
+        {
+          "kode": "JF0087332",
+          "jabatan": "Asisten Perpustakaan Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5061450,
+          "gajiMax": 6824400,
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
+        },
+        {
+          "kode": "JF0019704",
+          "jabatan": "Pranata Laboratorium Pendidikan Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6329510,
+          "gajiMax": 8734850,
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Guru dan Tenaga Kependidikan | Balai Besar Guru dan Tenaga Kependidikan Prov"
+        },
+        {
+          "kode": "JP4103067",
+          "jabatan": "PENGOLAH DATA DAN INFORMASI",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5437600,
+          "gajiMax": 6644400,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Pengembangan dan Pembinaan Bahasa | Balai Bahasa Provinsi Jawa Barat | Subbagian Umum"
+        },
+        {
+          "kode": "JF0015907",
+          "jabatan": "Pranata Hubungan Masyarakat Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5061450,
+          "gajiMax": 6824400,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Badan Pengembangan dan Pembinaan Bahasa | Balai Bahasa Provinsi Jawa Barat | Subbagian Umum"
+        },
+        {
+          "kode": "JF0008017",
+          "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5061450,
+          "gajiMax": 6824400,
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pendidikan Dasar dan Menengah | Direktorat Jenderal Pendidikan Anak Usia Dini, Pendidikan Dasar, dan Pendidikan Nonformal dan In"
         }
       ]
     },
@@ -948,6 +1720,9 @@
       "totalRows": 1013,
       "itKuota": 447,
       "itRows": 257,
+      "jabarKuota": 80,
+      "jabarItKuota": 18,
+      "jabarRows": 31,
       "smaKuota": 215,
       "avgGajiMin": 2633098,
       "avgGajiMax": 6613675,
@@ -963,8 +1738,8 @@
           "lokasiCount": 67,
           "gajiMin": 2485900,
           "gajiMax": 5996300,
-          "pendidikanSample": "D-III MANAJEMEN | D-III STATISTIKA | D-III ILMU KOMUNIKASI | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI BESAR VETERINER MAROS"
         },
         {
           "kode": "JF0010504",
@@ -974,8 +1749,8 @@
           "lokasiCount": 30,
           "gajiMin": 2785700,
           "gajiMax": 7380850,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 REKAYASA PERANGKAT LUNAK | S-1 TEKNIK INFORMATIKA | S-1 ILMU KOMPUTER",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | BALAI PELATIHAN PERTANIAN LAMPUNG"
         },
         {
           "kode": "JP4291044",
@@ -985,8 +1760,8 @@
           "lokasiCount": 17,
           "gajiMin": 2785700,
           "gajiMax": 6701650,
-          "pendidikanSample": "D-IV MANAJEMEN | D-IV ADMINISTRASI NEGARA | D-IV AKUNTANSI | D-IV SISTEM INFORMASI | S-1 SISTEM INFORMASI | S-1 ADMINISTRASI NEGARA | S-1 AKUNTANSI | S-1 MANAJEMEN | S-1 AGRONOMI",
-          "jurusanCount": 9
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PERKEBUNAN | DIREKTORAT PERBENIHAN PERKEBUNAN"
         },
         {
           "kode": "JP4291350",
@@ -996,8 +1771,8 @@
           "lokasiCount": 24,
           "gajiMin": 2785700,
           "gajiMax": 6701650,
-          "pendidikanSample": "S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I MEDAN"
         },
         {
           "kode": "JF0087148",
@@ -1007,8 +1782,8 @@
           "lokasiCount": 16,
           "gajiMin": 2485900,
           "gajiMax": 5996300,
-          "pendidikanSample": "D-III AKUNTANSI | D-III MANAJEMEN KEUANGAN | D-III SISTEM INFORMASI AKUNTANSI",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | SEKRETARIAT DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN"
         },
         {
           "kode": "JF0001001",
@@ -1018,8 +1793,8 @@
           "lokasiCount": 9,
           "gajiMin": 2785700,
           "gajiMax": 6701650,
-          "pendidikanSample": "S-1 ILMU INFORMATIKA | S-1 TEKNOLOGI PENDIDIKAN | S-1 PENDIDIKAN TEKNOLOGI INFORMASI | S-1 ILMU KOMUNIKASI",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | BALAI BESAR PELATIHAN PETERNAKAN BATU"
         },
         {
           "kode": "JF0087118",
@@ -1029,8 +1804,8 @@
           "lokasiCount": 14,
           "gajiMin": 2785700,
           "gajiMax": 6701650,
-          "pendidikanSample": "D-III AKUNTANSI | D-III MANAJEMEN KEUANGAN | D-III ADMINISTRASI BISNIS | D-III SISTEM INFORMASI AKUNTANSI",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I MAKASSAR"
         },
         {
           "kode": "JP4103067",
@@ -1040,8 +1815,8 @@
           "lokasiCount": 14,
           "gajiMin": 2485900,
           "gajiMax": 5996300,
-          "pendidikanSample": "D-III ILMU TANAH | D-III TEKNIK GEOLOGI | D-III TEKNIK GEOMATIKA | D-III ADMINISTRASI PERKANTORAN | D-III ADMINISTRASI BISNIS | D-III AGRIBISNIS | D-III SISTEM INFORMASI | D-III KE",
-          "jurusanCount": 14
+          "jurusanCount": 14,
+          "lokasiSample": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | BALAI BESAR PERAKITAN DAN MODERNISASI SUMBER DAYA LAHAN PERTANIAN"
         },
         {
           "kode": "JF0010507",
@@ -1051,8 +1826,8 @@
           "lokasiCount": 13,
           "gajiMin": 2485900,
           "gajiMax": 5996300,
-          "pendidikanSample": "D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | BALAI PELATIHAN PERTANIAN LAMPUNG"
         },
         {
           "kode": "JF0000908",
@@ -1062,8 +1837,8 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 7380850,
-          "pendidikanSample": "S-2 PENYULUHAN PERTANIAN | S-2 TEKNOLOGI INFORMATIKA | S-2 TEKNOLOGI HASIL PERKEBUNAN | S-2 ILMU PERKEBUNAN | S-2 MANAJEMEN PERKEBUNAN | S-2 PROTEKSI TANAMAN | S-2 MEKANISASI PERTA",
-          "jurusanCount": 9
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK PEMBANGUNAN PERTANIAN MANOKWARI"
         },
         {
           "kode": "JF0008017",
@@ -1073,8 +1848,8 @@
           "lokasiCount": 9,
           "gajiMin": 2485900,
           "gajiMax": 5996300,
-          "pendidikanSample": "D-III KESEKRETARIATAN | D-III MANAJEMEN | D-III ADMINISTRASI PERKANTORAN | D-III ILMU KOMPUTER | D-III MANAJEMEN SUMBER DAYA MANUSIA | D-III ADMINISTRASI PUBLIK | D-III MANAJEMEN I",
-          "jurusanCount": 9
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL HORTIKULTURA | DIREKTORAT PELINDUNGAN HORTIKULTURA"
         },
         {
           "kode": "JF0008904",
@@ -1084,8 +1859,8 @@
           "lokasiCount": 4,
           "gajiMin": 2785700,
           "gajiMax": 7380850,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 AKUNTANSI | S-1 MANAJEMEN | S-1 AGRIBISNIS | S-1 EKONOMI PEMBANGUNAN",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | PUSAT PERAKITAN DAN MODERNISASI PERTANIAN HORTIKULTURA"
         },
         {
           "kode": "JF0010707",
@@ -1095,8 +1870,8 @@
           "lokasiCount": 5,
           "gajiMin": 2485900,
           "gajiMax": 5996300,
-          "pendidikanSample": "D-III AKUNTANSI | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 2
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pertanian | INSPEKTORAT JENDERAL | INSPEKTORAT III"
         },
         {
           "kode": "JF0087213",
@@ -1106,8 +1881,8 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 7380850,
-          "pendidikanSample": "D-IV TEKNIK LINGKUNGAN | D-IV GEOGRAFI | D-IV PENGINDERAAN JARAK JAUH (GIS) | D-IV TEKNIK PENGAIRAN | D-IV GEODESI | D-IV ILMU TANAH | D-IV TEKNIK SIPIL | D-IV PERTANIAN | S-1 AGRO",
-          "jurusanCount": 25
+          "jurusanCount": 25,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | DIREKTORAT PEMETAAN LAHAN DAN IRIGASI PERTANIAN"
         },
         {
           "kode": "JF0015903",
@@ -1117,8 +1892,8 @@
           "lokasiCount": 4,
           "gajiMin": 2785700,
           "gajiMax": 7380850,
-          "pendidikanSample": "D-IV DESAIN GRAFIS | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ILMU KOMUNIKASI | S-1 HUBUNGAN MASYARAKAT",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | BALAI BESAR PENERAPAN MODERNISASI PERTANIAN GORONTALO"
         },
         {
           "kode": "JF0008014",
@@ -1128,8 +1903,8 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 7380850,
-          "pendidikanSample": "D-IV ILMU ADMINISTRASI NEGARA | S-1 TEKNIK INFORMATIKA | S-1 ILMU ADMINISTRASI NEGARA | S-1 MANAJEMEN SUMBER DAYA MANUSIA | S-1 INFORMATIKA | S-1 ADMINISTRASI PUBLIK | S-1 MANAJEME",
-          "jurusanCount": 7
+          "jurusanCount": 7,
+          "lokasiSample": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO ORGANISASI DAN SUMBER DAYA MANUSIA APARATUR"
         },
         {
           "kode": "JF0015907",
@@ -1139,8 +1914,8 @@
           "lokasiCount": 4,
           "gajiMin": 2485900,
           "gajiMax": 5996300,
-          "pendidikanSample": "D-III MANAJEMEN KOMUNIKASI | D-III HUBUNGAN MASYARAKAT | D-III TEKNOLOGI INFORMASI | D-III DESAIN KOMUNIKASI VISUAL | D-III ILMU KOMUNIKASI | D-III JURNALISTIK | D-III MULTIMEDIA",
-          "jurusanCount": 7
+          "jurusanCount": 7,
+          "lokasiSample": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | BALAI PERAKITAN DAN PENGUJIAN AGROKLIMAT DAN HIDROLOGI PERTANIAN"
         },
         {
           "kode": "JP4291044",
@@ -1150,8 +1925,8 @@
           "lokasiCount": 4,
           "gajiMin": 2785700,
           "gajiMax": 6701650,
-          "pendidikanSample": "D-IV AGRIBISNIS HORTIKULTURA | D-IV TEKNOLOGI BENIH | D-IV TEKNOLOGI PRODUKSI TANAMAN PERKEBUNAN | S-1 AGROEKOTEKNOLOGI | S-1 SISTEM INFORMASI | S-1 AKUNTANSI | S-1 EKONOMI | S-1 M",
-          "jurusanCount": 17
+          "jurusanCount": 17,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | SEKOLAH MENENGAH KEJURUAN - PERTANIAN PEMBANGUNAN "
         },
         {
           "kode": "JF0014709",
@@ -1161,8 +1936,8 @@
           "lokasiCount": 2,
           "gajiMin": 2485900,
           "gajiMax": 5996300,
-          "pendidikanSample": "D-III ILMU KEARSIPAN | D-III ADMINISTRASI PERKANTORAN | D-III ILMU PERPUSTAKAAN | D-III MANAJEMEN INFORMATIKA",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO HUKUM"
         },
         {
           "kode": "JF0010704",
@@ -1172,8 +1947,8 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 7380850,
-          "pendidikanSample": "S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 AGRONOMI",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pertanian | INSPEKTORAT JENDERAL | INSPEKTORAT II"
         },
         {
           "kode": "JP4291350",
@@ -1183,8 +1958,8 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 6701650,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMASI",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL HORTIKULTURA | SEKRETARIAT DIREKTORAT JENDERAL HORTIKULTURA"
         },
         {
           "kode": "JF0008904",
@@ -1194,8 +1969,8 @@
           "lokasiCount": 1,
           "gajiMin": 2785700,
           "gajiMax": 7380850,
-          "pendidikanSample": "D-IV SISTEM INFORMASI GEOGRAFIS | S-1 KEBIJAKAN PUBLIK | S-1 PERENCANAAN WILAYAH KOTA | S-1 EKONOMI PERTANIAN | S-1 SISTEM INFORMASI GEOGRAFIS | S-1 PERTANIAN | S-1 AGRIBISNIS | S-",
-          "jurusanCount": 9
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Pertanian | SEKRETARIAT JENDERAL | BIRO PERENCANAAN"
         },
         {
           "kode": "JP4291044",
@@ -1205,8 +1980,8 @@
           "lokasiCount": 1,
           "gajiMin": 2785700,
           "gajiMax": 6701650,
-          "pendidikanSample": "S-1 ADMINISTRASI NEGARA | S-1 TEKNOLOGI PERTANIAN | S-1 ADMINISTRASI PERKANTORAN | S-1 MANAJEMEN INFORMATIKA",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL HORTIKULTURA | SEKRETARIAT DIREKTORAT JENDERAL HORTIKULTURA"
         },
         {
           "kode": "JF0014903",
@@ -1216,8 +1991,8 @@
           "lokasiCount": 1,
           "gajiMin": 2785700,
           "gajiMax": 7380850,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 MATEMATIKA | S-1 TEKNIK INFORMATIKA | S-1 STATISTIKA",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | BADAN PERAKITAN DAN MODERNISASI PERTANIAN | BALAI PENGELOLA HASIL PERAKITAN DAN MODERNISASI PERTANIAN"
         },
         {
           "kode": "JF0087118",
@@ -1227,8 +2002,364 @@
           "lokasiCount": 1,
           "gajiMin": 2785700,
           "gajiMax": 6701650,
-          "pendidikanSample": "D-III AKUNTANSI | D-III MANAJEMEN KEUANGAN | D-III ADMINISTRASI BISNIS | D-III SISTEM INFORMASI AKUNTANSI",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | SEKRETARIAT DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN"
+        }
+      ],
+      "jabarItJobs": [
+        {
+          "kode": "JP4103067",
+          "jabatan": "PENGOLAH DATA DAN INFORMASI",
+          "jenisFormasi": "UMUM",
+          "kuota": 10,
+          "lokasiCount": 2,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK PEMBANGUNAN PERTANIAN BOGOR"
+        },
+        {
+          "kode": "JF0087148",
+          "jabatan": "Pranata Keuangan APBN Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0010504",
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 7380850,
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0008017",
+          "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI EMBRIO TERNAK CIPELANG BOGOR"
+        },
+        {
+          "kode": "JF0087118",
+          "jabatan": "Penata Laksana Barang Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 6701650,
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JP4103067",
+          "jabatan": "PENGOLAH DATA DAN INFORMASI",
+          "jenisFormasi": "PENYANDANG DISABILITAS",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK PEMBANGUNAN PERTANIAN BOGOR"
+        },
+        {
+          "kode": "JP4291350",
+          "jabatan": "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 6701650,
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        }
+      ],
+      "jabarAllJobs": [
+        {
+          "kode": "JF0087213",
+          "jabatan": "Analis Prasarana dan Sarana Pertanian Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 13,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 7380850,
+          "jurusanCount": 17,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JP4103067",
+          "jabatan": "PENGOLAH DATA DAN INFORMASI",
+          "jenisFormasi": "UMUM",
+          "kuota": 10,
+          "lokasiCount": 2,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK PEMBANGUNAN PERTANIAN BOGOR"
+        },
+        {
+          "kode": "JP4209612",
+          "jabatan": "PENGADMINISTRASI PERKANTORAN",
+          "jenisFormasi": "UMUM",
+          "kuota": 9,
+          "lokasiCount": 2,
+          "gajiMin": 2184000,
+          "gajiMax": 5318250,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK PEMBANGUNAN PERTANIAN BOGOR"
+        },
+        {
+          "kode": "JF0000908",
+          "jabatan": "Dosen Asisten Ahli",
+          "jenisFormasi": "UMUM",
+          "kuota": 9,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 7380850,
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK PEMBANGUNAN PERTANIAN BOGOR"
+        },
+        {
+          "kode": "JF0014709",
+          "jabatan": "Arsiparis Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 4,
+          "lokasiCount": 2,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0087346",
+          "jabatan": "Penata Laksana Sumber Daya Air Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 4,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 6701650,
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0087269",
+          "jabatan": "Pengelola Sumber Daya Air Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 4,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 7380850,
+          "jurusanCount": 24,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0087148",
+          "jabatan": "Pranata Keuangan APBN Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 3,
+          "lokasiCount": 2,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI EMBRIO TERNAK CIPELANG BOGOR"
+        },
+        {
+          "kode": "JF0007904",
+          "jabatan": "Medik Veteriner Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 2,
+          "gajiMin": 2785700,
+          "gajiMax": 7380850,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI EMBRIO TERNAK CIPELANG BOGOR"
+        },
+        {
+          "kode": "JF0008014",
+          "jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 7380850,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0087022",
+          "jabatan": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 7380850,
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0008104",
+          "jabatan": "Paramedik Veteriner Pemula",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 2,
+          "gajiMin": 2184000,
+          "gajiMax": 5318250,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI VETERINER SUBANG"
+        },
+        {
+          "kode": "JF0019701",
+          "jabatan": "Pranata Laboratorium Pendidikan Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK PEMBANGUNAN PERTANIAN BOGOR"
+        },
+        {
+          "kode": "JP4291044",
+          "jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 6701650,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0010504",
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 7380850,
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0006805",
+          "jabatan": "Pengawas Bibit Ternak Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI EMBRIO TERNAK CIPELANG BOGOR"
+        },
+        {
+          "kode": "JF0011607",
+          "jabatan": "Pengawas Mutu Pakan Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI EMBRIO TERNAK CIPELANG BOGOR"
+        },
+        {
+          "kode": "JF0087332",
+          "jabatan": "Asisten Perpustakaan Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK PEMBANGUNAN PERTANIAN BOGOR"
+        },
+        {
+          "kode": "JF0011608",
+          "jabatan": "Pengawas Mutu Pakan Pemula",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2184000,
+          "gajiMax": 5318250,
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI EMBRIO TERNAK CIPELANG BOGOR"
+        },
+        {
+          "kode": "JP4291044",
+          "jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+          "jenisFormasi": "PENYANDANG DISABILITAS",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 6701650,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JF0008017",
+          "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL PETERNAKAN DAN KESEHATAN HEWAN | BALAI EMBRIO TERNAK CIPELANG BOGOR"
+        },
+        {
+          "kode": "JF0087118",
+          "jabatan": "Penata Laksana Barang Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 6701650,
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JP4103067",
+          "jabatan": "PENGOLAH DATA DAN INFORMASI",
+          "jenisFormasi": "PENYANDANG DISABILITAS",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Pertanian | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA PERTANIAN | POLITEKNIK PEMBANGUNAN PERTANIAN BOGOR"
+        },
+        {
+          "kode": "JP4208765",
+          "jabatan": "DOKUMENTALIS HUKUM",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2485900,
+          "gajiMax": 5996300,
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
+        },
+        {
+          "kode": "JP4291350",
+          "jabatan": "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 6701650,
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Pertanian | DIREKTORAT JENDERAL LAHAN DAN IRIGASI PERTANIAN | BALAI PENGELOLAAN LAHAN DAN IRIGASI PERTANIAN KELAS I BANDUNG"
         }
       ]
     },
@@ -1238,6 +2369,9 @@
       "totalRows": 606,
       "itKuota": 223,
       "itRows": 74,
+      "jabarKuota": 82,
+      "jabarItKuota": 1,
+      "jabarRows": 16,
       "smaKuota": 100,
       "avgGajiMin": 7229703,
       "avgGajiMax": 7680693,
@@ -1253,8 +2387,8 @@
           "lokasiCount": 5,
           "gajiMin": 7600000,
           "gajiMax": 7800000,
-          "pendidikanSample": "D-IV TEKNIK SIPIL | D-IV TEKNIK MESIN PRODUKSI DAN PERAWATAN | D-IV PERMESINAN PERIKANAN | S-1 PERMESINAN PERIKANAN | S-1 SISTEM INFORMASI GEOGRAFIS | S-1 TEKNIK SIPIL | S-1 PERENC",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PERIKANAN BUDI DAYA | BALAI BESAR PERIKANAN BUDIDAYA AIR TAWAR"
         },
         {
           "kode": "JF0047005",
@@ -1264,8 +2398,8 @@
           "lokasiCount": 5,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "D-IV MANAJEMEN | D-IV EKONOMI | D-IV MANAJEMEN LOGISTIK | D-IV PENGOLAHAN HASIL PERIKANAN | D-IV HUBUNGAN INTERNASIONAL | D-IV MANAJEMEN SUMBER DAYA PERAIRAN | D-IV STATISTIK | D-I",
-          "jurusanCount": 25
+          "jurusanCount": 25,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENGUATAN DAYA SAING PRODUK KELAUTAN DAN PERIKANAN | BALAI BESAR PENGUJIAN PENERAPA"
         },
         {
           "kode": "JF0010704",
@@ -1275,8 +2409,8 @@
           "lokasiCount": 3,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "D-IV MANAJEMEN | D-IV ILMU KELAUTAN DAN PERIKANAN | D-IV TEKNOLOGI INFORMASI | D-IV PERIKANAN | D-IV AKUNTANSI | S-1 TEKNOLOGI INFORMATIKA | S-1 AKUNTANSI | S-1 ILMU KELAUTAN | S-1",
-          "jurusanCount": 12
+          "jurusanCount": 12,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | INSPEKTORAT JENDERAL | INSPEKTORAT I"
         },
         {
           "kode": "JF0010504",
@@ -1286,8 +2420,8 @@
           "lokasiCount": 14,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV SISTEM INFORMASI | D-IV INFORMATIKA | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMAS",
-          "jurusanCount": 9
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENATAAN RUANG LAUT | BALAI PENATAAN RUANG LAUT PADANG | SUBBAGIAN TATA USAHA"
         },
         {
           "kode": "JF0087258",
@@ -1297,8 +2431,8 @@
           "lokasiCount": 14,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "D-IV ADMINISTRASI NEGARA | D-IV SOSIAL EKONOMI PERIKANAN | D-IV TEKNIK GEODESI | D-IV KELAUTAN | D-IV TEKNIK KELAUTAN | D-IV SOSIAL EKONOMI | D-IV TEKNIK ATAU REKAYASA INFORMATIKA ",
-          "jurusanCount": 25
+          "jurusanCount": 25,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENGELOLAAN KELAUTAN | BALAI PENGELOLAAN KELAUTAN KUPANG"
         },
         {
           "kode": "JF0015903",
@@ -1308,8 +2442,8 @@
           "lokasiCount": 2,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 DESAIN KOMUNIKASI VISUAL | S-1 ILMU KOMUNIKASI | S-1 JURNALISTIK",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PERIKANAN BUDI DAYA | SEKRETARIAT DIREKTORAT JENDERAL PERIKANAN BUDI DAYA"
         },
         {
           "kode": "JF0008017",
@@ -1319,8 +2453,8 @@
           "lokasiCount": 11,
           "gajiMin": 6400000,
           "gajiMax": 6900000,
-          "pendidikanSample": "D-III TEKNOLOGI KOMPUTER | D-III KESEKRETARIATAN | D-III MANAJEMEN | D-III ADMINISTRASI PERKANTORAN | D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III MANAJEMEN SUMBER DA",
-          "jurusanCount": 15
+          "jurusanCount": 15,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO HUKUM | SUBBAGIAN TATA USAHA"
         },
         {
           "kode": "JF0008014",
@@ -1330,8 +2464,8 @@
           "lokasiCount": 8,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "S-1 KEBIJAKAN PUBLIK | S-1 SISTEM INFORMASI | S-1 MANAJEMEN | S-1 ILMU ADMINISTRASI NEGARA | S-1 INFORMATIKA | S-1 MANAJEMEN PUBLIK | S-1 ADMINISTRASI PUBLIK | S-1 ILMU PEMERINTAHA",
-          "jurusanCount": 8
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA KELAUTAN DAN PERIKANAN | POLITEKNIK KELAUTAN DAN "
         },
         {
           "kode": "JF0010507",
@@ -1341,8 +2475,8 @@
           "lokasiCount": 6,
           "gajiMin": 6400000,
           "gajiMax": 6900000,
-          "pendidikanSample": "D-III REKAYASA PERANGKAT LUNAK | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 2
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | INSPEKTORAT JENDERAL | INSPEKTORAT V | SUBBAGIAN TATA USAHA"
         },
         {
           "kode": "JF0014704",
@@ -1352,8 +2486,8 @@
           "lokasiCount": 1,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "D-IV KEARSIPAN | D-IV ADMINISTRASI PERKANTORAN | S-1 SISTEM INFORMASI | S-1 AKUNTANSI | S-1 SASTRA INDONESIA | S-1 ADMINISTRASI PERKANTORAN | S-1 ILMU PERPUSTAKAAN | S-1 KEARSIPAN",
-          "jurusanCount": 8
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO UMUM"
         },
         {
           "kode": "JF0008904",
@@ -1363,8 +2497,8 @@
           "lokasiCount": 1,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK | S-1 ILMU KELAUTAN | S-1 PERENCANAAN WILAYAH DAN KOTA | S-1 TEKNIK GEODESI DAN GEOMATIKA",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO PERENCANAAN"
         },
         {
           "kode": "JF0008014",
@@ -1374,8 +2508,8 @@
           "lokasiCount": 1,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "D-IV PEMERINTAHAN | D-IV INFORMATIKA | D-IV ILMU ADMINISTRASI NEGARA | S-1 KEBIJAKAN PUBLIK | S-1 PEMERINTAHAN | S-1 ILMU ADMINISTRASI PUBLIK | S-1 ILMU ADMINISTRASI NEGARA | S-1 I",
-          "jurusanCount": 10
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PERIKANAN BUDI DAYA | SEKRETARIAT DIREKTORAT JENDERAL PERIKANAN BUDI DAYA"
         },
         {
           "kode": "JF0010504",
@@ -1385,8 +2519,8 @@
           "lokasiCount": 1,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 DESAIN KOMUNIKASI VISUAL | S-1 SISTEM KOMPUTER",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | PUSAT DATA DAN INFORMASI"
         },
         {
           "kode": "JF0014704",
@@ -1396,8 +2530,8 @@
           "lokasiCount": 1,
           "gajiMin": 8000000,
           "gajiMax": 8500000,
-          "pendidikanSample": "D-IV KEARSIPAN | D-IV ADMINISTRASI PERKANTORAN | S-1 SISTEM INFORMASI | S-1 AKUNTANSI | S-1 SASTRA INDONESIA | S-1 ADMINISTRASI PERKANTORAN | S-1 ILMU PERPUSTAKAAN | S-1 KEARSIPAN",
-          "jurusanCount": 8
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO UMUM"
         },
         {
           "kode": "JF0087118",
@@ -1407,8 +2541,166 @@
           "lokasiCount": 1,
           "gajiMin": 6800000,
           "gajiMax": 7300000,
-          "pendidikanSample": "D-III MANAJEMEN | D-III MANAJEMEN KEUANGAN | D-III KEBENDAHARAAN NEGARA | D-III SISTEM INFORMASI AKUNTANSI | D-III MANAJEMEN ADMINISTRASI | D-III MANAJEMEN INFORMATIKA | D-III TEKN",
-          "jurusanCount": 7
+          "jurusanCount": 7,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | SEKRETARIAT JENDERAL | BIRO KEUANGAN DAN BARANG MILIK NEGARA | SUBBAGIAN TATA USAHA"
+        }
+      ],
+      "jabarItJobs": [
+        {
+          "kode": "JF0008017",
+          "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6400000,
+          "gajiMax": 6900000,
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA KELAUTAN DAN PERIKANAN | POLITEKNIK KELAUTAN DAN "
+        }
+      ],
+      "jabarAllJobs": [
+        {
+          "kode": "JF0011704",
+          "jabatan": "Penyuluh Perikanan Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 30,
+          "lokasiCount": 1,
+          "gajiMin": 8000000,
+          "gajiMax": 8500000,
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA KELAUTAN DAN PERIKANAN | BALAI PENYULUHAN KELAUTA"
+        },
+        {
+          "kode": "JF0087434",
+          "jabatan": "Asisten Penyuluh Perikanan Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 15,
+          "lokasiCount": 1,
+          "gajiMin": 6400000,
+          "gajiMax": 6900000,
+          "jurusanCount": 12,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA KELAUTAN DAN PERIKANAN | BALAI PENYULUHAN KELAUTA"
+        },
+        {
+          "kode": "JF0087240",
+          "jabatan": "Analis Pengusahaan Jasa Kelautan Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 13,
+          "lokasiCount": 1,
+          "gajiMin": 8000000,
+          "gajiMax": 8500000,
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENGELOLAAN KELAUTAN | BALAI PRODUKSI GARAM CIREBON"
+        },
+        {
+          "kode": "JF0013703",
+          "jabatan": "Instruktur Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 6,
+          "lokasiCount": 2,
+          "gajiMin": 8000000,
+          "gajiMax": 8500000,
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA KELAUTAN DAN PERIKANAN | BALAI PELATIHAN MASYARAK"
+        },
+        {
+          "kode": "JF0087005",
+          "jabatan": "Pengelola Ekosistem Laut dan Pesisir Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 5,
+          "lokasiCount": 1,
+          "gajiMin": 8000000,
+          "gajiMax": 8500000,
+          "jurusanCount": 15,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENGELOLAAN KELAUTAN | BALAI PRODUKSI GARAM CIREBON"
+        },
+        {
+          "kode": "JF0087132",
+          "jabatan": "Pengelola Produksi Perikanan Tangkap Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 3,
+          "lokasiCount": 1,
+          "gajiMin": 8000000,
+          "gajiMax": 8500000,
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PERIKANAN TANGKAP | PELABUHAN PERIKANAN NUSANTARA PALABUHANRATU"
+        },
+        {
+          "kode": "JF0087022",
+          "jabatan": "Analis Pengelolaan Keuangan APBN Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 2,
+          "gajiMin": 8000000,
+          "gajiMax": 8500000,
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PERIKANAN TANGKAP | PELABUHAN PERIKANAN NUSANTARA PALABUHANRATU | SUBBAGIAN UMUM"
+        },
+        {
+          "kode": "JP4291212",
+          "jabatan": "PENATA KELOLA KELAUTAN DAN PERIKANAN",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 1,
+          "gajiMin": 7600000,
+          "gajiMax": 7800000,
+          "jurusanCount": 1,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA KELAUTAN DAN PERIKANAN | BALAI PELATIHAN APARATUR"
+        },
+        {
+          "kode": "JF0008017",
+          "jabatan": "Pranata Sumber Daya Manusia Aparatur Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 2,
+          "gajiMin": 6400000,
+          "gajiMax": 6900000,
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA KELAUTAN DAN PERIKANAN | POLITEKNIK KELAUTAN DAN "
+        },
+        {
+          "kode": "JF0014709",
+          "jabatan": "Arsiparis Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 6400000,
+          "gajiMax": 6900000,
+          "jurusanCount": 9,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | BADAN PENGENDALIAN DAN PENGAWASAN MUTU HASIL KELAUTAN DAN PERIKANAN | STASIUN PENGENDALIAN DAN PENGAWAS"
+        },
+        {
+          "kode": "JF0008904",
+          "jabatan": "Perencana Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 8000000,
+          "gajiMax": 8500000,
+          "jurusanCount": 4,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PENGELOLAAN KELAUTAN | BALAI PRODUKSI GARAM CIREBON | SUBBAGIAN TATA USAHA"
+        },
+        {
+          "kode": "JF0087223",
+          "jabatan": "Analis Pengembangan Kompetensi ASN Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 8000000,
+          "gajiMax": 8500000,
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | BADAN PENYULUHAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA KELAUTAN DAN PERIKANAN | BALAI PELATIHAN APARATUR"
+        },
+        {
+          "kode": "JF0014903",
+          "jabatan": "Statistisi Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 8000000,
+          "gajiMax": 8500000,
+          "jurusanCount": 3,
+          "lokasiSample": "Kementerian Kelautan dan Perikanan | DIREKTORAT JENDERAL PERIKANAN TANGKAP | PELABUHAN PERIKANAN NUSANTARA PALABUHANRATU"
         }
       ]
     },
@@ -1418,6 +2710,9 @@
       "totalRows": 27,
       "itKuota": 1485,
       "itRows": 10,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 0,
       "avgGajiMin": 8648148,
       "avgGajiMax": 10377778,
@@ -1433,8 +2728,8 @@
           "lokasiCount": 2,
           "gajiMin": 9600000,
           "gajiMax": 11500000,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV SISTEM INFORMATIKA | D-IV TEKNIK KOMPUTER DAN INFORMATIKA | D-IV MANAJEMEN INFORMATIKA | S-1 TEKNIK KOMPUTER DAN INFORMATIKA | D-IV MANAJEMEN INFORMASI | ",
-          "jurusanCount": 17
+          "jurusanCount": 17,
+          "lokasiSample": "Badan Pengawasan Keuangan dan Pembangunan"
         },
         {
           "kode": "JP4291044",
@@ -1444,8 +2739,8 @@
           "lokasiCount": 2,
           "gajiMin": 8300000,
           "gajiMax": 10000000,
-          "pendidikanSample": "D-IV MANAJEMEN KEUANGAN | D-IV AKUNTANSI KEUANGAN | D-IV KOMPUTERISASI AKUNTANSI | D-IV AKUNTANSI KEUANGAN PUBLIK | D-IV AKUNTANSI | D-IV KEUANGAN | D-IV ADMINISTRASI KEUANGAN NEGA",
-          "jurusanCount": 16
+          "jurusanCount": 16,
+          "lokasiSample": "Badan Pengawasan Keuangan dan Pembangunan"
         },
         {
           "kode": "JF0015903",
@@ -1455,8 +2750,8 @@
           "lokasiCount": 1,
           "gajiMin": 9600000,
           "gajiMax": 11500000,
-          "pendidikanSample": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV KOMUNIKASI INFORMASI PUBLIK | D-IV DESAIN KOMUNIKASI VISUAL | D-IV KOMUNIKASI MASSA | D-IV MANAJEMEN INFORMASI KOMUNIKASI | D",
-          "jurusanCount": 25
+          "jurusanCount": 25,
+          "lokasiSample": "Badan Pengawasan Keuangan dan Pembangunan"
         },
         {
           "kode": "JF0015903",
@@ -1466,8 +2761,8 @@
           "lokasiCount": 1,
           "gajiMin": 9600000,
           "gajiMax": 11500000,
-          "pendidikanSample": "D-IV ILMU KOMUNIKASI | D-IV HUBUNGAN MASYARAKAT | D-IV KOMUNIKASI INFORMASI PUBLIK | D-IV DESAIN KOMUNIKASI VISUAL | D-IV KOMUNIKASI MASSA | D-IV MANAJEMEN INFORMASI KOMUNIKASI | D",
-          "jurusanCount": 25
+          "jurusanCount": 25,
+          "lokasiSample": "Badan Pengawasan Keuangan dan Pembangunan"
         },
         {
           "kode": "JP4103067",
@@ -1477,8 +2772,8 @@
           "lokasiCount": 1,
           "gajiMin": 7700000,
           "gajiMax": 9200000,
-          "pendidikanSample": "D-III MANAJEMEN PENDIDIKAN | D-III ADMINISTRASI PENDIDIKAN | D-III MANAJEMEN INFORMASI | D-III TEKNOLOGI INFORMASI | D-III TEKNOLOGI SISTEM INFORMASI | D-III KOMUNIKASI | D-III SIS",
-          "jurusanCount": 9
+          "jurusanCount": 9,
+          "lokasiSample": "Badan Pengawasan Keuangan dan Pembangunan | PUSAT PENDIDIKAN DAN PELATIHAN PENGAWASAN"
         },
         {
           "kode": "JF0014704",
@@ -1488,8 +2783,8 @@
           "lokasiCount": 1,
           "gajiMin": 9600000,
           "gajiMax": 11500000,
-          "pendidikanSample": "D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV KEARSIPAN | D-IV PERPUSTAKAAN DIGITAL | D-IV KEARSIPAN DIGITAL | D-IV SISTEM INFORMASI BISNIS |",
-          "jurusanCount": 14
+          "jurusanCount": 14,
+          "lokasiSample": "Badan Pengawasan Keuangan dan Pembangunan"
         },
         {
           "kode": "JP4291044",
@@ -1499,8 +2794,8 @@
           "lokasiCount": 1,
           "gajiMin": 8300000,
           "gajiMax": 10000000,
-          "pendidikanSample": "D-IV MANAJEMEN KEUANGAN | D-IV AKUNTANSI KEUANGAN | D-IV KOMPUTERISASI AKUNTANSI | D-IV AKUNTANSI KEUANGAN PUBLIK | D-IV AKUNTANSI | D-IV KEUANGAN | D-IV ADMINISTRASI KEUANGAN NEGA",
-          "jurusanCount": 16
+          "jurusanCount": 16,
+          "lokasiSample": "Badan Pengawasan Keuangan dan Pembangunan"
         },
         {
           "kode": "JF0087014",
@@ -1510,10 +2805,12 @@
           "lokasiCount": 1,
           "gajiMin": 9600000,
           "gajiMax": 11500000,
-          "pendidikanSample": "D-IV MANAJEMEN KEUANGAN | D-IV AKUNTANSI KEUANGAN | D-IV KOMPUTERISASI AKUNTANSI | D-IV AKUNTANSI KEUANGAN PUBLIK | D-IV AKUNTANSI | D-IV KEUANGAN | D-IV ADMINISTRASI KEUANGAN NEGA",
-          "jurusanCount": 16
+          "jurusanCount": 16,
+          "lokasiSample": "Badan Pengawasan Keuangan dan Pembangunan | SEKRETARIAT UTAMA | BIRO KEUANGAN"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Kementerian Keuangan",
@@ -1521,6 +2818,9 @@
       "totalRows": 158,
       "itKuota": 203,
       "itRows": 26,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 785,
       "avgGajiMin": 6686086,
       "avgGajiMax": 11061631,
@@ -1536,8 +2836,8 @@
           "lokasiCount": 13,
           "gajiMin": 6765700,
           "gajiMax": 11243200,
-          "pendidikanSample": "S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMASI",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Direktorat Jenderal Bea dan Cukai (DJBC)"
         },
         {
           "kode": "JP4291044",
@@ -1547,8 +2847,8 @@
           "lokasiCount": 7,
           "gajiMin": 6765700,
           "gajiMax": 11243200,
-          "pendidikanSample": "S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMASI",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Direktorat Jenderal Stabilitas dan Pengembangan Sektor Keuangan (DJSPSK)"
         },
         {
           "kode": "JP4103067",
@@ -1558,8 +2858,8 @@
           "lokasiCount": 2,
           "gajiMin": 6096900,
           "gajiMax": 10159275,
-          "pendidikanSample": "D-III SISTEM INFORMASI | D-III KOMPUTER DAN SISTEM INFORMASI | D-III MANAJEMEN INFORMATIKA",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "Direktorat Jenderal Bea dan Cukai (DJBC)"
         },
         {
           "kode": "JP4291044",
@@ -1569,10 +2869,12 @@
           "lokasiCount": 4,
           "gajiMin": 6765700,
           "gajiMax": 11243200,
-          "pendidikanSample": "S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 SISTEM INFORMASI | S-1 ILMU INFORMATIKA | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMASI",
-          "jurusanCount": 7
+          "jurusanCount": 7,
+          "lokasiSample": "Direktorat Jenderal Pajak (DJP)"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Kejaksaan Republik Indonesia",
@@ -1580,6 +2882,9 @@
       "totalRows": 30,
       "itKuota": 780,
       "itRows": 6,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 0,
       "avgGajiMin": 8727700,
       "avgGajiMax": 9313749,
@@ -1595,8 +2900,8 @@
           "lokasiCount": 1,
           "gajiMin": 7078720,
           "gajiMax": 7644006,
-          "pendidikanSample": "D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III TEKNIK INFORMATIKA | D-III TEKNIK KOMPUTER",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kejaksaan Agung Jakarta"
         },
         {
           "kode": "JF0016103",
@@ -1606,8 +2911,8 @@
           "lokasiCount": 1,
           "gajiMin": 8490570,
           "gajiMax": 9097828,
-          "pendidikanSample": "D-IV TEKNIK KOMPUTER | D-IV TEKNIK KOMPUTER DAN JARINGAN | D-IV KEAMANAN SISTEM INFORMASI | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER | D-IV REKAYASA KRIP",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Kejaksaan Agung Jakarta"
         },
         {
           "kode": "JF0010507",
@@ -1617,8 +2922,8 @@
           "lokasiCount": 1,
           "gajiMin": 7078720,
           "gajiMax": 7644006,
-          "pendidikanSample": "D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III TEKNIK INFORMATIKA | D-III TEKNIK KOMPUTER",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kejaksaan Agung Jakarta"
         },
         {
           "kode": "JF0016103",
@@ -1628,8 +2933,8 @@
           "lokasiCount": 1,
           "gajiMin": 8490570,
           "gajiMax": 9097828,
-          "pendidikanSample": "D-IV TEKNIK KOMPUTER | D-IV TEKNIK KOMPUTER DAN JARINGAN | D-IV KEAMANAN SISTEM INFORMASI | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER | D-IV REKAYASA KRIP",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Kejaksaan Agung Jakarta"
         },
         {
           "kode": "JF0010507",
@@ -1639,8 +2944,8 @@
           "lokasiCount": 1,
           "gajiMin": 7078720,
           "gajiMax": 7644006,
-          "pendidikanSample": "D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III TEKNIK INFORMATIKA | D-III TEKNIK KOMPUTER",
-          "jurusanCount": 4
+          "jurusanCount": 4,
+          "lokasiSample": "Kejaksaan Agung Jakarta"
         },
         {
           "kode": "JF0016103",
@@ -1650,10 +2955,12 @@
           "lokasiCount": 1,
           "gajiMin": 8490570,
           "gajiMax": 9097828,
-          "pendidikanSample": "D-IV TEKNIK KOMPUTER | D-IV TEKNIK KOMPUTER DAN JARINGAN | D-IV KEAMANAN SISTEM INFORMASI | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER | D-IV REKAYASA KRIP",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Kejaksaan Agung Jakarta"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Badan Gizi Nasional",
@@ -1661,6 +2968,9 @@
       "totalRows": 552,
       "itKuota": 1245,
       "itRows": 469,
+      "jabarKuota": 107,
+      "jabarItKuota": 107,
+      "jabarRows": 37,
       "smaKuota": 0,
       "avgGajiMin": 6412490,
       "avgGajiMax": 7799948,
@@ -1676,8 +2986,8 @@
           "lokasiCount": 445,
           "gajiMin": 6360320,
           "gajiMax": 7700650,
-          "pendidikanSample": "D-IV AKUNTANSI | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | S-1 ILMU EKONOMI | S-1 EKONOMI | S-1 MANAJEMEN | S-1 HUKUM | S-1 EKONOMI PEMBANGUNAN | S-1 TEKNOLOG",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Badan Gizi Nasional | KPPG Kelas II Penajam Paser Utara | Subbagian Tata Usaha KPPG Kelas II Penajam Paser Utara"
         },
         {
           "kode": "JF0010504",
@@ -1687,8 +2997,8 @@
           "lokasiCount": 3,
           "gajiMin": 6903680,
           "gajiMax": 8734850,
-          "pendidikanSample": "D-IV TEKNIK KOMPUTER | D-IV TEKNOLOGI INFORMASI | D-IV INFORMATIKA | D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK | S-1 SISTEM INFORMASI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTER | S-1 ",
-          "jurusanCount": 9
+          "jurusanCount": 9,
+          "lokasiSample": "Badan Gizi Nasional | Pusat Data dan Sistem Informasi"
         },
         {
           "kode": "JP4291044",
@@ -1698,8 +3008,8 @@
           "lokasiCount": 8,
           "gajiMin": 6360320,
           "gajiMax": 7700650,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 ADMINISTRASI NEGARA | S-1 AKUNTANSI | S-1 MANAJEMEN | S-1 HUKUM | S-1 STATISTIKA | S-1 INFORMATIKA | S-1 ADMINISTRASI PUBLIK | S-1 ILMU PEMERINTAHAN | S-",
-          "jurusanCount": 10
+          "jurusanCount": 10,
+          "lokasiSample": "Badan Gizi Nasional | Deputi Bidang Sistem dan Tata Kelola  | Sekretariat Deputi Bidang Sistem dan Tata Kelola"
         },
         {
           "kode": "JF0042001",
@@ -1709,8 +3019,8 @@
           "lokasiCount": 2,
           "gajiMin": 6903680,
           "gajiMax": 8734850,
-          "pendidikanSample": "D-IV GIZI DAN DIETETIKA | S-1 SISTEM INFORMASI | S-1 PERENCANAAN WILAYAH | S-1 ADMINISTRASI NEGARA | S-1 GIZI | S-1 KESEHATAN MASYARAKAT | S-1 STATISTIKA | S-1 EKONOMI PEMBANGUNAN ",
-          "jurusanCount": 12
+          "jurusanCount": 12,
+          "lokasiSample": "Badan Gizi Nasional | Deputi Bidang Sistem dan Tata Kelola  | Direktorat Sistem Pemenuhan Gizi"
         },
         {
           "kode": "JP4291044",
@@ -1720,8 +3030,8 @@
           "lokasiCount": 6,
           "gajiMin": 6360320,
           "gajiMax": 7700650,
-          "pendidikanSample": "D-IV PENGELOLAAN ARSIP DAN REKAMAN INFORMASI | D-IV MANAJEMEN REKOD DAN ARSIP | D-IV AKUNTANSI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ADMINISTRASI NEGARA | S-1 TEKN",
-          "jurusanCount": 22
+          "jurusanCount": 22,
+          "lokasiSample": "Badan Gizi Nasional | KPPG Kelas I Papua Pegunungan | Bagian Umum dan Ketatausahaan"
         },
         {
           "kode": "JF0008014",
@@ -1731,8 +3041,8 @@
           "lokasiCount": 1,
           "gajiMin": 6903680,
           "gajiMax": 8734850,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 ADMINISTRASI NEGARA | S-1 MANAJEMEN | S-1 MANAJEMEN SUMBER DAYA MANUSIA | S-1 ADMINISTRASI PUBLIK",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Badan Gizi Nasional | Pusat Data dan Sistem Informasi | Subbagian Tata Usaha Pusat Data dan Sistem Informasi"
         },
         {
           "kode": "JF0022131",
@@ -1742,8 +3052,8 @@
           "lokasiCount": 1,
           "gajiMin": 6903680,
           "gajiMax": 8734850,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMASI | S-1 INFORMATIKA",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Badan Gizi Nasional | Pusat Data dan Sistem Informasi"
         },
         {
           "kode": "JF0042001",
@@ -1753,8 +3063,8 @@
           "lokasiCount": 2,
           "gajiMin": 6903680,
           "gajiMax": 8734850,
-          "pendidikanSample": "D-IV GIZI DAN DIETETIKA | S-1 SISTEM INFORMASI | S-1 ADMINISTRASI NEGARA | S-1 ILMU EKONOMI | S-1 GIZI | S-1 MANAJEMEN | S-1 TEKNIK LINGKUNGAN | S-1 HUKUM | S-1 KESEHATAN MASYARAKA",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Badan Gizi Nasional | Deputi Bidang Sistem dan Tata Kelola  | Direktorat Manajemen Risiko Pemenuhan Gizi"
         },
         {
           "kode": "JF0016103",
@@ -1764,8 +3074,34 @@
           "lokasiCount": 1,
           "gajiMin": 6903680,
           "gajiMax": 8734850,
-          "pendidikanSample": "D-IV TEKNIK KOMPUTER | D-IV TEKNOLOGI INFORMASI | D-IV INFORMATIKA | D-IV KEAMANAN SISTEM INFORMASI | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMASI | S-1 TEKNIK",
-          "jurusanCount": 10
+          "jurusanCount": 10,
+          "lokasiSample": "Badan Gizi Nasional | Pusat Data dan Sistem Informasi"
+        }
+      ],
+      "jabarItJobs": [
+        {
+          "kode": "JP4291044",
+          "jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+          "jenisFormasi": "UMUM",
+          "kuota": 107,
+          "lokasiCount": 37,
+          "gajiMin": 6360320,
+          "gajiMax": 7700650,
+          "jurusanCount": 13,
+          "lokasiSample": "Badan Gizi Nasional | KPPG Kelas II Cianjur 1 | Subbagian Tata Usaha KPPG Kelas II Cianjur 1"
+        }
+      ],
+      "jabarAllJobs": [
+        {
+          "kode": "JP4291044",
+          "jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+          "jenisFormasi": "UMUM",
+          "kuota": 107,
+          "lokasiCount": 37,
+          "gajiMin": 6360320,
+          "gajiMax": 7700650,
+          "jurusanCount": 13,
+          "lokasiSample": "Badan Gizi Nasional | KPPG Kelas II Cianjur 1 | Subbagian Tata Usaha KPPG Kelas II Cianjur 1"
         }
       ]
     },
@@ -1775,6 +3111,9 @@
       "totalRows": 53,
       "itKuota": 682,
       "itRows": 23,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 180,
       "avgGajiMin": 7187262,
       "avgGajiMax": 8945836,
@@ -1790,8 +3129,8 @@
           "lokasiCount": 2,
           "gajiMin": 5996300,
           "gajiMax": 7468600,
-          "pendidikanSample": "D-III ADMINISTRASI PEMERINTAHAN | D-III MANAJEMEN TEKNIK INFORMATIKA | D-III MANAJEMEN SISTEM INFORMASI | D-III ADMINISTRASI PEMBANGUNAN | D-III AKUNTANSI | D-III MANAJEMEN BISNIS ",
-          "jurusanCount": 21
+          "jurusanCount": 21,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0010504",
@@ -1801,8 +3140,8 @@
           "lokasiCount": 2,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV ILMU INFORMATIKA | D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ILMU INF",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0087365",
@@ -1812,8 +3151,8 @@
           "lokasiCount": 2,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "S-1 ILMU INFORMATIKA | S-1 MUSIK | S-1 EKONOMI | S-1 SASTRA INGGRIS | S-1 MANAJEMEN | S-1 SAINS KOMUNIKASI | S-1 FARMASI | S-1 KIMIA | S-1 TEKNIK MESIN | S-1 SENI MURNI | S-1 DESAI",
-          "jurusanCount": 20
+          "jurusanCount": 20,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0087493",
@@ -1823,8 +3162,8 @@
           "lokasiCount": 2,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV ILMU INFORMATIKA | D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ILMU INF",
-          "jurusanCount": 12
+          "jurusanCount": 12,
+          "lokasiSample": "Kementerian Hukum - Kantor Wilayah"
         },
         {
           "kode": "JF0012203",
@@ -1834,8 +3173,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "S-1 PETERNAKAN | S-1 TEKNIK BIOMEDIS | S-1 TEKNIK ENERGI TERBARUKAN | S-1 TEKNIK DIRGANTARA | S-1 FARMASI | S-1 TEKNOLOGI PERTANIAN | S-1 TEKNIK PERTANIAN | S-1 PERIKANAN | S-1 BIO",
-          "jurusanCount": 30
+          "jurusanCount": 30,
+          "lokasiSample": "Kementerian Hukum | Direktorat Jenderal Kekayaan Intelektual | Direktorat Paten, Desain Tata Letak Sirkuit Terpadu, dan Rahasia Dagang"
         },
         {
           "kode": "JF0010904",
@@ -1845,8 +3184,8 @@
           "lokasiCount": 1,
           "gajiMin": 7498750,
           "gajiMax": 9363950,
-          "pendidikanSample": "S-2 ILMU INFORMATIKA | S-2 ILMU MANAJEMEN | S-2 TEKNOLOGI INFORMASI | S-2 PSIKOLOGI | S-2 ILMU KOMPUTER | S-2 ILMU POLITIK | S-2 HUKUM | S-2 SISTEM INFORMASI | S-2 SISTEM INFORMASI",
-          "jurusanCount": 11
+          "jurusanCount": 11,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0010504",
@@ -1856,8 +3195,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV ILMU INFORMATIKA | D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ILMU INF",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0010504",
@@ -1867,8 +3206,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV ILMU INFORMATIKA | D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ILMU INF",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0087365",
@@ -1878,8 +3217,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "S-1 ILMU INFORMATIKA | S-1 MUSIK | S-1 EKONOMI | S-1 SASTRA INGGRIS | S-1 MANAJEMEN | S-1 SAINS KOMUNIKASI | S-1 FARMASI | S-1 KIMIA | S-1 TEKNIK MESIN | S-1 SENI MURNI | S-1 DESAI",
-          "jurusanCount": 20
+          "jurusanCount": 20,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JP4103067",
@@ -1889,8 +3228,8 @@
           "lokasiCount": 1,
           "gajiMin": 5996300,
           "gajiMax": 7468600,
-          "pendidikanSample": "D-III ADMINISTRASI PEMERINTAHAN | D-III MANAJEMEN TEKNIK INFORMATIKA | D-III MANAJEMEN SISTEM INFORMASI | D-III ADMINISTRASI PEMBANGUNAN | D-III AKUNTANSI | D-III MANAJEMEN BISNIS ",
-          "jurusanCount": 21
+          "jurusanCount": 21,
+          "lokasiSample": "Kementerian Hukum - Kantor Wilayah"
         },
         {
           "kode": "JF0087365",
@@ -1900,8 +3239,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "S-1 ILMU INFORMATIKA | S-1 MUSIK | S-1 EKONOMI | S-1 SASTRA INGGRIS | S-1 MANAJEMEN | S-1 SAINS KOMUNIKASI | S-1 FARMASI | S-1 KIMIA | S-1 TEKNIK MESIN | S-1 SENI MURNI | S-1 DESAI",
-          "jurusanCount": 20
+          "jurusanCount": 20,
+          "lokasiSample": "Kementerian Hukum - Kantor Wilayah"
         },
         {
           "kode": "JF0087365",
@@ -1911,8 +3250,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "S-1 ILMU INFORMATIKA | S-1 MUSIK | S-1 EKONOMI | S-1 SASTRA INGGRIS | S-1 MANAJEMEN | S-1 SAINS KOMUNIKASI | S-1 FARMASI | S-1 KIMIA | S-1 TEKNIK MESIN | S-1 SENI MURNI | S-1 DESAI",
-          "jurusanCount": 20
+          "jurusanCount": 20,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0087493",
@@ -1922,8 +3261,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV ILMU INFORMATIKA | D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ILMU INF",
-          "jurusanCount": 12
+          "jurusanCount": 12,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0010504",
@@ -1933,8 +3272,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV ILMU INFORMATIKA | D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ILMU INF",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Kementerian Hukum - Kantor Wilayah"
         },
         {
           "kode": "JF0087493",
@@ -1944,8 +3283,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV ILMU INFORMATIKA | D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ILMU INF",
-          "jurusanCount": 12
+          "jurusanCount": 12,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0087493",
@@ -1955,8 +3294,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "D-IV ILMU KOMPUTER | D-IV TEKNIK KOMPUTER | D-IV ILMU INFORMATIKA | D-IV TEKNOLOGI INFORMASI | D-IV SISTEM INFORMASI | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORMASI | S-1 ILMU INF",
-          "jurusanCount": 12
+          "jurusanCount": 12,
+          "lokasiSample": "Kementerian Hukum - Kantor Wilayah"
         },
         {
           "kode": "JF0010904",
@@ -1966,8 +3305,8 @@
           "lokasiCount": 1,
           "gajiMin": 7498750,
           "gajiMax": 9363950,
-          "pendidikanSample": "S-2 ILMU INFORMATIKA | S-2 ILMU MANAJEMEN | S-2 TEKNOLOGI INFORMASI | S-2 PSIKOLOGI | S-2 ILMU KOMPUTER | S-2 ILMU POLITIK | S-2 HUKUM | S-2 SISTEM INFORMASI | S-2 SISTEM INFORMASI",
-          "jurusanCount": 11
+          "jurusanCount": 11,
+          "lokasiSample": "Kementerian Hukum - Unit Utama"
         },
         {
           "kode": "JF0012203",
@@ -1977,8 +3316,8 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "S-1 PETERNAKAN | S-1 TEKNIK BIOMEDIS | S-1 TEKNIK ENERGI TERBARUKAN | S-1 TEKNIK DIRGANTARA | S-1 FARMASI | S-1 TEKNOLOGI PERTANIAN | S-1 TEKNIK PERTANIAN | S-1 PERIKANAN | S-1 BIO",
-          "jurusanCount": 30
+          "jurusanCount": 30,
+          "lokasiSample": "Kementerian Hukum | Direktorat Jenderal Kekayaan Intelektual | Direktorat Paten, Desain Tata Letak Sirkuit Terpadu, dan Rahasia Dagang"
         },
         {
           "kode": "JF0012203",
@@ -1988,10 +3327,12 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "S-1 PETERNAKAN | S-1 TEKNIK BIOMEDIS | S-1 TEKNIK ENERGI TERBARUKAN | S-1 TEKNIK DIRGANTARA | S-1 FARMASI | S-1 TEKNOLOGI PERTANIAN | S-1 TEKNIK PERTANIAN | S-1 PERIKANAN | S-1 BIO",
-          "jurusanCount": 30
+          "jurusanCount": 30,
+          "lokasiSample": "Kementerian Hukum | Direktorat Jenderal Kekayaan Intelektual | Direktorat Paten, Desain Tata Letak Sirkuit Terpadu, dan Rahasia Dagang"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional",
@@ -1999,6 +3340,9 @@
       "totalRows": 173,
       "itKuota": 977,
       "itRows": 103,
+      "jabarKuota": 5,
+      "jabarItKuota": 1,
+      "jabarRows": 5,
       "smaKuota": 0,
       "avgGajiMin": 2716635,
       "avgGajiMax": 8402125,
@@ -2014,8 +3358,8 @@
           "lokasiCount": 21,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "pendidikanSample": "D-III ILMU KEBIDANAN | D-III ILMU ADMINISTRASI NEGARA | D-III ILMU EKONOMI | D-III KOMUNIKASI MASSA | D-III PENDIDIKAN AGAMA | D-III ANTROPOLOGI | D-III KOMUNIKASI PEMBANGUNAN | D-",
-          "jurusanCount": 64
+          "jurusanCount": 64,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua"
         },
         {
           "kode": "JF0004817",
@@ -2025,8 +3369,8 @@
           "lokasiCount": 21,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "pendidikanSample": "D-IV ILMU EKONOMI | D-IV ILMU AKUNTANSI | D-IV KEBIJAKAN PUBLIK | D-IV ILMU HUKUM | D-IV ILMU PEMERINTAHAN | D-IV ILMU AGAMA | D-IV ILMU KOMUNIKASI | D-IV SOSIATRI | D-IV ILMU MANA",
-          "jurusanCount": 128
+          "jurusanCount": 128,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Aceh"
         },
         {
           "kode": "JF0004817",
@@ -2036,8 +3380,8 @@
           "lokasiCount": 16,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "pendidikanSample": "D-IV ILMU EKONOMI | D-IV ILMU AKUNTANSI | D-IV KEBIJAKAN PUBLIK | D-IV ILMU HUKUM | D-IV ILMU PEMERINTAHAN | D-IV ILMU AGAMA | D-IV ILMU KOMUNIKASI | D-IV SOSIATRI | D-IV ILMU MANA",
-          "jurusanCount": 128
+          "jurusanCount": 128,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Timur"
         },
         {
           "kode": "JP4291350",
@@ -2047,8 +3391,8 @@
           "lokasiCount": 22,
           "gajiMin": 2785700,
           "gajiMax": 8345248,
-          "pendidikanSample": "D-IV TEKNOLOGI REKAYASA KOMPUTER | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 SISTEM INFORMASI | S-1 ILMU INFORMATIKA | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER | S-1 REKAYASA SI",
-          "jurusanCount": 10
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Gorontalo"
         },
         {
           "kode": "JF0010507",
@@ -2058,8 +3402,8 @@
           "lokasiCount": 6,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "pendidikanSample": "D-III REKAYASA PERANGKAT LUNAK APLIKASI | D-III TEKNOLOGI INFORMASI | D-III SISTEM INFORMASI | D-III MANAJEMEN INFORMATIKA | D-III SISTEM INFORMASI GEOGRAFIS | D-III TEKNIK INFORMA",
-          "jurusanCount": 8
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Sulawesi Se"
         },
         {
           "kode": "JF0004817",
@@ -2069,8 +3413,8 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "pendidikanSample": "D-IV ILMU EKONOMI | D-IV ILMU AKUNTANSI | D-IV KEBIJAKAN PUBLIK | D-IV ILMU HUKUM | D-IV ILMU PEMERINTAHAN | D-IV ILMU AGAMA | D-IV ILMU KOMUNIKASI | D-IV SOSIATRI | D-IV ILMU MANA",
-          "jurusanCount": 128
+          "jurusanCount": 128,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua Barat"
         },
         {
           "kode": "JF0087419",
@@ -2080,8 +3424,8 @@
           "lokasiCount": 3,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "pendidikanSample": "D-III ILMU KEBIDANAN | D-III ILMU ADMINISTRASI NEGARA | D-III ILMU EKONOMI | D-III KOMUNIKASI MASSA | D-III PENDIDIKAN AGAMA | D-III ANTROPOLOGI | D-III KOMUNIKASI PEMBANGUNAN | D-",
-          "jurusanCount": 64
+          "jurusanCount": 64,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Tengah"
         },
         {
           "kode": "JF0008017",
@@ -2091,8 +3435,8 @@
           "lokasiCount": 5,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "pendidikanSample": "D-III KESEKRETARIATAN | D-III MANAJEMEN | D-III ADMINISTRASI PERKANTORAN | D-III MANAJEMEN SUMBER DAYA MANUSIA | D-III ADMINISTRASI NEGARA | D-III ADMINISTRASI PUBLIK | D-III MANAJ",
-          "jurusanCount": 10
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Timur "
         },
         {
           "kode": "JF0087419",
@@ -2102,8 +3446,8 @@
           "lokasiCount": 2,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "pendidikanSample": "D-III ILMU KEBIDANAN | D-III ILMU ADMINISTRASI NEGARA | D-III ILMU EKONOMI | D-III KOMUNIKASI MASSA | D-III PENDIDIKAN AGAMA | D-III ANTROPOLOGI | D-III KOMUNIKASI PEMBANGUNAN | D-",
-          "jurusanCount": 64
+          "jurusanCount": 64,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua"
         },
         {
           "kode": "JF0010704",
@@ -2113,8 +3457,8 @@
           "lokasiCount": 1,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "pendidikanSample": "D-IV AKUNTANSI | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | D-IV AKUNTANSI SEKTOR PUBLIK",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Inspektorat Utama | Inspektorat Wilay"
         },
         {
           "kode": "JP4291350",
@@ -2124,8 +3468,8 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 8345248,
-          "pendidikanSample": "D-IV TEKNOLOGI REKAYASA KOMPUTER | S-1 SISTEM DAN TEKNOLOGI INFORMASI | S-1 SISTEM INFORMASI | S-1 ILMU INFORMATIKA | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER | S-1 REKAYASA SI",
-          "jurusanCount": 10
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Timur"
         },
         {
           "kode": "JF0010504",
@@ -2135,8 +3479,8 @@
           "lokasiCount": 1,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "pendidikanSample": "D-IV TEKNIK KOMPUTER | D-IV TEKNOLOGI REKAYASA MULTIMEDIA | D-IV SISTEM INFORMASI | D-IV KEAMANAN SISTEM INFORMASI | D-IV TEKNOLOGI REKAYASA KOMPUTER GRAFIS | D-IV TEKNOLOGI REKAYA",
-          "jurusanCount": 24
+          "jurusanCount": 24,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Banten"
         },
         {
           "kode": "JF0010704",
@@ -2146,8 +3490,67 @@
           "lokasiCount": 1,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "pendidikanSample": "D-IV AKUNTANSI | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 AKUNTANSI | D-IV AKUNTANSI SEKTOR PUBLIK",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Inspektorat Utama | Inspektorat Wilay"
+        }
+      ],
+      "jabarItJobs": [
+        {
+          "kode": "JP4291350",
+          "jabatan": "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 8345248,
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Barat"
+        }
+      ],
+      "jabarAllJobs": [
+        {
+          "kode": "JF0010904",
+          "jabatan": "Widyaiswara Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 2,
+          "lokasiCount": 2,
+          "gajiMin": 2903600,
+          "gajiMax": 9158934,
+          "jurusanCount": 13,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Pusat Pengembangan Sumber Daya Manusi"
+        },
+        {
+          "kode": "JP4291216",
+          "jabatan": "PENATA KELOLA PEMERINTAHAN",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 8345248,
+          "jurusanCount": 2,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Barat"
+        },
+        {
+          "kode": "JP4291044",
+          "jabatan": "PENELAAH TEKNIS KEBIJAKAN",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 8345328,
+          "jurusanCount": 7,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Barat"
+        },
+        {
+          "kode": "JP4291350",
+          "jabatan": "PENATA KELOLA SISTEM DAN TEKNOLOGI INFORMASI",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 2785700,
+          "gajiMax": 8345248,
+          "jurusanCount": 10,
+          "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Barat"
         }
       ]
     },
@@ -2157,6 +3560,9 @@
       "totalRows": 16,
       "itKuota": 6,
       "itRows": 1,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 267,
       "avgGajiMin": 7113697,
       "avgGajiMax": 8864230,
@@ -2172,10 +3578,12 @@
           "lokasiCount": 1,
           "gajiMin": 7380850,
           "gajiMax": 9170350,
-          "pendidikanSample": "D-IV MANAJEMEN INFORMATIKA | S-1 SISTEM INFORMASI | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTER | S-1 SISTEM KOMPUTER | S-1 TEKNOLOGI INFORMASI | S-1 INFORMATI",
-          "jurusanCount": 8
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Hak Asasi Manusia"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Kementerian Koperasi",
@@ -2183,6 +3591,9 @@
       "totalRows": 274,
       "itKuota": 228,
       "itRows": 152,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 0,
       "avgGajiMin": 5611162,
       "avgGajiMax": 7177279,
@@ -2198,8 +3609,8 @@
           "lokasiCount": 28,
           "gajiMin": 4977040,
           "gajiMax": 6346300,
-          "pendidikanSample": "D-III TEKNOLOGI KOMPUTER | D-III BAHASA INGGRIS | D-III TEKNOLOGI INFORMASI | D-III PERPUSTAKAAN | D-III ADMINISTRASI NEGARA | D-III ADMINISTRASI PUBLIK",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pengembangan Produksi"
         },
         {
           "kode": "JP4103067",
@@ -2209,8 +3620,8 @@
           "lokasiCount": 36,
           "gajiMin": 4977040,
           "gajiMax": 6176300,
-          "pendidikanSample": "D-III AKUNTANSI | D-III MATEMATIKA | D-III STATISTIKA | D-III SISTEM INFORMASI | D-III MANAJEMEN INFORMATIKA | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hukum dan Kerja Sama | Bagian Perundang-undangan dan Kerja Sama"
         },
         {
           "kode": "JP4291044",
@@ -2220,8 +3631,8 @@
           "lokasiCount": 25,
           "gajiMin": 5546320,
           "gajiMax": 6886650,
-          "pendidikanSample": "S-1 TEKNIK INFORMATIKA | S-1 EKONOMI | S-1 MANAJEMEN | S-1 PENDIDIKAN EKONOMI | S-1 EKONOMI PEMBANGUNAN",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Asisten Deputi Rantai Pasok | Bidang Perencanaan dan Pen"
         },
         {
           "kode": "JF0010504",
@@ -2231,8 +3642,8 @@
           "lokasiCount": 16,
           "gajiMin": 6089680,
           "gajiMax": 7920850,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 ILMU INFORMATIKA | S-1 REKAYASA PERANGKAT LUNAK | S-1 TEKNIK INFORMATIKA | S-1 ILMU KOMPUTER",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi"
         },
         {
           "kode": "JF0087303",
@@ -2242,8 +3653,8 @@
           "lokasiCount": 8,
           "gajiMin": 6089680,
           "gajiMax": 7920850,
-          "pendidikanSample": "D-IV AKUNTANSI PERPAJAKAN | S-1 MANAJEMEN AGRIBISNIS | S-1 EKONOMI KOPERASI | S-1 AKUNTANSI | S-1 ILMU EKONOMI | S-1 EKONOMI | S-1 PETERNAKAN | S-1 MANAJEMEN | S-1 AGRIBISNIS | S-1",
-          "jurusanCount": 12
+          "jurusanCount": 12,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Kemitraan"
         },
         {
           "kode": "JF0010507",
@@ -2253,8 +3664,8 @@
           "lokasiCount": 13,
           "gajiMin": 4977040,
           "gajiMax": 6356300,
-          "pendidikanSample": "D-III TEKNOLOGI INFORMASI | D-III ILMU KOMPUTER | D-III SISTEM INFORMASI | D-III KOMPUTERISASI AKUNTANSI | D-III MANAJEMEN INFORMATIKA | D-III TEKNIK INFORMATIKA | D-III TEKNIK KOM",
-          "jurusanCount": 7
+          "jurusanCount": 7,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi"
         },
         {
           "kode": "JF0087118",
@@ -2264,8 +3675,8 @@
           "lokasiCount": 5,
           "gajiMin": 4977040,
           "gajiMax": 6356300,
-          "pendidikanSample": "D-III TEKNIK EKONOMI KONSTRUKSI | D-III TEKNOLOGI KOMPUTER | D-III AKUNTANSI | D-III MANAJEMEN | D-III SISTEM INFORMASI AKUNTANSI | D-III ADMINISTRASI PUBLIK",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi"
         },
         {
           "kode": "JF0008014",
@@ -2275,8 +3686,8 @@
           "lokasiCount": 4,
           "gajiMin": 6089680,
           "gajiMax": 7920850,
-          "pendidikanSample": "S-1 ADMINISTRASI NEGARA | S-1 PSIKOLOGI | S-1 MANAJEMEN INFORMATIKA | S-1 MANAJEMEN SUMBER DAYA MANUSIA | S-1 EKONOMI PEMBANGUNAN | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | S-1 MANAJEM",
-          "jurusanCount": 8
+          "jurusanCount": 8,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi"
         },
         {
           "kode": "JP4291044",
@@ -2286,8 +3697,8 @@
           "lokasiCount": 5,
           "gajiMin": 5546320,
           "gajiMax": 6886650,
-          "pendidikanSample": "S-1 TEKNIK INFORMATIKA | S-1 EKONOMI | S-1 MANAJEMEN | S-1 PENDIDIKAN EKONOMI | S-1 EKONOMI PEMBANGUNAN",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Asisten Deputi Pengawasan Penataan Usaha | Bidang Perencanaan dan Pengembangan Pe"
         },
         {
           "kode": "JF0014709",
@@ -2297,8 +3708,8 @@
           "lokasiCount": 4,
           "gajiMin": 4977040,
           "gajiMax": 6346300,
-          "pendidikanSample": "D-III TEKNOLOGI KOMPUTER | D-III BAHASA INGGRIS | D-III TEKNOLOGI INFORMASI | D-III PERPUSTAKAAN | D-III ADMINISTRASI NEGARA | D-III ADMINISTRASI PUBLIK",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengembangan Talenta dan Daya Saing Koperasi | Sekretariat Deputi Bidang Pengembangan Talenta dan Daya "
         },
         {
           "kode": "JP4103067",
@@ -2308,8 +3719,8 @@
           "lokasiCount": 3,
           "gajiMin": 4977040,
           "gajiMax": 6176300,
-          "pendidikanSample": "D-III AKUNTANSI | D-III MATEMATIKA | D-III STATISTIKA | D-III SISTEM INFORMASI | D-III MANAJEMEN INFORMATIKA | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Sekretariat Deputi Bidang Kelembagaan dan Digitalisasi Koperasi"
         },
         {
           "kode": "JF0015903",
@@ -2319,8 +3730,8 @@
           "lokasiCount": 1,
           "gajiMin": 6089680,
           "gajiMax": 7920850,
-          "pendidikanSample": "D-IV DESAIN GRAFIS | D-IV HUBUNGAN MASYARAKAT | D-IV DESAIN KOMUNIKASI VISUAL | D-IV TELEKOMUNIKASI | D-IV MANAJEMEN INFORMASI DAN KOMUNIKASI | S-1 SISTEM DAN TEKNOLOGI INFORMASI |",
-          "jurusanCount": 30
+          "jurusanCount": 30,
+          "lokasiSample": "Kementerian Koperasi | Sekretariat Kementerian | Biro Hubungan Masyarakat, Tata Usaha, dan Teknologi Informasi"
         },
         {
           "kode": "JF0008014",
@@ -2330,8 +3741,8 @@
           "lokasiCount": 1,
           "gajiMin": 6089680,
           "gajiMax": 7920850,
-          "pendidikanSample": "S-1 ADMINISTRASI NEGARA | S-1 PSIKOLOGI | S-1 MANAJEMEN INFORMATIKA | S-1 MANAJEMEN SUMBER DAYA MANUSIA | S-1 MANAJEMEN DAN KEBIJAKAN PUBLIK | S-1 MANAJEMEN PEMERINTAHAN | D-IV MAN",
-          "jurusanCount": 7
+          "jurusanCount": 7,
+          "lokasiSample": "Kementerian Koperasi | Sekretariat Kementerian | Biro Sumber Daya Manusia dan Organisasi;"
         },
         {
           "kode": "JF0010504",
@@ -2341,8 +3752,8 @@
           "lokasiCount": 1,
           "gajiMin": 6089680,
           "gajiMax": 7920850,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 ILMU INFORMATIKA | S-1 REKAYASA PERANGKAT LUNAK | S-1 TEKNIK INFORMATIKA | S-1 ILMU KOMPUTER",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengawasan Koperasi | Sekretariat Deputi Bidang Pengawasan Koperasi"
         },
         {
           "kode": "JF0087303",
@@ -2352,8 +3763,8 @@
           "lokasiCount": 1,
           "gajiMin": 6089680,
           "gajiMax": 7920850,
-          "pendidikanSample": "D-IV AKUNTANSI PERPAJAKAN | S-1 MANAJEMEN AGRIBISNIS | S-1 EKONOMI KOPERASI | S-1 AKUNTANSI | S-1 ILMU EKONOMI | S-1 EKONOMI | S-1 PETERNAKAN | S-1 MANAJEMEN | S-1 AGRIBISNIS | S-1",
-          "jurusanCount": 12
+          "jurusanCount": 12,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Pengembangan Usaha Koperasi | Asisten Deputi Pemetaan Potensi Usaha"
         },
         {
           "kode": "JF0010504",
@@ -2363,10 +3774,12 @@
           "lokasiCount": 1,
           "gajiMin": 6089680,
           "gajiMax": 7920850,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 ILMU INFORMATIKA | S-1 REKAYASA PERANGKAT LUNAK | S-1 TEKNIK INFORMATIKA | S-1 ILMU KOMPUTER",
-          "jurusanCount": 5
+          "jurusanCount": 5,
+          "lokasiSample": "Kementerian Koperasi | Deputi Bidang Kelembagaan dan Digitalisasi Koperasi | Asisten Deputi Digitalisasi"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Badan Pemeriksa Keuangan",
@@ -2374,6 +3787,9 @@
       "totalRows": 51,
       "itKuota": 40,
       "itRows": 4,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 0,
       "avgGajiMin": 16588235,
       "avgGajiMax": 17582353,
@@ -2389,8 +3805,8 @@
           "lokasiCount": 2,
           "gajiMin": 18000000,
           "gajiMax": 19000000,
-          "pendidikanSample": "S-1 SISTEM INFORMASI",
-          "jurusanCount": 1
+          "jurusanCount": 1,
+          "lokasiSample": "Regional Jawa"
         },
         {
           "kode": "JF0010504",
@@ -2400,10 +3816,12 @@
           "lokasiCount": 2,
           "gajiMin": 17000000,
           "gajiMax": 18000000,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 TEKNIK KOMPUTER",
-          "jurusanCount": 2
+          "jurusanCount": 2,
+          "lokasiSample": "Regional Sulawesi, Maluku, Papua, Bali, dan Nusa Tenggara"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Kepolisian Negara",
@@ -2411,6 +3829,9 @@
       "totalRows": 633,
       "itKuota": 300,
       "itRows": 248,
+      "jabarKuota": 12,
+      "jabarItKuota": 7,
+      "jabarRows": 12,
       "smaKuota": 0,
       "avgGajiMin": 5503165,
       "avgGajiMax": 7500000,
@@ -2426,8 +3847,8 @@
           "lokasiCount": 171,
           "gajiMin": 5500000,
           "gajiMax": 7500000,
-          "pendidikanSample": "D-III KOMPUTER | D-III ILMU KOMPUTER | D-III SISTEM INFORMASI | D-III MANAJEMEN INFORMATIKA | D-III TEKNIK INFORMATIKA | D-III TEKNIK KOMPUTER",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA BARAT | BIDHUMAS POLDA PAPUA BARAT"
         },
         {
           "kode": "JF0010504",
@@ -2437,8 +3858,8 @@
           "lokasiCount": 60,
           "gajiMin": 5500000,
           "gajiMax": 7500000,
-          "pendidikanSample": "D-IV TEKNIK KOMPUTER | D-IV REKAYASA PERANGKAT LUNAK | D-IV SISTEM INFORMASI | D-IV KOMPUTER | D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK | D-IV TEKNIK INFORMATIKA | S-1 SISTEM INFORM",
-          "jurusanCount": 14
+          "jurusanCount": 14,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA TENGAH | BIDTIK POLDA PAPUA TENGAH"
         },
         {
           "kode": "JF0010507",
@@ -2448,8 +3869,8 @@
           "lokasiCount": 9,
           "gajiMin": 5500000,
           "gajiMax": 7500000,
-          "pendidikanSample": "D-III KOMPUTER | D-III ILMU KOMPUTER | D-III SISTEM INFORMASI | D-III MANAJEMEN INFORMATIKA | D-III TEKNIK INFORMATIKA | D-III TEKNIK KOMPUTER",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | KORBRIMOB POLRI"
         },
         {
           "kode": "JF0010507",
@@ -2459,8 +3880,8 @@
           "lokasiCount": 4,
           "gajiMin": 5500000,
           "gajiMax": 7500000,
-          "pendidikanSample": "D-III KOMPUTER | D-III ILMU KOMPUTER | D-III SISTEM INFORMASI | D-III MANAJEMEN INFORMATIKA | D-III TEKNIK INFORMATIKA | D-III TEKNIK KOMPUTER",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA | BIDTIK POLDA PAPUA"
         },
         {
           "kode": "JF0000908",
@@ -2470,8 +3891,8 @@
           "lokasiCount": 1,
           "gajiMin": 5500000,
           "gajiMax": 7500000,
-          "pendidikanSample": "S-2 PENDIDIKAN TEKNOLOGI INFORMASI | S-2 TEKNOLOGI INFORMASI",
-          "jurusanCount": 2
+          "jurusanCount": 2,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | LEMDIKLAT POLRI | STIK LEMDIKLAT POLRI"
         },
         {
           "kode": "JF0010504",
@@ -2481,8 +3902,8 @@
           "lokasiCount": 1,
           "gajiMin": 5500000,
           "gajiMax": 7500000,
-          "pendidikanSample": "D-IV TEKNIK KOMPUTER | D-IV REKAYASA PERANGKAT LUNAK | D-IV TEKNIK KOMPUTER DAN JARINGAN | D-IV SISTEM INFORMASI | D-IV KOMPUTER | D-IV TEKNOLOGI REKAYASA PERANGKAT LUNAK | D-IV TE",
-          "jurusanCount": 15
+          "jurusanCount": 15,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | KORBRIMOB POLRI | RORENMINOPS KORBRIMOB POLRI | BAGREN RORENMINOPS KORBRIMOB POLRI"
         },
         {
           "kode": "JF0022131",
@@ -2492,8 +3913,8 @@
           "lokasiCount": 1,
           "gajiMin": 5500000,
           "gajiMax": 7500000,
-          "pendidikanSample": "S-1 TEKNIK INFORMATIKA",
-          "jurusanCount": 1
+          "jurusanCount": 1,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA PAPUA TENGAH | BIDTIK POLDA PAPUA TENGAH"
         },
         {
           "kode": "JF0000905",
@@ -2503,8 +3924,111 @@
           "lokasiCount": 1,
           "gajiMin": 5500000,
           "gajiMax": 7500000,
-          "pendidikanSample": "S-3 ILMU KOMPUTER | S-3 TEKNOLOGI INFORMASI | S-3 INFORMATIKA",
-          "jurusanCount": 3
+          "jurusanCount": 3,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | LEMDIKLAT POLRI | STIK LEMDIKLAT POLRI"
+        }
+      ],
+      "jabarItJobs": [
+        {
+          "kode": "JF0010507",
+          "jabatan": "Pranata Komputer Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 6,
+          "lokasiCount": 6,
+          "gajiMin": 5500000,
+          "gajiMax": 7500000,
+          "jurusanCount": 6,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | DITRES PPA DAN PPO POLDA JABAR"
+        },
+        {
+          "kode": "JF0010504",
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5500000,
+          "gajiMax": 7500000,
+          "jurusanCount": 13,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA METRO JAYA | POLRES METRO DEPOK POLDA METRO JAYA | SI TIK POLRES METRO DEPOK POLDA METRO JAYA"
+        }
+      ],
+      "jabarAllJobs": [
+        {
+          "kode": "JF0010507",
+          "jabatan": "Pranata Komputer Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 6,
+          "lokasiCount": 6,
+          "gajiMin": 5500000,
+          "gajiMax": 7500000,
+          "jurusanCount": 6,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | DITRES PPA DAN PPO POLDA JABAR"
+        },
+        {
+          "kode": "JF0010504",
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5500000,
+          "gajiMax": 7500000,
+          "jurusanCount": 13,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA METRO JAYA | POLRES METRO DEPOK POLDA METRO JAYA | SI TIK POLRES METRO DEPOK POLDA METRO JAYA"
+        },
+        {
+          "kode": "JF0010009",
+          "jabatan": "Perawat Terampil",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5500000,
+          "gajiMax": 7500000,
+          "jurusanCount": 1,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA METRO JAYA | POLRES METRO BEKASI KOTA POLDA METRO JAYA | SIDOKKES POLRES METRO BEKASI KOTA POLD"
+        },
+        {
+          "kode": "JF0087001",
+          "jabatan": "Analis Keuangan Pusat dan Daerah Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5500000,
+          "gajiMax": 7500000,
+          "jurusanCount": 8,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | BIDKEU POLDA JABAR"
+        },
+        {
+          "kode": "JF0015903",
+          "jabatan": "Pranata Hubungan Masyarakat Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5500000,
+          "gajiMax": 7500000,
+          "jurusanCount": 1,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | BIDHUMAS POLDA JABAR"
+        },
+        {
+          "kode": "JF0000334",
+          "jabatan": "Analis Hukum Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5500000,
+          "gajiMax": 7500000,
+          "jurusanCount": 2,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | BIDKUM POLDA JABAR"
+        },
+        {
+          "kode": "JF0013703",
+          "jabatan": "Instruktur Ahli Pertama",
+          "jenisFormasi": "UMUM",
+          "kuota": 1,
+          "lokasiCount": 1,
+          "gajiMin": 5500000,
+          "gajiMax": 7500000,
+          "jurusanCount": 1,
+          "lokasiSample": "KEPOLISIAN NEGARA REPUBLIK INDONESIA | POLDA JABAR | ROSDM POLDA JABAR"
         }
       ]
     },
@@ -2514,6 +4038,9 @@
       "totalRows": 202,
       "itKuota": 66,
       "itRows": 40,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 58,
       "avgGajiMin": 4500000,
       "avgGajiMax": 6500000,
@@ -2529,8 +4056,8 @@
           "lokasiCount": 18,
           "gajiMin": 4500000,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-IV TEKNIK INFORMATIKA | S-1 TEKNIK INFORMATIKA | S-1 SASTRA ARAB | S-1 ANTROPOLOGI | S-1 SOSIOLOGI | S-1 ILMU KOMPUTER | S-1 TEKNOLOGI INFORMASI | S-1 HUBUNGAN INTERNASIONAL | S-",
-          "jurusanCount": 9
+          "jurusanCount": 9,
+          "lokasiSample": "BADAN INTELIJEN NEGARA | DEPUTI BIDANG KONTRA INTELIJEN | DIREKTORAT KONTRA TERORISME | SUBDIREKTORAT KERJASAMA OPERASI INTELIJEN"
         },
         {
           "kode": "JF0022096",
@@ -2540,8 +4067,8 @@
           "lokasiCount": 7,
           "gajiMin": 4500000,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III MANAJEMEN INFORMATIKA",
-          "jurusanCount": 1
+          "jurusanCount": 1,
+          "lokasiSample": "BADAN INTELIJEN NEGARA | DEPUTI BIDANG INTELIJEN DALAM NEGERI | DIREKTORAT SUMATERA DAN KALIMANTAN | SUBDIREKTORAT SUMATERA WILAYAH II"
         },
         {
           "kode": "JP4225102",
@@ -2551,8 +4078,8 @@
           "lokasiCount": 8,
           "gajiMin": 4500000,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III ADMINISTRASI ASURANSI DAN AKTUARIA | D-III MANAJEMEN BISNIS | D-III MANAJEMEN PERDAGANGAN | D-III ADMINISTRASI KEUANGAN DAN PERBANKAN | D-III MANAJEMEN ADMINISTRASI | D-III M",
-          "jurusanCount": 6
+          "jurusanCount": 6,
+          "lokasiSample": "BADAN INTELIJEN NEGARA | DEPUTI BIDANG ANALISIS DAN PRODUKSI INTELIJEN | DIREKTORAT ANALISIS EKONOMI | SUBDIREKTORAT INFRASTRUKTUR, PERINDUS"
         },
         {
           "kode": "JF0022112",
@@ -2562,8 +4089,8 @@
           "lokasiCount": 6,
           "gajiMin": 4500000,
           "gajiMax": 6500000,
-          "pendidikanSample": "D-III MANAJEMEN INFORMATIKA | D-III TEKNIK INFORMATIKA",
-          "jurusanCount": 2
+          "jurusanCount": 2,
+          "lokasiSample": "BADAN INTELIJEN NEGARA | DEPUTI BIDANG ANALISIS DAN PRODUKSI INTELIJEN | DIREKTORAT PERENCANAAN DAN PRODUKSI INTELIJEN | SUBDIREKTORAT PEREN"
         },
         {
           "kode": "JF0022116",
@@ -2573,10 +4100,12 @@
           "lokasiCount": 1,
           "gajiMin": 4500000,
           "gajiMax": 6500000,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 MATEMATIKA | S-1 AKUNTANSI | S-1 EKONOMI | S-1 MANAJEMEN KEUANGAN | S-1 STATISTIKA | S-1 ADMINISTRASI BISNIS | S-1 EKONOMI PEMBANGUNAN | S-1 PERPAJAKAN |",
-          "jurusanCount": 11
+          "jurusanCount": 11,
+          "lokasiSample": "BADAN INTELIJEN NEGARA | SEKRETARIAT UTAMA | BIRO PERENCANAAN DAN KEUANGAN | BAGIAN PELAKSANA ANGGARAN UMUM | SUBBAGIAN EVALUASI DAN PELAPOR"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Kementerian Luar Negeri",
@@ -2584,6 +4113,9 @@
       "totalRows": 24,
       "itKuota": 40,
       "itRows": 1,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 0,
       "avgGajiMin": 7208333,
       "avgGajiMax": 9208333,
@@ -2599,10 +4131,12 @@
           "lokasiCount": 1,
           "gajiMin": 7500000,
           "gajiMax": 9500000,
-          "pendidikanSample": "S-1 SISTEM INFORMASI | S-1 ILMU STATISTIK | S-1 REKAYASA PERANGKAT LUNAK | S-1 MATEMATIKA | S-1 TEKNIK INFORMATIKA | S-1 TEKNIK KOMPUTER | S-1 ILMU KOMPUTER",
-          "jurusanCount": 7
+          "jurusanCount": 7,
+          "lokasiSample": "KEMENTERIAN LUAR NEGERI"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     },
     {
       "instansi": "Badan Siber dan Sandi Negara",
@@ -2610,6 +4144,9 @@
       "totalRows": 2,
       "itKuota": 200,
       "itRows": 2,
+      "jabarKuota": 0,
+      "jabarItKuota": 0,
+      "jabarRows": 0,
       "smaKuota": 200,
       "avgGajiMin": 5100000,
       "avgGajiMax": 5800000,
@@ -2625,8 +4162,8 @@
           "lokasiCount": 1,
           "gajiMin": 5100000,
           "gajiMax": 5800000,
-          "pendidikanSample": "SMA IPA | MADRASAH ALIYAH IPA | SMK REKAYASA PERANGKAT LUNAK | SMK INFORMATIKA JURUSAN KOMPUTER TEKNIK JARINGAN | SMK TEKNIK INFORMASI DAN KOMUNIKASI | SMK AUDIO VIDEO | SMK TEKNIK",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Badan Siber dan Sandi Negara (BSSN)"
         },
         {
           "kode": "JP4209612",
@@ -2636,10 +4173,12 @@
           "lokasiCount": 1,
           "gajiMin": 5100000,
           "gajiMax": 5800000,
-          "pendidikanSample": "SMA IPA | MADRASAH ALIYAH IPA | SMK REKAYASA PERANGKAT LUNAK | SMK INFORMATIKA JURUSAN KOMPUTER TEKNIK JARINGAN | SMK TEKNIK INFORMASI DAN KOMUNIKASI | SMK AUDIO VIDEO | SMK TEKNIK",
-          "jurusanCount": 13
+          "jurusanCount": 13,
+          "lokasiSample": "Badan Siber dan Sandi Negara (BSSN)"
         }
-      ]
+      ],
+      "jabarItJobs": [],
+      "jabarAllJobs": []
     }
   ]
 }

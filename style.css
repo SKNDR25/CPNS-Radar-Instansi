@@ -284,8 +284,8 @@ body {
   border-radius: 12px;
   padding: 16px 20px;
   display: grid;
-  grid-template-columns: 260px 1fr 280px;
-  gap: 20px;
+  grid-template-columns: 220px 220px 1fr 240px;
+  gap: 16px;
   align-items: end;
   box-shadow: var(--shadow-sm);
 }
@@ -307,7 +307,8 @@ body {
   gap: 2px;
 }
 
-.seg-btn {
+.seg-btn,
+.loc-btn {
   flex: 1;
   height: 32px;
   padding: 0 10px;
@@ -321,13 +322,15 @@ body {
   transition: background-color 150ms ease, color 150ms ease;
 }
 
-.seg-btn.active {
+.seg-btn.active,
+.loc-btn.active {
   background: var(--surface);
   color: var(--text-primary);
   box-shadow: var(--shadow-sm);
 }
 
-[data-theme="dark"] .seg-btn.active {
+[data-theme="dark"] .seg-btn.active,
+[data-theme="dark"] .loc-btn.active {
   background: var(--surface-raised);
   border: 1px solid var(--border-strong);
 }

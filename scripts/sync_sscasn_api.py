@@ -2,7 +2,6 @@ import urllib.request
 import ssl
 import json
 from datetime import datetime
-from collections import defaultdict
 import os
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -19,10 +18,23 @@ IT_KEYWORDS = [
     "INFORMATIKA"
 ]
 
-# Baseline pelamar resmi dari rilis BKN (dapat diperbarui kapan saja)
+JABAR_KEYWORDS = [
+    "JAWA BARAT", "JABAR", "BANDUNG", "BOGOR", "BEKASI", "DEPOK", "CIMAHI",
+    "CIREBON", "TASIKMALAYA", "GARUT", "SUKABUMI", "KARAWANG", "SUBANG",
+    "PURWAKARTA", "SUMEDANG", "INDRAMAYU", "MAJALENGKA", "KUNINGAN",
+    "CIAMIS", "BANJAR", "PANGANDARAN", "CIANJUR", "CIKAMPEK", "CIBINONG",
+    "CIKARANG", "NGAMPRAH", "SOREANG", "SINGAPARNA", "PALABUHANRATU"
+]
+
 OFFICIAL_BKN_APPLICANTS = {
     "Kementerian Hukum": 40101
 }
+
+
+def is_jabar_location(loc):
+    u = (loc or "").upper()
+    u_clean = u.replace("BANJARNEGARA", "").replace("BANJARMASIN", "").replace("BANJARBARU", "")
+    return any(k in u_clean for k in JABAR_KEYWORDS)
 
 
 def fetch_spf_data():
@@ -46,6 +58,35 @@ def fetch_spf_data():
     return payload.get("data", [])
 
 
+def upsert_job(jobs_map, row, kuota, jurusan_count, lokasi):
+    kode = row.get("jabatan_kode") or "-"
+    jabatan = row.get("nama_jabatan") or "-"
+    jenis_formasi = row.get("jenis_formasi") or "UMUM"
+    gmin = int(row.get("penghasilan_min") or 0)
+    gmax = int(row.get("penghasilan_max") or 0)
+
+    job_key = f"{kode}||{jabatan}||{jenis_formasi}"
+    if job_key not in jobs_map:
+        jobs_map[job_key] = {
+            "kode": kode,
+            "jabatan": jabatan,
+            "jenisFormasi": jenis_formasi,
+            "kuota": 0,
+            "lokasiCount": 0,
+            "gajiMin": gmin,
+            "gajiMax": gmax,
+            "jurusanCount": jurusan_count,
+            "lokasiSample": lokasi[:140] if lokasi else "-"
+        }
+    j = jobs_map[job_key]
+    j["kuota"] += kuota
+    j["lokasiCount"] += 1
+    if gmin > 0 and (j["gajiMin"] == 0 or gmin < j["gajiMin"]):
+        j["gajiMin"] = gmin
+    if gmax > j["gajiMax"]:
+        j["gajiMax"] = gmax
+
+
 def build_summary(rows):
     inst_map = {}
 
@@ -54,12 +95,10 @@ def build_summary(rows):
         kuota = int(row.get("jumlah") or 0)
         grp = (row.get("group_pendidikan") or "").upper()
         pend = (row.get("nama_pendidikan") or "").upper()
-        jabatan = row.get("nama_jabatan") or "-"
-        kode = row.get("jabatan_kode") or "-"
-        jenis_formasi = row.get("jenis_formasi") or "UMUM"
         gmin = int(row.get("penghasilan_min") or 0)
         gmax = int(row.get("penghasilan_max") or 0)
         lokasi = row.get("lokasi_formasi") or "-"
+        jabar = is_jabar_location(lokasi)
 
         if inst not in inst_map:
             inst_map[inst] = {
@@ -68,6 +107,9 @@ def build_summary(rows):
                 "totalRows": 0,
                 "itKuota": 0,
                 "itRows": 0,
+                "jabarKuota": 0,
+                "jabarItKuota": 0,
+                "jabarRows": 0,
                 "smaKuota": 0,
                 "gajiMinSum": 0,
                 "gajiMaxSum": 0,
@@ -76,6 +118,8 @@ def build_summary(rows):
                 "itGajiCount": 0,
                 "avgJurusanPerRowSum": 0,
                 "itJobsMap": {},
+                "jabarItJobsMap": {},
+                "jabarAllJobsMap": {},
                 "actualApplicants": OFFICIAL_BKN_APPLICANTS.get(inst, None),
             }
 
@@ -100,27 +144,15 @@ def build_summary(rows):
             if gmax > 0:
                 s["itGajiMaxSum"] += gmax
                 s["itGajiCount"] += 1
+            upsert_job(s["itJobsMap"], row, kuota, jurusan_count, lokasi)
 
-            job_key = f"{kode}||{jabatan}||{jenis_formasi}"
-            if job_key not in s["itJobsMap"]:
-                s["itJobsMap"][job_key] = {
-                    "kode": kode,
-                    "jabatan": jabatan,
-                    "jenisFormasi": jenis_formasi,
-                    "kuota": 0,
-                    "lokasiCount": 0,
-                    "gajiMin": gmin,
-                    "gajiMax": gmax,
-                    "pendidikanSample": (row.get("nama_pendidikan") or "")[:180],
-                    "jurusanCount": jurusan_count,
-                }
-            j = s["itJobsMap"][job_key]
-            j["kuota"] += kuota
-            j["lokasiCount"] += 1
-            if gmin > 0 and (j["gajiMin"] == 0 or gmin < j["gajiMin"]):
-                j["gajiMin"] = gmin
-            if gmax > j["gajiMax"]:
-                j["gajiMax"] = gmax
+        if jabar:
+            s["jabarKuota"] += kuota
+            s["jabarRows"] += 1
+            upsert_job(s["jabarAllJobsMap"], row, kuota, jurusan_count, lokasi)
+            if is_it:
+                s["jabarItKuota"] += kuota
+                upsert_job(s["jabarItJobsMap"], row, kuota, jurusan_count, lokasi)
 
     instansi_list = []
     for inst, s in inst_map.items():
@@ -129,21 +161,24 @@ def build_summary(rows):
         avg_it_gaji_max = round(s["itGajiMaxSum"] / s["itGajiCount"]) if s["itGajiCount"] else avg_gaji_max
         avg_jurusan = round(s["avgJurusanPerRowSum"] / s["totalRows"], 1) if s["totalRows"] else 1.0
 
-        it_jobs = sorted(s["itJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)
-
         instansi_list.append({
             "instansi": inst,
             "totalKuota": s["totalKuota"],
             "totalRows": s["totalRows"],
             "itKuota": s["itKuota"],
             "itRows": s["itRows"],
+            "jabarKuota": s["jabarKuota"],
+            "jabarItKuota": s["jabarItKuota"],
+            "jabarRows": s["jabarRows"],
             "smaKuota": s["smaKuota"],
             "avgGajiMin": avg_gaji_min,
             "avgGajiMax": avg_gaji_max,
             "avgItGajiMax": avg_it_gaji_max,
             "avgJurusanPerRow": avg_jurusan,
             "actualApplicants": s["actualApplicants"],
-            "itJobs": it_jobs[:25],  # Top 25 IT positions per agency
+            "itJobs": sorted(s["itJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
+            "jabarItJobs": sorted(s["jabarItJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
+            "jabarAllJobs": sorted(s["jabarAllJobsMap"].values(), key=lambda x: x["kuota"], reverse=True)[:25],
         })
 
     instansi_list.sort(key=lambda x: x["totalKuota"], reverse=True)
@@ -159,6 +194,8 @@ def build_summary(rows):
             "totalInstansi": len(instansi_list),
             "totalKuotaApi": sum(x["totalKuota"] for x in instansi_list),
             "totalItKuotaApi": sum(x["itKuota"] for x in instansi_list),
+            "totalJabarKuotaApi": sum(x["jabarKuota"] for x in instansi_list),
+            "totalJabarItKuotaApi": sum(x["jabarItKuota"] for x in instansi_list),
             "totalRowsApi": len(rows),
         },
         "instansi": instansi_list,
@@ -183,7 +220,13 @@ def main():
         f.write(";\n")
 
     print(f"Saved {json_path} and {js_path}")
-    print(f"Instansi: {summary['nationalStats']['totalInstansi']}, Total Kuota: {summary['nationalStats']['totalKuotaApi']}, IT Kuota: {summary['nationalStats']['totalItKuotaApi']}")
+    print(
+        f"Instansi: {summary['nationalStats']['totalInstansi']}, "
+        f"Total Kuota: {summary['nationalStats']['totalKuotaApi']}, "
+        f"IT Kuota: {summary['nationalStats']['totalItKuotaApi']}, "
+        f"Jabar Kuota: {summary['nationalStats']['totalJabarKuotaApi']}, "
+        f"Jabar IT: {summary['nationalStats']['totalJabarItKuotaApi']}"
+    )
 
 
 if __name__ == "__main__":
