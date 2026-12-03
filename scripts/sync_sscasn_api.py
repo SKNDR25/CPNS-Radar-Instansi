@@ -26,7 +26,7 @@ JABAR_KEYWORDS = [
     "CIKARANG", "NGAMPRAH", "SOREANG", "SINGAPARNA", "PALABUHANRATU"
 ]
 
-# Data pelamar & submit resmi dari rilis BKN (Update 1 Desember 2026)
+# Data pelamar & submit resmi dari rilis BKN (22 Instansi - Update 1-3 Desember 2026)
 OFFICIAL_BKN_APPLICANTS = {
     "Kementerian Kehutanan": 54657,
     "Kementerian Hukum": 46526,
@@ -35,6 +35,21 @@ OFFICIAL_BKN_APPLICANTS = {
     "Kementerian Koperasi": 21476,
     "Badan Pengawasan Keuangan dan Pembangunan": 20251,
     "Mahkamah Agung RI": 19783,
+    "Badan Siber dan Sandi Negara": 14923,
+    "Kementerian Imigrasi dan Pemasyarakatan": 11804,
+    "Badan Gizi Nasional": 10779,
+    "Kementerian Kelautan dan Perikanan": 9284,
+    "Kementerian Pertanian": 9045,
+    "Kepolisian Negara": 6027,
+    "Badan Pusat Statistik": 4991,
+    "Kementerian Keuangan": 4538,
+    "Kementerian Kesehatan": 2295,
+    "Kementerian Agama": 2101,
+    "Kejaksaan Republik Indonesia": 1761,
+    "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional": 1579,
+    "Kementerian Pendidikan Dasar dan Menengah": 475,
+    "Badan Intelijen Negara": 329,
+    "Kementerian Luar Negeri": 110,
 }
 
 OFFICIAL_BKN_SUBMITS = {
@@ -45,6 +60,21 @@ OFFICIAL_BKN_SUBMITS = {
     "Kementerian Koperasi": 6152,
     "Badan Pengawasan Keuangan dan Pembangunan": 5623,
     "Mahkamah Agung RI": 914,
+    "Badan Siber dan Sandi Negara": 1686,
+    "Kementerian Imigrasi dan Pemasyarakatan": 1231,
+    "Badan Gizi Nasional": 1515,
+    "Kementerian Kelautan dan Perikanan": 2426,
+    "Kementerian Pertanian": 1704,
+    "Kepolisian Negara": 495,
+    "Badan Pusat Statistik": 695,
+    "Kementerian Keuangan": 944,
+    "Kementerian Kesehatan": 194,
+    "Kementerian Agama": 291,
+    "Kejaksaan Republik Indonesia": 61,
+    "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional": 139,
+    "Kementerian Pendidikan Dasar dan Menengah": 4,
+    "Badan Intelijen Negara": 4,
+    "Kementerian Luar Negeri": 0,
 }
 
 

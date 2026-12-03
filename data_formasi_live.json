@@ -1,5 +1,5 @@
 {
-  "lastSynced": "02 December 2026, 13:14 WIB",
+  "lastSynced": "03 December 2026, 10:21 WIB",
   "sourceApi": "https://api-rekrutmen.bkn.go.id/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
   "eventName": "Seleksi CASN Nasional 2026",
   "nationalStats": {
@@ -935,8 +935,8 @@
       "avgGajiMax": 12714000,
       "avgItGajiMax": 12714000,
       "avgJurusanPerRow": 1.6,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 2295,
+      "actualSubmit": 194,
       "itJobs": [
         {
           "kode": "JF0009209",
@@ -1272,8 +1272,8 @@
       "avgGajiMax": 7171743,
       "avgItGajiMax": 6971619,
       "avgJurusanPerRow": 4.7,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 11804,
+      "actualSubmit": 1231,
       "itJobs": [
         {
           "kode": "JF0008017",
@@ -1629,8 +1629,8 @@
       "avgGajiMax": 9412508,
       "avgItGajiMax": 9411302,
       "avgJurusanPerRow": 32.0,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 4991,
+      "actualSubmit": 695,
       "itJobs": [
         {
           "kode": "JF0010504",
@@ -1858,8 +1858,8 @@
       "avgGajiMax": 9005600,
       "avgItGajiMax": 9005600,
       "avgJurusanPerRow": 1.6,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 2101,
+      "actualSubmit": 291,
       "itJobs": [
         {
           "kode": "JF0000908",
@@ -2056,8 +2056,8 @@
       "avgGajiMax": 7564311,
       "avgItGajiMax": 7212549,
       "avgJurusanPerRow": 3.8,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 475,
+      "actualSubmit": 4,
       "itJobs": [
         {
           "kode": "JP4103067",
@@ -2912,8 +2912,8 @@
       "avgGajiMax": 6613675,
       "avgItGajiMax": 6476795,
       "avgJurusanPerRow": 5.0,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 9045,
+      "actualSubmit": 1704,
       "itJobs": [
         {
           "kode": "JP4103067",
@@ -4142,8 +4142,8 @@
       "avgGajiMax": 7680693,
       "avgItGajiMax": 8068919,
       "avgJurusanPerRow": 9.1,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 9284,
+      "actualSubmit": 2426,
       "itJobs": [
         {
           "kode": "JP4291212",
@@ -5014,8 +5014,8 @@
       "avgGajiMax": 11061631,
       "avgItGajiMax": 11159821,
       "avgJurusanPerRow": 3.0,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 4538,
+      "actualSubmit": 944,
       "itJobs": [
         {
           "kode": "JP4291044",
@@ -5129,8 +5129,8 @@
       "avgGajiMax": 9313749,
       "avgItGajiMax": 8370917,
       "avgJurusanPerRow": 2.8,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 1761,
+      "actualSubmit": 61,
       "itJobs": [
         {
           "kode": "JF0010507",
@@ -5288,8 +5288,8 @@
       "avgGajiMax": 7799948,
       "avgItGajiMax": 7722701,
       "avgJurusanPerRow": 13.4,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 10779,
+      "actualSubmit": 1515,
       "itJobs": [
         {
           "kode": "JP4291044",
@@ -5984,8 +5984,8 @@
       "avgGajiMax": 8402125,
       "avgItGajiMax": 8337942,
       "avgJurusanPerRow": 46.9,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 1579,
+      "actualSubmit": 139,
       "itJobs": [
         {
           "kode": "JF0087419",
@@ -6899,8 +6899,8 @@
       "avgGajiMax": 7500000,
       "avgItGajiMax": 7500000,
       "avgJurusanPerRow": 5.0,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 6027,
+      "actualSubmit": 495,
       "itJobs": [
         {
           "kode": "JF0010507",
@@ -7282,8 +7282,8 @@
       "avgGajiMax": 6500000,
       "avgItGajiMax": 6500000,
       "avgJurusanPerRow": 2.7,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 329,
+      "actualSubmit": 4,
       "itJobs": [
         {
           "kode": "JP4009000",
@@ -7419,8 +7419,8 @@
       "avgGajiMax": 9208333,
       "avgItGajiMax": 9500000,
       "avgJurusanPerRow": 3.6,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 110,
+      "actualSubmit": 0,
       "itJobs": [
         {
           "kode": "JF0087145",
@@ -7468,8 +7468,8 @@
       "avgGajiMax": 5800000,
       "avgItGajiMax": 5800000,
       "avgJurusanPerRow": 13.0,
-      "actualApplicants": null,
-      "actualSubmit": null,
+      "actualApplicants": 14923,
+      "actualSubmit": 1686,
       "itJobs": [
         {
           "kode": "JP4209612",
