@@ -636,6 +636,20 @@ body {
   margin-top: 2px;
 }
 
+.inst-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--accent);
+  text-decoration: none;
+  margin-top: 3px;
+}
+
+.inst-link:hover {
+  text-decoration: underline;
+}
+
 .input-actual {
   width: 92px;
   height: 30px;

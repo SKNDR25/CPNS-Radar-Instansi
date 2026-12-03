@@ -8,6 +8,33 @@
   const SUN_SVG = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>';
   const MOON_SVG = '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>';
 
+  const OFFICIAL_WEBSITES = {
+    'Kementerian Kehutanan': 'https://casn.kehutanan.go.id',
+    'Kementerian Kesehatan': 'https://www.kemkes.go.id',
+    'Kementerian Imigrasi dan Pemasyarakatan': 'https://kemenimipas.go.id',
+    'Badan Pusat Statistik': 'https://www.bps.go.id',
+    'Kementerian Agama': 'https://kemenag.go.id',
+    'Mahkamah Agung RI': 'https://www.mahkamahagung.go.id',
+    'Kementerian Pendidikan Dasar dan Menengah': 'https://www.kemendikbud.go.id',
+    'Kementerian Pertanian': 'https://www.pertanian.go.id',
+    'Kementerian Kelautan dan Perikanan': 'https://kkp.go.id',
+    'Badan Pengawasan Keuangan dan Pembangunan': 'https://www.bpkp.go.id',
+    'Kementerian Keuangan': 'https://www.kemenkeu.go.id',
+    'Kejaksaan Republik Indonesia': 'https://www.kejaksaan.go.id',
+    'Badan Gizi Nasional': 'https://bgn.go.id',
+    'Kementerian Hukum': 'https://www.kemenkum.go.id',
+    'Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional': 'https://www.bkkbn.go.id',
+    'Badan Pemeriksa Keuangan': 'https://www.bpk.go.id',
+    'Kepolisian Negara': 'https://cpns.polri.go.id',
+    'Badan Intelijen Negara': 'https://www.bin.go.id',
+    'Kementerian Luar Negeri': 'https://kemlu.go.id',
+    'Badan Siber dan Sandi Negara': 'https://www.bssn.go.id'
+  };
+
+  function getAgencyWebsite(instName) {
+    return OFFICIAL_WEBSITES[instName] || 'https://sscasn.bkn.go.id/daftar-formasi/';
+  }
+
   const state = {
     data: window.LIVE_FORMASI_DATA || null,
     focusMode: 'si', // 'si' | 'it' | 'all'
@@ -675,12 +702,16 @@
       const scoreClass = item.score >= 72 ? 'score-high' : item.score >= 55 ? 'score-mid' : 'score-low';
       const actualInputVal = item.actualTotal !== null && item.actualTotal !== undefined ? item.actualTotal : '';
 
+      const siteUrl = getAgencyWebsite(item.instansi);
+      const siteHost = siteUrl.replace(/^https?:\/\//, '').split('/')[0];
+
       return `
         <tr>
           <td class="tabular" style="color:var(--text-muted);">${rank}</td>
           <td>
             <div class="inst-title">${escapeHtml(item.instansi)}</div>
             <div class="inst-meta">Total ${item.totalKuota.toLocaleString('id-ID')} · SMA ${item.smaKuota.toLocaleString('id-ID')}</div>
+            <a href="${escapeHtml(siteUrl)}" target="_blank" rel="noopener noreferrer" class="inst-link">${escapeHtml(siteHost)} ↗</a>
           </td>
           <td class="num">
             <div style="font-weight:500; color:var(--text-primary);">${item.kuotaFokus.toLocaleString('id-ID')}</div>
@@ -728,12 +759,16 @@
       const scoreClass = item.score >= 72 ? 'score-high' : item.score >= 55 ? 'score-mid' : 'score-low';
       const actualInputVal = item.actualTotal !== null && item.actualTotal !== undefined ? item.actualTotal : '';
 
+      const siteUrl = getAgencyWebsite(item.instansi);
+      const siteHost = siteUrl.replace(/^https?:\/\//, '').split('/')[0];
+
       return `
         <div class="mob-inst-card">
           <div style="display:flex; justify-content:space-between; align-items:start; gap:8px; margin-bottom:8px;">
             <div>
               <span class="tabular" style="font-size:12px; color:var(--text-muted);">#${rank}</span>
               <div style="font-weight:600; font-size:14px; line-height:1.35;">${escapeHtml(item.instansi)}</div>
+              <a href="${escapeHtml(siteUrl)}" target="_blank" rel="noopener noreferrer" class="inst-link">${escapeHtml(siteHost)} ↗</a>
             </div>
             <span class="score-pill ${scoreClass}">${item.score}</span>
           </div>
@@ -791,11 +826,12 @@
 
     const isJabar = state.locationFilter === 'jabar';
     const isS1 = state.eduFilter === 's1';
+    const siteUrl = getAgencyWebsite(item.instansi);
     el.modalTitle.textContent = item.instansi;
     const activeItKuota = isJabar
-      ? (isS1 ? (item.jabarS1ItKuota || 0) : (item.jabarItKuota || 0))
-      : (isS1 ? (item.s1ItKuota || 0) : (item.itKuota || 0));
-    el.modalSubtitle.textContent = `${isJabar ? 'Lokasi Jawa Barat' : 'Nasional'} · ${isS1 ? 'S-1 / D-IV' : 'Semua jenjang'} · Kuota IT ${activeItKuota.toLocaleString('id-ID')} · Gaji max rata-rata ${formatRupiah(item.avgGajiMax)}`;
+      ? (state.focusMode === 'si' ? (item.jabarSiKuota || 0) : (isS1 ? (item.jabarS1ItKuota || 0) : (item.jabarItKuota || 0)))
+      : (state.focusMode === 'si' ? (item.siKuota || 0) : (isS1 ? (item.s1ItKuota || 0) : (item.itKuota || 0)));
+    el.modalSubtitle.innerHTML = `${isJabar ? 'Lokasi Jawa Barat' : 'Nasional'} · ${isS1 ? 'S-1 / D-IV' : 'Semua jenjang'} · Kuota ${activeItKuota.toLocaleString('id-ID')} · Gaji max rata-rata ${formatRupiah(item.avgGajiMax)} · <a href="${escapeHtml(siteUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent); text-decoration:none;">Website resmi ↗</a>`;
 
     let jobs = [];
     if (isJabar) {
