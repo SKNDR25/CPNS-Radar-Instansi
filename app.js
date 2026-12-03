@@ -16,7 +16,7 @@
     'Kementerian Agama': 'https://kemenag.go.id',
     'Mahkamah Agung RI': 'https://www.mahkamahagung.go.id',
     'Kementerian Pendidikan Dasar dan Menengah': 'https://www.kemendikbud.go.id',
-    'Kementerian Pertanian': 'https://www.pertanian.go.id',
+    'Kementerian Pertanian': 'https://casn.pertanian.go.id',
     'Kementerian Kelautan dan Perikanan': 'https://kkp.go.id',
     'Badan Pengawasan Keuangan dan Pembangunan': 'https://www.bpkp.go.id',
     'Kementerian Keuangan': 'https://www.kemenkeu.go.id',
@@ -33,6 +33,22 @@
 
   function getAgencyWebsite(instName) {
     return OFFICIAL_WEBSITES[instName] || 'https://sscasn.bkn.go.id/daftar-formasi/';
+  }
+
+  // Ringkasan syarat kritis dari Pengumuman PDF resmi instansi (di luar API SSCASN)
+  const AGENCY_PDF_NOTES = {
+    'Badan Gizi Nasional': 'IPK min 3,00 · Akreditasi PT & Prodi min B / Baik Sekali · Tanpa TOEFL',
+    'Badan Pusat Statistik': 'IPK min 2,75 · PT/Prodi Terakreditasi BAN-PT · Tanpa TOEFL',
+    'Kementerian Pertanian': 'IPK min 3,00 · PT/Prodi Terakreditasi · Tanpa TOEFL',
+    'Kementerian Hukum': 'Cek PDF resmi casn.kemenkum.go.id untuk batas IPK & syarat akreditasi',
+    'Mahkamah Agung RI': 'Wajib Surat Sehat Dokter Pemerintah (TB/BB/IMT) · Cek PDF resmi terkait Bahasa Inggris',
+    'Kementerian Kehutanan': '70.000 formasi (mayoritas Polhut/Manggala Agni bersyarat fisik); cek PG.2/MENHUT',
+    'Kepolisian Negara': 'Cek PDF resmi cpns.polri.go.id terkait syarat tinggi badan/kesehatan/SKCK',
+    'Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional': 'Ada syarat sertifikat TOEFL di unggahan SSCASN'
+  };
+
+  function getAgencyPdfNote(instName) {
+    return AGENCY_PDF_NOTES[instName] || 'Cek PDF pengumuman resmi instansi untuk batas IPK, akreditasi, dan syarat khusus';
   }
 
   const state = {
@@ -827,11 +843,12 @@
     const isJabar = state.locationFilter === 'jabar';
     const isS1 = state.eduFilter === 's1';
     const siteUrl = getAgencyWebsite(item.instansi);
+    const pdfNote = getAgencyPdfNote(item.instansi);
     el.modalTitle.textContent = item.instansi;
     const activeItKuota = isJabar
       ? (state.focusMode === 'si' ? (item.jabarSiKuota || 0) : (isS1 ? (item.jabarS1ItKuota || 0) : (item.jabarItKuota || 0)))
       : (state.focusMode === 'si' ? (item.siKuota || 0) : (isS1 ? (item.s1ItKuota || 0) : (item.itKuota || 0)));
-    el.modalSubtitle.innerHTML = `${isJabar ? 'Lokasi Jawa Barat' : 'Nasional'} · ${isS1 ? 'S-1 / D-IV' : 'Semua jenjang'} · Kuota ${activeItKuota.toLocaleString('id-ID')} · Gaji max rata-rata ${formatRupiah(item.avgGajiMax)} · <a href="${escapeHtml(siteUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent); text-decoration:none;">Website resmi ↗</a>`;
+    el.modalSubtitle.innerHTML = `${isJabar ? 'Lokasi Jawa Barat' : 'Nasional'} · ${isS1 ? 'S-1 / D-IV' : 'Semua jenjang'} · Kuota ${activeItKuota.toLocaleString('id-ID')} · Gaji max rata-rata ${formatRupiah(item.avgGajiMax)} · <a href="${escapeHtml(siteUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent); text-decoration:none;">Website resmi ↗</a><div style="margin-top:6px; padding:6px 10px; border-radius:6px; background:var(--surface-subtle); color:var(--text-secondary); font-size:12px;"><strong>Syarat Pengumuman Instansi:</strong> ${escapeHtml(pdfNote)}</div>`;
 
     let jobs = [];
     if (isJabar) {
