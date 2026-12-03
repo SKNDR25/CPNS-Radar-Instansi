@@ -40,8 +40,8 @@
     'Badan Gizi Nasional': 'IPK min 3,00 · Akreditasi PT & Prodi min B / Baik Sekali · Tanpa TOEFL',
     'Badan Pusat Statistik': 'IPK min 2,75 · PT/Prodi Terakreditasi BAN-PT · Tanpa TOEFL',
     'Kementerian Pertanian': 'IPK min 3,00 · PT/Prodi Terakreditasi · Tanpa TOEFL',
-    'Kementerian Hukum': 'Cek PDF resmi casn.kemenkum.go.id untuk batas IPK & syarat akreditasi',
-    'Mahkamah Agung RI': 'Wajib Surat Sehat Dokter Pemerintah (TB/BB/IMT) · Cek PDF resmi terkait Bahasa Inggris',
+    'Kementerian Hukum': 'IPK min 2,75 · PT/Prodi Terakreditasi · Tanpa TOEFL (SEK.2-KP.02.01-326)',
+    'Mahkamah Agung RI': 'WAJIB TOEFL min 450 (ITP) / IELTS 5.0 · IPK min 2,75 · Surat Sehat Dokter Pemerintah',
     'Kementerian Kehutanan': '70.000 formasi (mayoritas Polhut/Manggala Agni bersyarat fisik); cek PG.2/MENHUT',
     'Kepolisian Negara': 'Cek PDF resmi cpns.polri.go.id terkait syarat tinggi badan/kesehatan/SKCK',
     'Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional': 'Ada syarat sertifikat TOEFL di unggahan SSCASN'
