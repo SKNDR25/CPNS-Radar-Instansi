@@ -2,6 +2,7 @@
   const STORAGE_KEY_THEME = 'cpns_radar_theme';
   const STORAGE_KEY_ACTUALS = 'cpns_radar_actual_applicants';
   const STORAGE_KEY_GATE = 'cpns_radar_unlocked';
+  const STORAGE_KEY_LOCKED_UNIT_APPLICANTS = 'cpns_radar_locked_unit_applicants';
   const PASSWORD_SHA256 = '2b6d76990ddf864139e243d86977f0044b7de6250cd6c4845877ad8748375bde';
   const PASSWORD_FNV1A = '5d5fb3ed';
 
@@ -59,7 +60,9 @@
     projectedNational: 3000000,
     searchQuery: '',
     sortBy: 'score',
-    customActuals: {}
+    customActuals: {},
+    lockedTab: 'syarat', // 'syarat' | 'tugas' | 'skb' | 'tracker'
+    lockedUnitApplicants: ''
   };
 
   const el = {
@@ -76,6 +79,7 @@
     kpiProjNational: document.getElementById('kpi-proj-national'),
     kpiTopInst: document.getElementById('kpi-top-inst'),
     kpiTopScore: document.getElementById('kpi-top-score'),
+    lockedPanel: document.getElementById('locked-target-panel'),
     segBtns: document.querySelectorAll('.seg-btn'),
     eduBtns: document.querySelectorAll('.edu-btn'),
     locBtns: document.querySelectorAll('.loc-btn'),
@@ -210,8 +214,10 @@
     try {
       const raw = localStorage.getItem(STORAGE_KEY_ACTUALS);
       state.customActuals = raw ? JSON.parse(raw) : {};
+      state.lockedUnitApplicants = localStorage.getItem(STORAGE_KEY_LOCKED_UNIT_APPLICANTS) || '';
     } catch (e) {
       state.customActuals = {};
+      state.lockedUnitApplicants = '';
     }
   }
 
@@ -651,9 +657,126 @@
       el.kpiTopScore.textContent = 'Tidak ada data';
     }
 
+    renderLockedPanel();
     renderTopInsights(models.slice(0, 5));
     renderTable(models);
     renderMobileCards(models);
+  }
+
+  function renderLockedPanel() {
+    if (!el.lockedPanel || !state.data) return;
+    const bps = (state.data.instansi || []).find((x) => x.instansi === 'Badan Pusat Statistik');
+    const pelBps = bps && bps.actualApplicants ? bps.actualApplicants : 4991;
+    const subBps = bps && bps.actualSubmit ? bps.actualSubmit : 695;
+
+    const unitAppNum = Number(state.lockedUnitApplicants || 0);
+    const tiketSkb = 39; // 13 kursi x 3
+    const bebanTiket = unitAppNum > 0 ? (unitAppNum / tiketSkb).toFixed(1) : '-';
+    const peluangSkb = unitAppNum > 0 ? Math.min(100, (tiketSkb / unitAppNum) * 100).toFixed(1) + '%' : '-';
+
+    let tabHtml = '';
+    if (state.lockedTab === 'syarat') {
+      tabHtml = `
+        <strong>Pengumuman Resmi BPS: B-2/02000/KP.100/2026</strong>
+        <ul>
+          <li><strong>IPK Minimal:</strong> 2,75 (skala 4,00) untuk perguruan tinggi dalam/luar negeri.</li>
+          <li><strong>Akreditasi:</strong> PT dan/atau Prodi wajib terakreditasi BAN-PT / PDDikti pada tanggal kelulusan di ijazah (tidak mengunci harus B / Baik Sekali).</li>
+          <li><strong>Bahasa Inggris (TOEFL):</strong> Tidak disyaratkan (bebas TOEFL).</li>
+          <li><strong>Usia:</strong> 18 – 35 tahun saat menyelesaikan pendaftaran online di SSCASN.</li>
+          <li><strong>Dokumen Unggahan Wajib:</strong> Transkrip nilai asli + tangkapan layar/sertifikat akreditasi (digabung 1 PDF berwarna), Surat Lamaran &amp; Pernyataan bermeterai Rp 10.000, serta Akta Kelahiran / Surat Keterangan Lahir.</li>
+        </ul>
+      `;
+    } else if (state.lockedTab === 'tugas') {
+      tabHtml = `
+        <strong>Uraian Tugas Resmi (API BKN · Kode JF0010504)</strong>
+        <p style="margin-top:6px;">Melaksanakan kegiatan Tata Kelola dan Tata Laksana Teknologi Informasi, Infrastruktur Teknologi Informasi, serta Sistem Informasi dan Multimedia untuk menjamin terlaksananya proses bisnis dalam mencapai tujuan instansi.</p>
+        <p style="margin-top:8px;"><strong>Penempatan:</strong> Provinsi Jawa Barat (BPS Provinsi Jawa Barat dan/atau BPS Kabupaten/Kota di wilayah Jawa Barat sesuai formasi unit).</p>
+        <p style="margin-top:6px;"><strong>Prodi Diterima (40 Prodi):</strong> Rumpun IT/Komputer (Sistem Informasi, Teknik Informatika, Ilmu Komputer, TI, Manajemen Informatika, Sains Data), Statistika, Matematika, Teknik Elektro, Geodesi/Geomatika, Teknik Sipil, dan DKV. Tidak dibuka untuk Hukum, Ekonomi, atau Manajemen.</p>
+      `;
+    } else if (state.lockedTab === 'skb') {
+      tabHtml = `
+        <strong>Format &amp; Materi Pokok SKB (PermenPANRB No. 32 Tahun 2020)</strong>
+        <p style="margin-top:6px;">Bobot nilai akhir: <strong>SKD 40% + SKB 60%</strong>. Metode utama menggunakan CAT BKN (100 soal, 90 menit).</p>
+        <ul>
+          <li><strong>IT Enterprise:</strong> Arsitektur Enterprise, strategi &amp; tata kelola TI (COBIT / SPBE).</li>
+          <li><strong>Manajemen Layanan TI:</strong> Kerangka kerja ITIL, manajemen insiden, masalah, perubahan, dan SLA.</li>
+          <li><strong>Pengelolaan Data:</strong> Basis data (SQL/NoSQL, normalisasi), data warehouse, big data, backup &amp; recovery.</li>
+          <li><strong>Manajemen Risiko &amp; Keamanan TI:</strong> Audit TI, mitigasi risiko, standar ISO/IEC 27001.</li>
+          <li><strong>Infrastruktur &amp; Jaringan:</strong> Server, data center, TCP/IP, routing, switching, firewall, VPN.</li>
+          <li><strong>Sistem Informasi &amp; Multimedia:</strong> SDLC, analisis perancangan sistem, serta konteks Satu Data Indonesia (Perpres 39/2019).</li>
+        </ul>
+      `;
+    } else {
+      tabHtml = `
+        <strong>Kalkulator Peluang Riil Unit BPS Jawa Barat (Dari Login SSCASN)</strong>
+        <p style="margin-top:6px;">Masukkan jumlah pelamar yang tertera pada formasi <em>Pranata Komputer Ahli Pertama · Provinsi Jawa Barat</em> di portal <code>daftar-sscasn.bkn.go.id</code>:</p>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:10px;">
+          <input type="number" min="0" id="input-locked-unit-app" class="input-actual" style="width:130px; text-align:left;" value="${escapeHtml(state.lockedUnitApplicants)}" placeholder="Contoh: 250">
+          <span class="tabular" style="font-size:13px;">Beban per tiket SKB: <strong>${bebanTiket}</strong> orang/tiket · Peluang masuk 39 besar SKB: <strong style="color:var(--sem-good);">${peluangSkb}</strong></span>
+        </div>
+      `;
+    }
+
+    el.lockedPanel.innerHTML = `
+      <div class="locked-header">
+        <div>
+          <span class="locked-badge">Target sementara (Locked)</span>
+          <div class="locked-title">Badan Pusat Statistik · Pranata Komputer Ahli Pertama</div>
+          <div class="locked-sub">Lokasi: Provinsi Jawa Barat · Jalur Umum · Kode JF0010504</div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a href="https://www.bps.go.id" target="_blank" rel="noopener noreferrer" class="btn-detail-sm" style="display:inline-flex; align-items:center; text-decoration:none;">Website BPS ↗</a>
+          <a href="https://sscasn.bkn.go.id/daftar-formasi/" target="_blank" rel="noopener noreferrer" class="btn-detail-sm" style="display:inline-flex; align-items:center; text-decoration:none;">Portal SSCASN ↗</a>
+        </div>
+      </div>
+
+      <div class="locked-metrics-grid">
+        <div class="locked-metric-box">
+          <div class="locked-metric-lbl">Kuota Jabar (Tiket SKB)</div>
+          <div class="locked-metric-val">13 kursi (39 tiket)</div>
+        </div>
+        <div class="locked-metric-box">
+          <div class="locked-metric-lbl">Rentang gaji (API)</div>
+          <div class="locked-metric-val">Rp 6,8 – 9,4 jt</div>
+        </div>
+        <div class="locked-metric-box">
+          <div class="locked-metric-lbl">Pelamar global BPS (BKN)</div>
+          <div class="locked-metric-val">${pelBps.toLocaleString('id-ID')} (${subBps.toLocaleString('id-ID')} submit)</div>
+        </div>
+        <div class="locked-metric-box">
+          <div class="locked-metric-lbl">Syarat kunci</div>
+          <div class="locked-metric-val" style="color:var(--sem-good);">IPK 2,75 · Bebas TOEFL</div>
+        </div>
+      </div>
+
+      <div class="locked-tabs">
+        <button type="button" class="locked-tab-btn ${state.lockedTab === 'syarat' ? 'active' : ''}" data-ltab="syarat">Syarat &amp; berkas</button>
+        <button type="button" class="locked-tab-btn ${state.lockedTab === 'tugas' ? 'active' : ''}" data-ltab="tugas">Uraian tugas &amp; prodi</button>
+        <button type="button" class="locked-tab-btn ${state.lockedTab === 'skb' ? 'active' : ''}" data-ltab="skb">Kisi-kisi SKB (6 pilar)</button>
+        <button type="button" class="locked-tab-btn ${state.lockedTab === 'tracker' ? 'active' : ''}" data-ltab="tracker">Hitung pelamar unit SSCASN</button>
+      </div>
+
+      <div class="locked-tab-body">${tabHtml}</div>
+    `;
+
+    el.lockedPanel.querySelectorAll('.locked-tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.lockedTab = btn.dataset.ltab;
+        renderLockedPanel();
+      });
+    });
+
+    const inpUnit = document.getElementById('input-locked-unit-app');
+    if (inpUnit) {
+      inpUnit.addEventListener('change', (e) => {
+        state.lockedUnitApplicants = e.target.value.trim();
+        try {
+          localStorage.setItem(STORAGE_KEY_LOCKED_UNIT_APPLICANTS, state.lockedUnitApplicants);
+        } catch (err) {}
+        renderLockedPanel();
+        showToast('Angka pelamar unit BPS Jabar diperbarui');
+      });
+    }
   }
 
   function renderTopInsights(topList) {
