@@ -10,7 +10,7 @@
 
   const state = {
     data: window.LIVE_FORMASI_DATA || null,
-    focusMode: 'it',
+    focusMode: 'si', // 'si' | 'it' | 'all'
     eduFilter: 's1', // 's1' | 'all'
     locationFilter: 'all', // 'all' | 'jabar'
     projectedNational: 3000000,
@@ -27,7 +27,9 @@
     pillTotalInstansi: document.getElementById('pill-total-instansi'),
     kpiTotalKuota: document.getElementById('kpi-total-kuota'),
     kpiTotalRows: document.getElementById('kpi-total-rows'),
+    kpiItLabel: document.getElementById('kpi-it-label'),
     kpiItKuota: document.getElementById('kpi-it-kuota'),
+    kpiItSub: document.getElementById('kpi-it-sub'),
     kpiProjNational: document.getElementById('kpi-proj-national'),
     kpiTopInst: document.getElementById('kpi-top-inst'),
     kpiTopScore: document.getElementById('kpi-top-score'),
@@ -460,13 +462,17 @@
       const isS1 = state.eduFilter === 's1';
       let kuotaFokus = 0;
       if (isJabar) {
-        if (state.focusMode === 'it') kuotaFokus = isS1 ? (item.jabarS1ItKuota || 0) : (item.jabarItKuota || 0);
+        if (state.focusMode === 'si') kuotaFokus = item.jabarSiKuota || 0;
+        else if (state.focusMode === 'it') kuotaFokus = isS1 ? (item.jabarS1ItKuota || 0) : (item.jabarItKuota || 0);
         else kuotaFokus = isS1 ? (item.jabarS1Kuota || 0) : (item.jabarKuota || 0);
       } else {
-        if (state.focusMode === 'it') kuotaFokus = isS1 ? (item.s1ItKuota || 0) : (item.itKuota || 0);
+        if (state.focusMode === 'si') kuotaFokus = item.siKuota || 0;
+        else if (state.focusMode === 'it') kuotaFokus = isS1 ? (item.s1ItKuota || 0) : (item.itKuota || 0);
         else kuotaFokus = isS1 ? (item.s1Kuota || 0) : (item.totalKuota || 0);
       }
-      const gajiFokus = state.focusMode === 'it' ? (item.avgItGajiMax || item.avgGajiMax) : item.avgGajiMax;
+      const gajiFokus = state.focusMode === 'si'
+        ? (item.avgSiGajiMax || item.avgItGajiMax || item.avgGajiMax)
+        : (state.focusMode === 'it' ? (item.avgItGajiMax || item.avgGajiMax) : item.avgGajiMax);
 
       const customVal = state.customActuals[item.instansi];
       const actualTotal = customVal !== undefined && customVal !== '' ? Number(customVal) : item.actualApplicants;
@@ -482,11 +488,10 @@
       let modFokusEst = modTotalEst;
       if (kuotaFokus <= 0) {
         modFokusEst = 0;
-      } else if (state.focusMode === 'it' || isJabar) {
+      } else if (state.focusMode === 'si' || state.focusMode === 'it' || isJabar) {
         const share = kuotaFokus / Math.max(1, item.totalKuota);
-        // Jawa Barat & jurusan IT memiliki kepadatan peminat tersendiri
         const demandMult = isJabar
-          ? (state.focusMode === 'it' ? 1.15 : 1.25)
+          ? (state.focusMode === 'all' ? 1.25 : 1.15)
           : (item.smaKuota > item.itKuota ? 0.52 : 0.82);
         modFokusEst = Math.max(kuotaFokus, Math.round(modTotalEst * share * demandMult));
       }
@@ -573,11 +578,24 @@
         ? `Jawa Barat · ${eduText}`
         : `${eduText} · ${(ns.totalRowsApi || 0).toLocaleString('id-ID')} baris`;
     }
+    if (el.kpiItLabel) {
+      el.kpiItLabel.textContent = state.focusMode === 'si' ? 'Formasi S-1 Sistem Informasi' : 'Formasi khusus IT';
+    }
     if (el.kpiItKuota) {
-      const itVal = isJabar
-        ? (isS1 ? (ns.totalJabarS1ItKuotaApi || 0) : (ns.totalJabarItKuotaApi || 0))
-        : (isS1 ? (ns.totalS1ItKuotaApi || 0) : (ns.totalItKuotaApi || 0));
+      let itVal = 0;
+      if (state.focusMode === 'si') {
+        itVal = isJabar ? (ns.totalJabarSiKuotaApi || 0) : (ns.totalSiKuotaApi || 0);
+      } else {
+        itVal = isJabar
+          ? (isS1 ? (ns.totalJabarS1ItKuotaApi || 0) : (ns.totalJabarItKuotaApi || 0))
+          : (isS1 ? (ns.totalS1ItKuotaApi || 0) : (ns.totalItKuotaApi || 0));
+      }
       el.kpiItKuota.textContent = itVal.toLocaleString('id-ID');
+    }
+    if (el.kpiItSub) {
+      el.kpiItSub.textContent = state.focusMode === 'si'
+        ? `Jalur Umum · ${isJabar ? 'Jawa Barat' : 'Nasional'}`
+        : 'S-1 Informatika, SI, dan TI';
     }
     if (el.kpiProjNational) el.kpiProjNational.textContent = state.projectedNational.toLocaleString('id-ID');
 
@@ -781,10 +799,12 @@
 
     let jobs = [];
     if (isJabar) {
-      if (state.focusMode === 'it') jobs = isS1 ? (item.jabarS1ItJobs || []) : (item.jabarItJobs || []);
+      if (state.focusMode === 'si') jobs = item.jabarSiJobs || [];
+      else if (state.focusMode === 'it') jobs = isS1 ? (item.jabarS1ItJobs || []) : (item.jabarItJobs || []);
       else jobs = isS1 ? (item.jabarS1AllJobs || []) : (item.jabarAllJobs || []);
     } else {
-      jobs = isS1 ? (item.s1ItJobs || []) : (item.itJobs || []);
+      if (state.focusMode === 'si') jobs = item.siJobs || [];
+      else jobs = isS1 ? (item.s1ItJobs || []) : (item.itJobs || []);
     }
     if (jobs.length === 0) {
       el.modalBody.innerHTML = '<p style="color:var(--text-muted); padding:16px 0; font-size:13px;">Tidak ada formasi yang cocok pada filter ini</p>';
