@@ -685,14 +685,14 @@
           <li><strong>Akreditasi:</strong> PT dan/atau Prodi wajib terakreditasi BAN-PT / PDDikti pada tanggal kelulusan di ijazah (tidak mengunci harus B / Baik Sekali).</li>
           <li><strong>Bahasa Inggris (TOEFL):</strong> Tidak disyaratkan (bebas TOEFL).</li>
           <li><strong>Usia:</strong> 18 – 35 tahun saat menyelesaikan pendaftaran online di SSCASN.</li>
-          <li><strong>Dokumen Unggahan Wajib:</strong> Transkrip nilai asli + tangkapan layar/sertifikat akreditasi (digabung 1 PDF berwarna), Surat Lamaran &amp; Pernyataan bermeterai Rp 10.000, serta Akta Kelahiran / Surat Keterangan Lahir.</li>
+          <li><strong>Dokumen Unggahan Wajib (Umum — PDF terpisah):</strong> (1) Surat Lamaran otomatis dari SSCASN ke <em>Kepala BPS c.q. Ketua Pansel ASN BPS T.A. 2026 di Jakarta</em> (TTD basah/elektronik + 1 meterai tempel/e-meterai), (2) Transkrip Nilai asli berwarna, dan (3) Bukti Akreditasi Prodi BAN-PT/PDDikti. <em>(Tanpa pasfoto &amp; tanpa akta kelahiran untuk Umum).</em></li>
         </ul>
       `;
     } else if (state.lockedTab === 'tugas') {
       tabHtml = `
         <strong>Uraian Tugas Resmi (API BKN · Kode JF0010504)</strong>
         <p style="margin-top:6px;">Melaksanakan kegiatan Tata Kelola dan Tata Laksana Teknologi Informasi, Infrastruktur Teknologi Informasi, serta Sistem Informasi dan Multimedia untuk menjamin terlaksananya proses bisnis dalam mencapai tujuan instansi.</p>
-        <p style="margin-top:8px;"><strong>Penempatan:</strong> Provinsi Jawa Barat (BPS Provinsi Jawa Barat dan/atau BPS Kabupaten/Kota di wilayah Jawa Barat sesuai formasi unit).</p>
+        <p style="margin-top:8px;"><strong>Sebaran 13 Titik Umum Jabar (@1 kursi = 3 tiket SKB/titik):</strong> BPS Kab. Bogor, Kab. Sukabumi, Kab. Cianjur, Kab. Bandung, Kab. Garut, Kab. Majalengka, Kab. Indramayu, Kab. Subang, Kab. Karawang, Kab. Bekasi, Kota Bogor, Kota Bekasi, Kota Depok. <em>(Catatan: BPS Kota Bandung = 0 Umum, khusus Disabilitas).</em></p>
         <p style="margin-top:6px;"><strong>Prodi Diterima (40 Prodi):</strong> Rumpun IT/Komputer (Sistem Informasi, Teknik Informatika, Ilmu Komputer, TI, Manajemen Informatika, Sains Data), Statistika, Matematika, Teknik Elektro, Geodesi/Geomatika, Teknik Sipil, dan DKV. Tidak dibuka untuk Hukum, Ekonomi, atau Manajemen.</p>
       `;
     } else if (state.lockedTab === 'skb') {
@@ -727,15 +727,15 @@
           <div class="locked-sub">Lokasi: Provinsi Jawa Barat · Jalur Umum · Kode JF0010504</div>
         </div>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <a href="https://www.bps.go.id" target="_blank" rel="noopener noreferrer" class="btn-detail-sm" style="display:inline-flex; align-items:center; text-decoration:none;">Website BPS ↗</a>
+          <a href="https://casn.bps.go.id" target="_blank" rel="noopener noreferrer" class="btn-detail-sm" style="display:inline-flex; align-items:center; text-decoration:none;">Portal CASN BPS ↗</a>
           <a href="https://sscasn.bkn.go.id/daftar-formasi/" target="_blank" rel="noopener noreferrer" class="btn-detail-sm" style="display:inline-flex; align-items:center; text-decoration:none;">Portal SSCASN ↗</a>
         </div>
       </div>
 
       <div class="locked-metrics-grid">
         <div class="locked-metric-box">
-          <div class="locked-metric-lbl">Kuota Jabar (Tiket SKB)</div>
-          <div class="locked-metric-val">13 kursi (39 tiket)</div>
+          <div class="locked-metric-lbl">Kuota Jabar (Per Kab/Kota)</div>
+          <div class="locked-metric-val">13 titik (@1 kursi · 3 SKB)</div>
         </div>
         <div class="locked-metric-box">
           <div class="locked-metric-lbl">Rentang gaji (API)</div>
