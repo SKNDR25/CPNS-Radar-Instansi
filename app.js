@@ -45,6 +45,7 @@
     'Mahkamah Agung RI': 'WAJIB TOEFL min 450 (ITP) / IELTS 5.0 · IPK min 2,75 · Surat Sehat Dokter Pemerintah',
     'Kementerian Kehutanan': '70.000 formasi (mayoritas Polhut/Manggala Agni bersyarat fisik); cek PG.2/MENHUT',
     'Kepolisian Negara': 'Cek PDF resmi cpns.polri.go.id terkait syarat tinggi badan/kesehatan/SKCK',
+    'Badan Intelijen Negara': 'BELUM PERNAH MENIKAH · IPK min 3,30 (PTN/PTS Unggul) atau 3,50 (PTS non-Unggul) · Ijazah asli (PENG-01/PANSEL CPNS/XI/2026)',
     'Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional': 'Ada syarat sertifikat TOEFL di unggahan SSCASN'
   };
 
