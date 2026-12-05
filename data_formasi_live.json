@@ -1,5 +1,5 @@
 {
-  "lastSynced": "03 December 2026, 10:46 WIB",
+  "lastSynced": "05 December 2026, 08:48 WIB",
   "sourceApi": "https://api-rekrutmen.bkn.go.id/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
   "eventName": "Seleksi CASN Nasional 2026",
   "nationalStats": {
@@ -40,8 +40,8 @@
       "avgItGajiMax": 7829356,
       "avgSiGajiMax": 8000000,
       "avgJurusanPerRow": 32.8,
-      "actualApplicants": 54657,
-      "actualSubmit": 13281,
+      "actualApplicants": 97788,
+      "actualSubmit": 36262,
       "itJobs": [
         {
           "kode": "JF0012005",
@@ -1504,8 +1504,8 @@
       "avgItGajiMax": 6971619,
       "avgSiGajiMax": 7638350,
       "avgJurusanPerRow": 4.7,
-      "actualApplicants": 11804,
-      "actualSubmit": 1231,
+      "actualApplicants": 62059,
+      "actualSubmit": 20454,
       "itJobs": [
         {
           "kode": "JF0008017",
@@ -1909,8 +1909,8 @@
       "avgItGajiMax": 9411302,
       "avgSiGajiMax": 9411256,
       "avgJurusanPerRow": 32.0,
-      "actualApplicants": 4991,
-      "actualSubmit": 695,
+      "actualApplicants": 28378,
+      "actualSubmit": 9191,
       "itJobs": [
         {
           "kode": "JF0010504",
@@ -2187,8 +2187,8 @@
       "avgItGajiMax": 9005600,
       "avgSiGajiMax": 9005600,
       "avgJurusanPerRow": 1.6,
-      "actualApplicants": 2101,
-      "actualSubmit": 291,
+      "actualApplicants": 8395,
+      "actualSubmit": 3049,
       "itJobs": [
         {
           "kode": "JF0000908",
@@ -2328,8 +2328,8 @@
       "avgItGajiMax": 8295700,
       "avgSiGajiMax": 8295700,
       "avgJurusanPerRow": 6.4,
-      "actualApplicants": 19783,
-      "actualSubmit": 914,
+      "actualApplicants": 29982,
+      "actualSubmit": 4013,
       "itJobs": [
         {
           "kode": "JP4291350",
@@ -2421,8 +2421,8 @@
       "avgItGajiMax": 7212549,
       "avgSiGajiMax": 7974409,
       "avgJurusanPerRow": 3.8,
-      "actualApplicants": 475,
-      "actualSubmit": 4,
+      "actualApplicants": 18442,
+      "actualSubmit": 3242,
       "itJobs": [
         {
           "kode": "JP4103067",
@@ -3467,8 +3467,8 @@
       "avgItGajiMax": 6476795,
       "avgSiGajiMax": 7049958,
       "avgJurusanPerRow": 5.0,
-      "actualApplicants": 9045,
-      "actualSubmit": 1704,
+      "actualApplicants": 26942,
+      "actualSubmit": 9456,
       "itJobs": [
         {
           "kode": "JP4103067",
@@ -5762,8 +5762,8 @@
       "avgItGajiMax": 10820000,
       "avgSiGajiMax": 10820000,
       "avgJurusanPerRow": 15.3,
-      "actualApplicants": 20251,
-      "actualSubmit": 5623,
+      "actualApplicants": 29724,
+      "actualSubmit": 11874,
       "itJobs": [
         {
           "kode": "JF0010704",
@@ -5986,8 +5986,8 @@
       "avgItGajiMax": 11159821,
       "avgSiGajiMax": 11243200,
       "avgJurusanPerRow": 3.0,
-      "actualApplicants": 4538,
-      "actualSubmit": 944,
+      "actualApplicants": 11426,
+      "actualSubmit": 4093,
       "itJobs": [
         {
           "kode": "JP4291044",
@@ -6316,8 +6316,8 @@
       "avgItGajiMax": 7722701,
       "avgSiGajiMax": 7716702,
       "avgJurusanPerRow": 13.4,
-      "actualApplicants": 10779,
-      "actualSubmit": 1515,
+      "actualApplicants": 21353,
+      "actualSubmit": 5639,
       "itJobs": [
         {
           "kode": "JP4291044",
@@ -6690,8 +6690,8 @@
       "avgItGajiMax": 8965217,
       "avgSiGajiMax": 9170350,
       "avgJurusanPerRow": 9.2,
-      "actualApplicants": 46526,
-      "actualSubmit": 14292,
+      "actualApplicants": 67288,
+      "actualSubmit": 28817,
       "itJobs": [
         {
           "kode": "JP4103067",
@@ -7178,7 +7178,7 @@
       "avgGajiMax": 8402125,
       "avgItGajiMax": 8337942,
       "avgSiGajiMax": 8401848,
-      "avgJurusanPerRow": 46.9,
+      "avgJurusanPerRow": 46.0,
       "actualApplicants": 1579,
       "actualSubmit": 139,
       "itJobs": [
@@ -7190,7 +7190,7 @@
           "lokasiCount": 21,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "jurusanCount": 64,
+          "jurusanCount": 61,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua",
           "hasToefl": true
         },
@@ -7202,7 +7202,7 @@
           "lokasiCount": 21,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "jurusanCount": 128,
+          "jurusanCount": 126,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Aceh",
           "hasToefl": true
         },
@@ -7214,7 +7214,7 @@
           "lokasiCount": 16,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "jurusanCount": 128,
+          "jurusanCount": 126,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Timur",
           "hasToefl": true
         },
@@ -7250,7 +7250,7 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "jurusanCount": 128,
+          "jurusanCount": 126,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua Barat",
           "hasToefl": false
         },
@@ -7262,7 +7262,7 @@
           "lokasiCount": 3,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "jurusanCount": 64,
+          "jurusanCount": 61,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Tengah",
           "hasToefl": true
         },
@@ -7286,7 +7286,7 @@
           "lokasiCount": 2,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "jurusanCount": 64,
+          "jurusanCount": 61,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua",
           "hasToefl": false
         },
@@ -7348,7 +7348,7 @@
           "lokasiCount": 21,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "jurusanCount": 64,
+          "jurusanCount": 61,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua",
           "hasToefl": true
         },
@@ -7360,7 +7360,7 @@
           "lokasiCount": 21,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "jurusanCount": 128,
+          "jurusanCount": 126,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Aceh",
           "hasToefl": true
         },
@@ -7372,7 +7372,7 @@
           "lokasiCount": 16,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "jurusanCount": 128,
+          "jurusanCount": 126,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Timur",
           "hasToefl": true
         },
@@ -7408,7 +7408,7 @@
           "lokasiCount": 2,
           "gajiMin": 2785700,
           "gajiMax": 9024448,
-          "jurusanCount": 128,
+          "jurusanCount": 126,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua Barat",
           "hasToefl": false
         },
@@ -7420,7 +7420,7 @@
           "lokasiCount": 3,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "jurusanCount": 64,
+          "jurusanCount": 61,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Jawa Tengah",
           "hasToefl": true
         },
@@ -7444,7 +7444,7 @@
           "lokasiCount": 2,
           "gajiMin": 2485900,
           "gajiMax": 7553926,
-          "jurusanCount": 64,
+          "jurusanCount": 61,
           "lokasiSample": "Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional | Perwakilan BKKBN Provinsi Papua",
           "hasToefl": false
         },
@@ -7685,8 +7685,8 @@
       "avgItGajiMax": 9170350,
       "avgSiGajiMax": 9170350,
       "avgJurusanPerRow": 6.2,
-      "actualApplicants": 32669,
-      "actualSubmit": 9430,
+      "actualApplicants": 51403,
+      "actualSubmit": 21761,
       "itJobs": [
         {
           "kode": "JF0010504",
@@ -7754,8 +7754,8 @@
       "avgItGajiMax": 6752357,
       "avgSiGajiMax": 7920850,
       "avgJurusanPerRow": 7.4,
-      "actualApplicants": 21476,
-      "actualSubmit": 6152,
+      "actualApplicants": 27315,
+      "actualSubmit": 11208,
       "itJobs": [
         {
           "kode": "JF0014709",
@@ -8195,8 +8195,8 @@
       "avgItGajiMax": 18500000,
       "avgSiGajiMax": 18500000,
       "avgJurusanPerRow": 2.6,
-      "actualApplicants": 21658,
-      "actualSubmit": 4308,
+      "actualApplicants": 25861,
+      "actualSubmit": 7770,
       "itJobs": [
         {
           "kode": "JF0041264",
