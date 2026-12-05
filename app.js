@@ -42,6 +42,7 @@
     'Badan Pusat Statistik': 'IPK min 2,75 · PT/Prodi Terakreditasi BAN-PT · Tanpa TOEFL',
     'Kementerian Pertanian': 'IPK min 3,00 · PT/Prodi Terakreditasi · Tanpa TOEFL',
     'Kementerian Hukum': 'IPK min 2,75 · PT/Prodi Terakreditasi · Tanpa TOEFL (SEK.2-KP.02.01-326)',
+    'Kementerian Keuangan': 'USIA MAKSIMAL 28 thn (S-1) · IPK min 3,00 · Bebas TOEFL administrasi umum · Tidak pindah min 5 thn (PENG-1/PANREK/2026)',
     'Mahkamah Agung RI': 'WAJIB TOEFL min 450 (ITP) / IELTS 5.0 · IPK min 2,75 · Surat Sehat Dokter Pemerintah',
     'Kementerian Kehutanan': '70.000 formasi (mayoritas Polhut/Manggala Agni bersyarat fisik); cek PG.2/MENHUT',
     'Kepolisian Negara': 'Cek PDF resmi cpns.polri.go.id terkait syarat tinggi badan/kesehatan/SKCK',
