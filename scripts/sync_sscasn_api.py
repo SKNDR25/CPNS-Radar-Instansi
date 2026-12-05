@@ -298,8 +298,8 @@ def build_summary(rows):
         "eventName": "Seleksi CASN Nasional 2026",
         "nationalStats": {
             "totalAccounts": 435000,
-            "currentApplicants": 297061,
-            "currentSubmit": 65389,
+            "currentApplicants": 570546,
+            "currentSubmit": 191426,
             "projectedFinalApplicants": 3000000,
             "totalInstansi": len(instansi_list),
             "totalKuotaApi": sum(x["totalKuota"] for x in instansi_list),
