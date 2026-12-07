@@ -1,5 +1,5 @@
 {
-  "lastSynced": "05 December 2026, 09:59 WIB",
+  "lastSynced": "07 December 2026, 08:35 WIB",
   "sourceApi": "https://api-rekrutmen.bkn.go.id/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
   "eventName": "Seleksi CASN Nasional 2026",
   "nationalStats": {
@@ -1134,8 +1134,8 @@
       "avgItGajiMax": 12714000,
       "avgSiGajiMax": 12714000,
       "avgJurusanPerRow": 1.6,
-      "actualApplicants": 2295,
-      "actualSubmit": 194,
+      "actualApplicants": 12074,
+      "actualSubmit": 3577,
       "itJobs": [
         {
           "kode": "JF0009209",
@@ -4957,8 +4957,8 @@
       "avgItGajiMax": 8068919,
       "avgSiGajiMax": 8448148,
       "avgJurusanPerRow": 9.1,
-      "actualApplicants": 9284,
-      "actualSubmit": 2426,
+      "actualApplicants": 16415,
+      "actualSubmit": 6169,
       "itJobs": [
         {
           "kode": "JP4291212",
@@ -8300,8 +8300,8 @@
       "avgItGajiMax": 7500000,
       "avgSiGajiMax": 7500000,
       "avgJurusanPerRow": 5.0,
-      "actualApplicants": 6027,
-      "actualSubmit": 495,
+      "actualApplicants": 8329,
+      "actualSubmit": 1698,
       "itJobs": [
         {
           "kode": "JF0010507",
@@ -8992,8 +8992,8 @@
       "avgItGajiMax": 5800000,
       "avgSiGajiMax": 5800000,
       "avgJurusanPerRow": 13.0,
-      "actualApplicants": 14923,
-      "actualSubmit": 1686,
+      "actualApplicants": 16337,
+      "actualSubmit": 1426,
       "itJobs": [
         {
           "kode": "JP4209612",
