@@ -34,7 +34,7 @@ OFFICIAL_BKN_APPLICANTS = {
     "Kementerian Hak Asasi Manusia": 51403,
     "Mahkamah Agung RI": 29982,
     "Badan Pengawasan Keuangan dan Pembangunan": 29724,
-    "Badan Pusat Statistik": 28378,
+    "Badan Pusat Statistik": 59562,
     "Kementerian Koperasi": 27315,
     "Kementerian Pertanian": 26942,
     "Badan Pemeriksa Keuangan": 25861,
@@ -59,7 +59,7 @@ OFFICIAL_BKN_SUBMITS = {
     "Kementerian Hak Asasi Manusia": 21761,
     "Mahkamah Agung RI": 4013,
     "Badan Pengawasan Keuangan dan Pembangunan": 11874,
-    "Badan Pusat Statistik": 9191,
+    "Badan Pusat Statistik": 24457,
     "Kementerian Koperasi": 11208,
     "Kementerian Pertanian": 9456,
     "Badan Pemeriksa Keuangan": 7770,
@@ -97,24 +97,35 @@ def is_s1_si_umum(jenis_formasi, pend):
 
 
 def fetch_spf_data():
+    import gzip
     ctx = ssl.create_default_context()
     ctx.check_hostname = False
     ctx.verify_mode = ssl.CERT_NONE
 
-    req = urllib.request.Request(
-        API_URL,
-        headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-            "Origin": "https://sscasn.bkn.go.id",
-            "Referer": "https://sscasn.bkn.go.id/",
-        },
-    )
-    print(f"Fetching {API_URL} ...")
-    with urllib.request.urlopen(req, context=ctx, timeout=90) as resp:
-        payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
-    if payload.get("error") is not False:
-        raise RuntimeError(f"API error: {payload.get('message')}")
-    return payload.get("data", [])
+    for attempt in range(1, 4):
+        req = urllib.request.Request(
+            API_URL,
+            headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+                "Accept-Encoding": "gzip, deflate",
+                "Origin": "https://sscasn.bkn.go.id",
+                "Referer": "https://sscasn.bkn.go.id/",
+            },
+        )
+        print(f"Fetching {API_URL} (attempt {attempt}/3) ...")
+        try:
+            with urllib.request.urlopen(req, context=ctx, timeout=90) as resp:
+                raw = resp.read()
+                if (resp.headers.get("Content-Encoding") or "").lower() == "gzip":
+                    raw = gzip.decompress(raw)
+                payload = json.loads(raw.decode("utf-8", errors="ignore"))
+            if payload.get("error") is not False:
+                raise RuntimeError(f"API error: {payload.get('message')}")
+            return payload.get("data", [])
+        except Exception as exc:
+            print(f"Attempt {attempt} failed: {exc}")
+            if attempt == 3:
+                raise
 
 
 def upsert_job(jobs_map, row, kuota, jurusan_count, lokasi):
@@ -298,8 +309,8 @@ def build_summary(rows):
         "eventName": "Seleksi CASN Nasional 2026",
         "nationalStats": {
             "totalAccounts": 435000,
-            "currentApplicants": 570546,
-            "currentSubmit": 191426,
+            "currentApplicants": 886583,
+            "currentSubmit": 359451,
             "projectedFinalApplicants": 3000000,
             "totalInstansi": len(instansi_list),
             "totalKuotaApi": sum(x["totalKuota"] for x in instansi_list),
