@@ -28,10 +28,10 @@ JABAR_KEYWORDS = [
 
 # Data pelamar & submit resmi dari rilis BKN (Update 4 Desember 2026 11:00 WIB + baseline 1-3 Des untuk instansi yang belum dirinci)
 OFFICIAL_BKN_APPLICANTS = {
-    "Kementerian Kehutanan": 97788,
-    "Kementerian Hukum": 67288,
-    "Kementerian Imigrasi dan Pemasyarakatan": 62059,
-    "Kementerian Hak Asasi Manusia": 51403,
+    "Kementerian Kehutanan": 146865,
+    "Kementerian Hukum": 92694,
+    "Kementerian Imigrasi dan Pemasyarakatan": 114674,
+    "Kementerian Hak Asasi Manusia": 73630,
     "Mahkamah Agung RI": 29982,
     "Badan Pengawasan Keuangan dan Pembangunan": 29724,
     "Badan Pusat Statistik": 59562,
