@@ -722,7 +722,7 @@
     el.lockedPanel.innerHTML = `
       <div class="locked-header">
         <div>
-          <span class="locked-badge">Target sementara (Locked)</span>
+          <span class="locked-badge">✅ SUDAH SUBMIT FINAL (LOCKED)</span>
           <div class="locked-title">Badan Pusat Statistik · Pranata Komputer Ahli Pertama</div>
           <div class="locked-sub">Lokasi: Provinsi Jawa Barat · Jalur Umum · Kode JF0010504</div>
         </div>
