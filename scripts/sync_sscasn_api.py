@@ -28,13 +28,13 @@ JABAR_KEYWORDS = [
 
 # Data pelamar & submit resmi dari rilis BKN (Update 4 Desember 2026 11:00 WIB + baseline 1-3 Des untuk instansi yang belum dirinci)
 OFFICIAL_BKN_APPLICANTS = {
-    "Kementerian Kehutanan": 146865,
-    "Kementerian Hukum": 92694,
-    "Kementerian Imigrasi dan Pemasyarakatan": 114674,
-    "Kementerian Hak Asasi Manusia": 73630,
+    "Kementerian Kehutanan": 215375,
+    "Kementerian Hukum": 129663,
+    "Kementerian Imigrasi dan Pemasyarakatan": 179581,
+    "Kementerian Hak Asasi Manusia": 101995,
     "Mahkamah Agung RI": 29982,
     "Badan Pengawasan Keuangan dan Pembangunan": 29724,
-    "Badan Pusat Statistik": 59562,
+    "Badan Pusat Statistik": 106565,
     "Kementerian Koperasi": 27315,
     "Kementerian Pertanian": 26942,
     "Badan Pemeriksa Keuangan": 25861,
@@ -53,13 +53,13 @@ OFFICIAL_BKN_APPLICANTS = {
 }
 
 OFFICIAL_BKN_SUBMITS = {
-    "Kementerian Kehutanan": 36262,
-    "Kementerian Hukum": 28817,
-    "Kementerian Imigrasi dan Pemasyarakatan": 20454,
-    "Kementerian Hak Asasi Manusia": 21761,
+    "Kementerian Kehutanan": 111608,
+    "Kementerian Hukum": 72764,
+    "Kementerian Imigrasi dan Pemasyarakatan": 92064,
+    "Kementerian Hak Asasi Manusia": 57230,
     "Mahkamah Agung RI": 4013,
     "Badan Pengawasan Keuangan dan Pembangunan": 11874,
-    "Badan Pusat Statistik": 24457,
+    "Badan Pusat Statistik": 54127,
     "Kementerian Koperasi": 11208,
     "Kementerian Pertanian": 9456,
     "Badan Pemeriksa Keuangan": 7770,
@@ -309,8 +309,8 @@ def build_summary(rows):
         "eventName": "Seleksi CASN Nasional 2026",
         "nationalStats": {
             "totalAccounts": 435000,
-            "currentApplicants": 886583,
-            "currentSubmit": 359451,
+            "currentApplicants": 1344547,
+            "currentSubmit": 654546,
             "projectedFinalApplicants": 3000000,
             "totalInstansi": len(instansi_list),
             "totalKuotaApi": sum(x["totalKuota"] for x in instansi_list),

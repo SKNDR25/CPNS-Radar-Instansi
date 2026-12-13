@@ -1,11 +1,11 @@
 {
-  "lastSynced": "10 December 2026, 11:11 WIB",
+  "lastSynced": "13 December 2026, 17:54 WIB",
   "sourceApi": "https://api-rekrutmen.bkn.go.id/portal/api/spf/01a1f6d0-b9de-7098-8ffc-ea929f5ad285",
   "eventName": "Seleksi CASN Nasional 2026",
   "nationalStats": {
     "totalAccounts": 435000,
-    "currentApplicants": 886583,
-    "currentSubmit": 359451,
+    "currentApplicants": 1344547,
+    "currentSubmit": 654546,
     "projectedFinalApplicants": 3000000,
     "totalInstansi": 23,
     "totalKuotaApi": 142954,
@@ -40,8 +40,8 @@
       "avgItGajiMax": 7829356,
       "avgSiGajiMax": 8000000,
       "avgJurusanPerRow": 32.8,
-      "actualApplicants": 146865,
-      "actualSubmit": 36262,
+      "actualApplicants": 215375,
+      "actualSubmit": 111608,
       "itJobs": [
         {
           "kode": "JF0012005",
@@ -1504,8 +1504,8 @@
       "avgItGajiMax": 6971619,
       "avgSiGajiMax": 7638350,
       "avgJurusanPerRow": 4.7,
-      "actualApplicants": 114674,
-      "actualSubmit": 20454,
+      "actualApplicants": 179581,
+      "actualSubmit": 92064,
       "itJobs": [
         {
           "kode": "JF0008017",
@@ -3350,8 +3350,8 @@
       "avgItGajiMax": 9411302,
       "avgSiGajiMax": 9411256,
       "avgJurusanPerRow": 32.0,
-      "actualApplicants": 59562,
-      "actualSubmit": 24457,
+      "actualApplicants": 106565,
+      "actualSubmit": 54127,
       "itJobs": [
         {
           "kode": "JF0010504",
@@ -8131,8 +8131,8 @@
       "avgItGajiMax": 8965217,
       "avgSiGajiMax": 9170350,
       "avgJurusanPerRow": 9.2,
-      "actualApplicants": 92694,
-      "actualSubmit": 28817,
+      "actualApplicants": 129663,
+      "actualSubmit": 72764,
       "itJobs": [
         {
           "kode": "JP4103067",
@@ -9126,8 +9126,8 @@
       "avgItGajiMax": 9170350,
       "avgSiGajiMax": 9170350,
       "avgJurusanPerRow": 6.2,
-      "actualApplicants": 73630,
-      "actualSubmit": 21761,
+      "actualApplicants": 101995,
+      "actualSubmit": 57230,
       "itJobs": [
         {
           "kode": "JF0010504",
