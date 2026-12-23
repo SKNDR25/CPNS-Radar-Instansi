@@ -1,0 +1,117 @@
+{
+  "Kementerian Kehutanan": {
+    "totalKuota": 70000,
+    "siKuota": 481,
+    "jabarSiKuota": 5
+  },
+  "Kementerian Kesehatan": {
+    "totalKuota": 12612,
+    "siKuota": 0,
+    "jabarSiKuota": 0
+  },
+  "Kementerian Imigrasi dan Pemasyarakatan": {
+    "totalKuota": 10629,
+    "siKuota": 434,
+    "jabarSiKuota": 0
+  },
+  "Kementerian Pendidikan Tinggi, Sains, dan Teknologi": {
+    "totalKuota": 10456,
+    "siKuota": 81,
+    "jabarSiKuota": 0
+  },
+  "Badan Pusat Statistik": {
+    "totalKuota": 7285,
+    "siKuota": 243,
+    "jabarSiKuota": 13
+  },
+  "Kementerian Agama": {
+    "totalKuota": 5840,
+    "siKuota": 0,
+    "jabarSiKuota": 0
+  },
+  "Mahkamah Agung RI": {
+    "totalKuota": 4430,
+    "siKuota": 632,
+    "jabarSiKuota": 0
+  },
+  "Kementerian Pendidikan Dasar dan Menengah": {
+    "totalKuota": 3187,
+    "siKuota": 105,
+    "jabarSiKuota": 2
+  },
+  "Kementerian Pertanian": {
+    "totalKuota": 2364,
+    "siKuota": 114,
+    "jabarSiKuota": 3
+  },
+  "Kementerian Kelautan dan Perikanan": {
+    "totalKuota": 2132,
+    "siKuota": 82,
+    "jabarSiKuota": 0
+  },
+  "Badan Pengawasan Keuangan dan Pembangunan": {
+    "totalKuota": 2007,
+    "siKuota": 0,
+    "jabarSiKuota": 0
+  },
+  "Kementerian Keuangan": {
+    "totalKuota": 1915,
+    "siKuota": 91,
+    "jabarSiKuota": 0
+  },
+  "Kejaksaan Republik Indonesia": {
+    "totalKuota": 1660,
+    "siKuota": 226,
+    "jabarSiKuota": 0
+  },
+  "Badan Gizi Nasional": {
+    "totalKuota": 1618,
+    "siKuota": 1223,
+    "jabarSiKuota": 107
+  },
+  "Kementerian Hukum": {
+    "totalKuota": 1297,
+    "siKuota": 256,
+    "jabarSiKuota": 0
+  },
+  "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional": {
+    "totalKuota": 1049,
+    "siKuota": 25,
+    "jabarSiKuota": 1
+  },
+  "Kementerian Hak Asasi Manusia": {
+    "totalKuota": 1000,
+    "siKuota": 6,
+    "jabarSiKuota": 0
+  },
+  "Kementerian Koperasi": {
+    "totalKuota": 986,
+    "siKuota": 30,
+    "jabarSiKuota": 0
+  },
+  "Badan Pemeriksa Keuangan": {
+    "totalKuota": 952,
+    "siKuota": 40,
+    "jabarSiKuota": 0
+  },
+  "Kepolisian Negara": {
+    "totalKuota": 750,
+    "siKuota": 61,
+    "jabarSiKuota": 1
+  },
+  "Badan Intelijen Negara": {
+    "totalKuota": 300,
+    "siKuota": 18,
+    "jabarSiKuota": 0
+  },
+  "Kementerian Luar Negeri": {
+    "totalKuota": 285,
+    "siKuota": 40,
+    "jabarSiKuota": 0
+  },
+  "Badan Siber dan Sandi Negara": {
+    "totalKuota": 200,
+    "siKuota": 0,
+    "jabarSiKuota": 0
+  }
+}
